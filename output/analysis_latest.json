@@ -6,10 +6,30 @@
       "base_currency": "EUR",
       "quote_currency": "USD",
       "base_sentiment": {
-        "average_score": 0.1167,
+        "average_score": 0.0889,
         "label": "บวกเล็กน้อย",
-        "article_count": 19,
+        "article_count": 21,
         "scored_articles": [
+          {
+            "currency": "EUR",
+            "title": "Boris Vujčić: Interview with Kurier",
+            "description": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+            "source": "Europa.eu",
+            "published_at": "2026-11-28T08:00:00Z",
+            "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "EUR",
+            "title": "French far-left leader demands 'overhaul' of German ties",
+            "description": "French hard-left presidential candidate Jean-Luc Mélenchon on Friday called for an \"overhaul\" of ties with Berlin, voicing stinging criticism of Germany's economic dominance in the EU and its record on military spending.",
+            "source": "The Local Germany",
+            "published_at": "2026-11-28T03:26:21Z",
+            "url": "https://www.thelocal.de/20261128/french-far-left-leader-demands-overhaul-of-german-ties",
+            "sentiment_score": -0.082,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
           {
             "currency": "EUR",
             "title": "RTÉ journalist honoured by Trinity College Dublin",
@@ -203,10 +223,110 @@
         ]
       },
       "quote_sentiment": {
-        "average_score": 0.0911,
+        "average_score": 0.0846,
         "label": "บวกเล็กน้อย",
         "article_count": 30,
         "scored_articles": [
+          {
+            "currency": "USD",
+            "title": "Gold and silver prices recover, but Fed rate-hike risks persist: Where could prices head in six months? Expert views",
+            "description": "Gold and silver prices have rebounded after a sharp correction, but expectations of further US Federal Reserve rate hikes could limit their recovery. Expert shares the outlook for both precious metals and where prices could head over the next six and 12 month…",
+            "source": "Livemint",
+            "published_at": "2026-11-28T08:24:46Z",
+            "url": "https://www.livemint.com/money/personal-finance/gold-and-silver-prices-recover-but-fed-rate-hike-risks-persist-where-could-prices-head-in-six-months-expert-views-11795851043267.html",
+            "sentiment_score": -0.0242,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "RBI steps up gold loan scrutiny as bullion rout signals borrower stress",
+            "description": "The central bank is reviewing asset quality, borrower stress and loan-to-value ratios as a 30 per cent fall in gold prices raises concerns over collateral backing gold loans",
+            "source": "Business Standard",
+            "published_at": "2026-11-28T08:14:19Z",
+            "url": "https://www.business-standard.com/finance/news/rbi-checks-gold-loan-collateral-cover-amid-sharp-fall-in-bullion-prices-126112800358_1.html",
+            "sentiment_score": -0.3105,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Gold rally puzzles investors: Prices rise despite stronger dollar and higher yields; expert sees ₹1.50 lakh in one year",
+            "description": "Gold prices are recovering despite a stronger US dollar and rising Treasury yields. With the Federal Reserve's December policy decision approaching, experts assess the outlook for gold prices.&nbsp;",
+            "source": "Livemint",
+            "published_at": "2026-11-28T07:22:02Z",
+            "url": "https://www.livemint.com/money/personal-finance/gold-rally-puzzles-investors-prices-rise-despite-stronger-dollar-and-higher-yields-expert-sees-1-50-lakh-in-one-year-11795846655349.html",
+            "sentiment_score": -0.2343,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Gold, silver prices today, 28 November: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
+            "description": "Gold and silver prices today, 28 November: Check latest 24K, 22K gold and 999 silver retail rates across Delhi, Mumbai, Kolkata and other major Indian cities, along with MCX market updates.",
+            "source": "Livemint",
+            "published_at": "2026-11-28T05:38:17Z",
+            "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-28-november-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11795842197606.html",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "Trump and Nvidia: Good for stocks, worrying for investors?",
+            "description": "The US president’s intervention ‘sounds much more like Beijing than Washington’",
+            "source": "The Irish Times",
+            "published_at": "2026-11-28T05:23:00Z",
+            "url": "https://www.irishtimes.com/your-money/2026/11/28/trump-and-nvidia-good-for-stocks-worrying-for-investors/",
+            "sentiment_score": 0.2156,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Gold pares gains as Fed hike risks linger, eyes first weekly rise in three weeks",
+            "description": "Gold prices saw a notable uptick as investors seized the opportunity for bargain purchases, despite a robust US dollar and escalating yields causing some hesitance. After reaching a 15-month low recently, spot gold has recorded a potential weekly increase of …",
+            "source": "Economictimes.com",
+            "published_at": "2026-11-28T03:52:36Z",
+            "url": "https://m.economictimes.com/markets/commodities/news/gold-pares-gains-as-fed-hike-risks-linger-eyes-first-weekly-rise-in-three-weeks/articleshow/136237788.cms",
+            "sentiment_score": 0.1725,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Dollar set for weekly gain as risk appetite returns",
+            "description": "The Australian dollar and other risk-sensitive currencies strengthened on Friday, buoyed by a positive shift in market sentiment. The US dollar also noted slight gains for the week amid ongoing volatility in equity markets. Anticipation surrounding future Fed…",
+            "source": "Economictimes.com",
+            "published_at": "2026-11-28T03:51:52Z",
+            "url": "https://m.economictimes.com/markets/forex/forex-news/dollar-set-for-weekly-gain-as-risk-appetite-returns/articleshow/136237831.cms",
+            "sentiment_score": 0.4736,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "European shares log strong weekly gains; markets await Spanish election",
+            "description": "Investors in Europe are feeling optimistic as the benchmark share index climbs to a one-week high, with the pan-European STOXX 600 index up 1% after earlier losses. All eyes are now on Spain's upcoming snap election, which could reshape political landscapes i…",
+            "source": "Economictimes.com",
+            "published_at": "2026-11-28T03:48:20Z",
+            "url": "https://m.economictimes.com/markets/us-stocks/news/european-shares-log-strong-weekly-gains-markets-await-spanish-election/articleshow/136237685.cms",
+            "sentiment_score": 0.6606,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Wall St Week Ahead: Volatile stock market confronts jobs data, rate view as next tests",
+            "description": "Investor anxiety rises in response to ongoing fluctuations in AI stocks as the U.S. employment report draws near. The labor market data expected next week could significantly influence the Federal Reserve's interest rate strategies. Although Nvidia CEO Jensen…",
+            "source": "Economictimes.com",
+            "published_at": "2026-11-28T03:47:47Z",
+            "url": "https://m.economictimes.com/markets/us-stocks/news/wall-st-week-ahead-volatile-stock-market-confronts-jobs-data-rate-view-as-next-tests/articleshow/136237710.cms",
+            "sentiment_score": -0.063,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "3 US Financial Stocks Retail Investors Are Watching For Higher Cash Yields",
+            "description": "Higher inflation, stubbornly strong US growth and a Federal Reserve that looks comfortable keeping rates elevated for longer are rewarding patient holders of cash and short-term yield, while stretching valuations for longer-duration bets. That mix creates an …",
+            "source": "Biztoc.com",
+            "published_at": "2026-11-28T00:44:27Z",
+            "url": "https://biztoc.com/x/925ac1e09f7e17a0",
+            "sentiment_score": 0.2719,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
           {
             "currency": "USD",
             "title": "US pushed Venezuela, Iraq to quit OPEC to boost oil output: Report",
@@ -406,110 +526,10 @@
             "url": "https://www.ibtimes.com.au/wall-street-black-friday-shortened-trading-session-1879474",
             "sentiment_score": 0.1264,
             "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Bought gold or silver at peak? ETFs plunge up to 62% as late investors bear the brunt of sharp correction",
-            "description": "The correction has also exposed the risks of chasing assets after a sharp rally, with late investors bearing a disproportionate share of the losses.",
-            "source": "Livemint",
-            "published_at": "2026-11-27T13:54:50Z",
-            "url": "https://www.livemint.com/money/personal-finance/bought-gold-or-silver-at-peak-etfs-plunge-up-to-62-as-late-investors-bear-the-brunt-of-sharp-correction-11795782657816.html",
-            "sentiment_score": -0.0888,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "5 brutal retirement truths that give rich US boomers a big advantage. Can you face the music in 2027?",
-            "description": "Moneywise and Yahoo Finance LLC may earn commission or revenue through links in the content below.\nAmericans 55 and older collectively hold a whopping $140 trillion in aggregate wealth, according to Federal Reserve data (1). That's roughly three-quarters of t…",
-            "source": "Biztoc.com",
-            "published_at": "2026-11-27T12:38:42Z",
-            "url": "https://biztoc.com/x/2129153d88adcab1",
-            "sentiment_score": 0.5056,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "3 Great Dividend Stocks To Own In November 2026",
-            "description": "Central banks are back in the spotlight as the Federal Reserve signals another interest rate hike, which keeps pressure on bond yields and short term income options. That puts steady dividend payers in focus for anyone who wants cash flow that is not reset at…",
-            "source": "Biztoc.com",
-            "published_at": "2026-11-27T12:38:10Z",
-            "url": "https://biztoc.com/x/b4bdc27ede08e0a3",
-            "sentiment_score": 0.4981,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Elizabeth Warren is at the peak of her power",
-            "description": "Elizabeth Warren is entering the most powerful chapter of her Senate career, and she’s not waiting for a gavel to wield her influence.\nAlready poised to chair the Senate Banking Committee, where she will have broad oversight of Wall Street, the Federal Reserv…",
-            "source": "Biztoc.com",
-            "published_at": "2026-11-27T12:06:20Z",
-            "url": "https://biztoc.com/x/a27562034ac2aff0",
-            "sentiment_score": 0.1872,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
-            "description": "The November selloff has so far pushed the S&P 500 into a correction. History shows that a correction doesn't always lead to a bear market, or a recession.",
-            "source": "CNBC",
-            "published_at": "2026-11-27T12:06:17Z",
-            "url": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
-            "sentiment_score": -0.1264,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "ECB's gender gap set to widen further after Lagarde exit",
-            "description": "The European Central Bank is on course to become the most male-dominated major central bank in the world when President Christine Lagarde leaves in February, a jarring outcome for an institution that has spent years promoting gender balance.",
-            "source": "RTE",
-            "published_at": "2026-11-27T12:03:09Z",
-            "url": "https://www.rte.ie/news/business/2026/1127/1600895-ecbs-gender-gap-set-to-widen-further-after-lagarde-exit/",
-            "sentiment_score": 0.1084,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Trump has found something to blame for his midterm loss: ‘Fake’ growth numbers out of Howard Lutnick’s Commerce Department",
-            "description": "President Trump is blasting the Bureau of Economic Analysis (BEA) which sits under Howard Lutnick’s commerce department.",
-            "source": "Fortune",
-            "published_at": "2026-11-27T11:51:51Z",
-            "url": "https://fortune.com/2026/11/27/trump-blasts-bea-growth-data-midterm-election-lutnick/",
-            "sentiment_score": -0.1912,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "RBI gold share in forex reserves falls below 14% after price correction",
-            "description": "Gold’s share in India’s forex reserves fell to 13.98% by November 13, as prices dropped from their January peak while RBI gold holdings stayed nearly unchanged.",
-            "source": "BusinessLine",
-            "published_at": "2026-11-27T11:48:08Z",
-            "url": "https://www.thehindubusinessline.com/data-stories/data-focus/rbi-gold-share-in-forex-reserves-falls-below-14-after-price-correction/article71750525.ece",
-            "sentiment_score": 0.296,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Gold prices: Is the correction over? HSBC warns bullion could test $3,400 as global equity markets remain under pressure",
-            "description": "HSBC warns that gold prices may fall further, with $3,400 an ounce emerging as a key level to watch. The bank says it is too early to call a bottom as equity market weakness, a stronger US dollar and interest rate uncertainty weigh on bullion.",
-            "source": "Livemint",
-            "published_at": "2026-11-27T11:47:58Z",
-            "url": "https://www.livemint.com/money/personal-finance/gold-prices-is-the-correction-over-hsbc-warns-bullion-could-test-3-400-as-global-equity-markets-remain-under-pressure-11795779330096.html",
-            "sentiment_score": -0.2673,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "5 timeless investing lessons from Warren Buffett’s 1977 letter decoding how inflation eats into equity returns",
-            "description": "Warren Buffett’s 1977 Berkshire Hathaway shareholder letter offers timeless investing lessons on inflation, business costs, profitability, return on equity and valuations. Discover how investors can assess financial strength, protect returns and make smarter …",
-            "source": "Livemint",
-            "published_at": "2026-11-27T11:25:50Z",
-            "url": "https://www.livemint.com/money/personal-finance/5-timeless-investing-lessons-from-warren-buffett-s-1977-letter-decoding-how-inflation-eats-into-equity-returns-11795777925021.html",
-            "sentiment_score": 0.2616,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
           }
         ]
       },
-      "net_score": 0.0256,
+      "net_score": 0.0043,
       "bias": "ไม่มีความเอียงชัดเจนจากข่าว (สัญญาณอ่อน/เป็นกลาง)",
       "signal_risk_evaluation": {
         "confidence_level": "ต่ำ",
@@ -540,7 +560,7 @@
       "confidence": "-",
       "reason": "เทรนด์ขาลง (MA และ MACD เห็นตรงกัน) แต่ราคายังไม่ย่อ (RSI=30.8) — รอจังหวะเข้าที่ดีกว่า"
     },
-    "generated_at": "2026-11-29T00:23:28.886345+00:00"
+    "generated_at": "2026-11-29T08:33:50.695745+00:00"
   },
   {
     "pair": "GBPUSD",
@@ -549,10 +569,20 @@
       "base_currency": "GBP",
       "quote_currency": "USD",
       "base_sentiment": {
-        "average_score": 0.156,
-        "label": "บวกเล็กน้อย",
-        "article_count": 9,
+        "average_score": 0.2691,
+        "label": "บวกชัดเจน (Bullish)",
+        "article_count": 10,
         "scored_articles": [
+          {
+            "currency": "GBP",
+            "title": "Our Pick Of The Best British Insider Owned Growth Stocks In November 2026",
+            "description": "Higher interest rate expectations from the Bank of England have put funding costs back in focus for UK investors. When money is no longer cheap, fast growing British businesses where management owns a meaningful stake can look especially interesting. Insiders…",
+            "source": "Biztoc.com",
+            "published_at": "2026-11-28T04:00:54Z",
+            "url": "https://biztoc.com/x/63485548406b5608",
+            "sentiment_score": 0.7781,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
           {
             "currency": "GBP",
             "title": "European shares log strong weekly gains as markets await Spanish election",
@@ -646,10 +676,110 @@
         ]
       },
       "quote_sentiment": {
-        "average_score": 0.0911,
+        "average_score": 0.0846,
         "label": "บวกเล็กน้อย",
         "article_count": 30,
         "scored_articles": [
+          {
+            "currency": "USD",
+            "title": "Gold and silver prices recover, but Fed rate-hike risks persist: Where could prices head in six months? Expert views",
+            "description": "Gold and silver prices have rebounded after a sharp correction, but expectations of further US Federal Reserve rate hikes could limit their recovery. Expert shares the outlook for both precious metals and where prices could head over the next six and 12 month…",
+            "source": "Livemint",
+            "published_at": "2026-11-28T08:24:46Z",
+            "url": "https://www.livemint.com/money/personal-finance/gold-and-silver-prices-recover-but-fed-rate-hike-risks-persist-where-could-prices-head-in-six-months-expert-views-11795851043267.html",
+            "sentiment_score": -0.0242,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "RBI steps up gold loan scrutiny as bullion rout signals borrower stress",
+            "description": "The central bank is reviewing asset quality, borrower stress and loan-to-value ratios as a 30 per cent fall in gold prices raises concerns over collateral backing gold loans",
+            "source": "Business Standard",
+            "published_at": "2026-11-28T08:14:19Z",
+            "url": "https://www.business-standard.com/finance/news/rbi-checks-gold-loan-collateral-cover-amid-sharp-fall-in-bullion-prices-126112800358_1.html",
+            "sentiment_score": -0.3105,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Gold rally puzzles investors: Prices rise despite stronger dollar and higher yields; expert sees ₹1.50 lakh in one year",
+            "description": "Gold prices are recovering despite a stronger US dollar and rising Treasury yields. With the Federal Reserve's December policy decision approaching, experts assess the outlook for gold prices.&nbsp;",
+            "source": "Livemint",
+            "published_at": "2026-11-28T07:22:02Z",
+            "url": "https://www.livemint.com/money/personal-finance/gold-rally-puzzles-investors-prices-rise-despite-stronger-dollar-and-higher-yields-expert-sees-1-50-lakh-in-one-year-11795846655349.html",
+            "sentiment_score": -0.2343,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Gold, silver prices today, 28 November: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
+            "description": "Gold and silver prices today, 28 November: Check latest 24K, 22K gold and 999 silver retail rates across Delhi, Mumbai, Kolkata and other major Indian cities, along with MCX market updates.",
+            "source": "Livemint",
+            "published_at": "2026-11-28T05:38:17Z",
+            "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-28-november-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11795842197606.html",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "Trump and Nvidia: Good for stocks, worrying for investors?",
+            "description": "The US president’s intervention ‘sounds much more like Beijing than Washington’",
+            "source": "The Irish Times",
+            "published_at": "2026-11-28T05:23:00Z",
+            "url": "https://www.irishtimes.com/your-money/2026/11/28/trump-and-nvidia-good-for-stocks-worrying-for-investors/",
+            "sentiment_score": 0.2156,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Gold pares gains as Fed hike risks linger, eyes first weekly rise in three weeks",
+            "description": "Gold prices saw a notable uptick as investors seized the opportunity for bargain purchases, despite a robust US dollar and escalating yields causing some hesitance. After reaching a 15-month low recently, spot gold has recorded a potential weekly increase of …",
+            "source": "Economictimes.com",
+            "published_at": "2026-11-28T03:52:36Z",
+            "url": "https://m.economictimes.com/markets/commodities/news/gold-pares-gains-as-fed-hike-risks-linger-eyes-first-weekly-rise-in-three-weeks/articleshow/136237788.cms",
+            "sentiment_score": 0.1725,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Dollar set for weekly gain as risk appetite returns",
+            "description": "The Australian dollar and other risk-sensitive currencies strengthened on Friday, buoyed by a positive shift in market sentiment. The US dollar also noted slight gains for the week amid ongoing volatility in equity markets. Anticipation surrounding future Fed…",
+            "source": "Economictimes.com",
+            "published_at": "2026-11-28T03:51:52Z",
+            "url": "https://m.economictimes.com/markets/forex/forex-news/dollar-set-for-weekly-gain-as-risk-appetite-returns/articleshow/136237831.cms",
+            "sentiment_score": 0.4736,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "European shares log strong weekly gains; markets await Spanish election",
+            "description": "Investors in Europe are feeling optimistic as the benchmark share index climbs to a one-week high, with the pan-European STOXX 600 index up 1% after earlier losses. All eyes are now on Spain's upcoming snap election, which could reshape political landscapes i…",
+            "source": "Economictimes.com",
+            "published_at": "2026-11-28T03:48:20Z",
+            "url": "https://m.economictimes.com/markets/us-stocks/news/european-shares-log-strong-weekly-gains-markets-await-spanish-election/articleshow/136237685.cms",
+            "sentiment_score": 0.6606,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Wall St Week Ahead: Volatile stock market confronts jobs data, rate view as next tests",
+            "description": "Investor anxiety rises in response to ongoing fluctuations in AI stocks as the U.S. employment report draws near. The labor market data expected next week could significantly influence the Federal Reserve's interest rate strategies. Although Nvidia CEO Jensen…",
+            "source": "Economictimes.com",
+            "published_at": "2026-11-28T03:47:47Z",
+            "url": "https://m.economictimes.com/markets/us-stocks/news/wall-st-week-ahead-volatile-stock-market-confronts-jobs-data-rate-view-as-next-tests/articleshow/136237710.cms",
+            "sentiment_score": -0.063,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "3 US Financial Stocks Retail Investors Are Watching For Higher Cash Yields",
+            "description": "Higher inflation, stubbornly strong US growth and a Federal Reserve that looks comfortable keeping rates elevated for longer are rewarding patient holders of cash and short-term yield, while stretching valuations for longer-duration bets. That mix creates an …",
+            "source": "Biztoc.com",
+            "published_at": "2026-11-28T00:44:27Z",
+            "url": "https://biztoc.com/x/925ac1e09f7e17a0",
+            "sentiment_score": 0.2719,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
           {
             "currency": "USD",
             "title": "US pushed Venezuela, Iraq to quit OPEC to boost oil output: Report",
@@ -849,114 +979,14 @@
             "url": "https://www.ibtimes.com.au/wall-street-black-friday-shortened-trading-session-1879474",
             "sentiment_score": 0.1264,
             "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Bought gold or silver at peak? ETFs plunge up to 62% as late investors bear the brunt of sharp correction",
-            "description": "The correction has also exposed the risks of chasing assets after a sharp rally, with late investors bearing a disproportionate share of the losses.",
-            "source": "Livemint",
-            "published_at": "2026-11-27T13:54:50Z",
-            "url": "https://www.livemint.com/money/personal-finance/bought-gold-or-silver-at-peak-etfs-plunge-up-to-62-as-late-investors-bear-the-brunt-of-sharp-correction-11795782657816.html",
-            "sentiment_score": -0.0888,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "5 brutal retirement truths that give rich US boomers a big advantage. Can you face the music in 2027?",
-            "description": "Moneywise and Yahoo Finance LLC may earn commission or revenue through links in the content below.\nAmericans 55 and older collectively hold a whopping $140 trillion in aggregate wealth, according to Federal Reserve data (1). That's roughly three-quarters of t…",
-            "source": "Biztoc.com",
-            "published_at": "2026-11-27T12:38:42Z",
-            "url": "https://biztoc.com/x/2129153d88adcab1",
-            "sentiment_score": 0.5056,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "3 Great Dividend Stocks To Own In November 2026",
-            "description": "Central banks are back in the spotlight as the Federal Reserve signals another interest rate hike, which keeps pressure on bond yields and short term income options. That puts steady dividend payers in focus for anyone who wants cash flow that is not reset at…",
-            "source": "Biztoc.com",
-            "published_at": "2026-11-27T12:38:10Z",
-            "url": "https://biztoc.com/x/b4bdc27ede08e0a3",
-            "sentiment_score": 0.4981,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Elizabeth Warren is at the peak of her power",
-            "description": "Elizabeth Warren is entering the most powerful chapter of her Senate career, and she’s not waiting for a gavel to wield her influence.\nAlready poised to chair the Senate Banking Committee, where she will have broad oversight of Wall Street, the Federal Reserv…",
-            "source": "Biztoc.com",
-            "published_at": "2026-11-27T12:06:20Z",
-            "url": "https://biztoc.com/x/a27562034ac2aff0",
-            "sentiment_score": 0.1872,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
-            "description": "The November selloff has so far pushed the S&P 500 into a correction. History shows that a correction doesn't always lead to a bear market, or a recession.",
-            "source": "CNBC",
-            "published_at": "2026-11-27T12:06:17Z",
-            "url": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
-            "sentiment_score": -0.1264,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "ECB's gender gap set to widen further after Lagarde exit",
-            "description": "The European Central Bank is on course to become the most male-dominated major central bank in the world when President Christine Lagarde leaves in February, a jarring outcome for an institution that has spent years promoting gender balance.",
-            "source": "RTE",
-            "published_at": "2026-11-27T12:03:09Z",
-            "url": "https://www.rte.ie/news/business/2026/1127/1600895-ecbs-gender-gap-set-to-widen-further-after-lagarde-exit/",
-            "sentiment_score": 0.1084,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Trump has found something to blame for his midterm loss: ‘Fake’ growth numbers out of Howard Lutnick’s Commerce Department",
-            "description": "President Trump is blasting the Bureau of Economic Analysis (BEA) which sits under Howard Lutnick’s commerce department.",
-            "source": "Fortune",
-            "published_at": "2026-11-27T11:51:51Z",
-            "url": "https://fortune.com/2026/11/27/trump-blasts-bea-growth-data-midterm-election-lutnick/",
-            "sentiment_score": -0.1912,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "RBI gold share in forex reserves falls below 14% after price correction",
-            "description": "Gold’s share in India’s forex reserves fell to 13.98% by November 13, as prices dropped from their January peak while RBI gold holdings stayed nearly unchanged.",
-            "source": "BusinessLine",
-            "published_at": "2026-11-27T11:48:08Z",
-            "url": "https://www.thehindubusinessline.com/data-stories/data-focus/rbi-gold-share-in-forex-reserves-falls-below-14-after-price-correction/article71750525.ece",
-            "sentiment_score": 0.296,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Gold prices: Is the correction over? HSBC warns bullion could test $3,400 as global equity markets remain under pressure",
-            "description": "HSBC warns that gold prices may fall further, with $3,400 an ounce emerging as a key level to watch. The bank says it is too early to call a bottom as equity market weakness, a stronger US dollar and interest rate uncertainty weigh on bullion.",
-            "source": "Livemint",
-            "published_at": "2026-11-27T11:47:58Z",
-            "url": "https://www.livemint.com/money/personal-finance/gold-prices-is-the-correction-over-hsbc-warns-bullion-could-test-3-400-as-global-equity-markets-remain-under-pressure-11795779330096.html",
-            "sentiment_score": -0.2673,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "5 timeless investing lessons from Warren Buffett’s 1977 letter decoding how inflation eats into equity returns",
-            "description": "Warren Buffett’s 1977 Berkshire Hathaway shareholder letter offers timeless investing lessons on inflation, business costs, profitability, return on equity and valuations. Discover how investors can assess financial strength, protect returns and make smarter …",
-            "source": "Livemint",
-            "published_at": "2026-11-27T11:25:50Z",
-            "url": "https://www.livemint.com/money/personal-finance/5-timeless-investing-lessons-from-warren-buffett-s-1977-letter-decoding-how-inflation-eats-into-equity-returns-11795777925021.html",
-            "sentiment_score": 0.2616,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
           }
         ]
       },
-      "net_score": 0.0649,
-      "bias": "ไม่มีความเอียงชัดเจนจากข่าว (สัญญาณอ่อน/เป็นกลาง)",
+      "net_score": 0.1845,
+      "bias": "เอียงบวกต่อ GBP (มีแนวโน้มหนุนราคาขึ้น)",
       "signal_risk_evaluation": {
-        "confidence_level": "ต่ำ",
-        "reason": "คะแนน sentiment อ่อน ไม่ชัดเจนพอ",
+        "confidence_level": "ปานกลาง",
+        "reason": "มีความเอียงพอสมควร แต่ควรยืนยันด้วย technical analysis ร่วมด้วย",
         "warning": "คำเตือน: สัญญาณจากข่าวเพียงอย่างเดียวไม่ควรใช้ตัดสินใจเข้าเทรด ควรใช้ร่วมกับ technical analysis, risk management ที่เข้มงวด และไม่ควรถือเป็นคำแนะนำการลงทุน"
       }
     },
@@ -983,7 +1013,7 @@
       "confidence": "-",
       "reason": "ไม่มีเทรนด์ชัด (MA กับ MACD ขัดกัน) — ไม่เทรดตอนไม่มีเทรนด์"
     },
-    "generated_at": "2026-11-29T00:23:28.886345+00:00"
+    "generated_at": "2026-11-29T08:33:50.695745+00:00"
   },
   {
     "pair": "USDJPY",
@@ -992,10 +1022,110 @@
       "base_currency": "USD",
       "quote_currency": "JPY",
       "base_sentiment": {
-        "average_score": 0.0911,
+        "average_score": 0.0846,
         "label": "บวกเล็กน้อย",
         "article_count": 30,
         "scored_articles": [
+          {
+            "currency": "USD",
+            "title": "Gold and silver prices recover, but Fed rate-hike risks persist: Where could prices head in six months? Expert views",
+            "description": "Gold and silver prices have rebounded after a sharp correction, but expectations of further US Federal Reserve rate hikes could limit their recovery. Expert shares the outlook for both precious metals and where prices could head over the next six and 12 month…",
+            "source": "Livemint",
+            "published_at": "2026-11-28T08:24:46Z",
+            "url": "https://www.livemint.com/money/personal-finance/gold-and-silver-prices-recover-but-fed-rate-hike-risks-persist-where-could-prices-head-in-six-months-expert-views-11795851043267.html",
+            "sentiment_score": -0.0242,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "RBI steps up gold loan scrutiny as bullion rout signals borrower stress",
+            "description": "The central bank is reviewing asset quality, borrower stress and loan-to-value ratios as a 30 per cent fall in gold prices raises concerns over collateral backing gold loans",
+            "source": "Business Standard",
+            "published_at": "2026-11-28T08:14:19Z",
+            "url": "https://www.business-standard.com/finance/news/rbi-checks-gold-loan-collateral-cover-amid-sharp-fall-in-bullion-prices-126112800358_1.html",
+            "sentiment_score": -0.3105,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Gold rally puzzles investors: Prices rise despite stronger dollar and higher yields; expert sees ₹1.50 lakh in one year",
+            "description": "Gold prices are recovering despite a stronger US dollar and rising Treasury yields. With the Federal Reserve's December policy decision approaching, experts assess the outlook for gold prices.&nbsp;",
+            "source": "Livemint",
+            "published_at": "2026-11-28T07:22:02Z",
+            "url": "https://www.livemint.com/money/personal-finance/gold-rally-puzzles-investors-prices-rise-despite-stronger-dollar-and-higher-yields-expert-sees-1-50-lakh-in-one-year-11795846655349.html",
+            "sentiment_score": -0.2343,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Gold, silver prices today, 28 November: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
+            "description": "Gold and silver prices today, 28 November: Check latest 24K, 22K gold and 999 silver retail rates across Delhi, Mumbai, Kolkata and other major Indian cities, along with MCX market updates.",
+            "source": "Livemint",
+            "published_at": "2026-11-28T05:38:17Z",
+            "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-28-november-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11795842197606.html",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "Trump and Nvidia: Good for stocks, worrying for investors?",
+            "description": "The US president’s intervention ‘sounds much more like Beijing than Washington’",
+            "source": "The Irish Times",
+            "published_at": "2026-11-28T05:23:00Z",
+            "url": "https://www.irishtimes.com/your-money/2026/11/28/trump-and-nvidia-good-for-stocks-worrying-for-investors/",
+            "sentiment_score": 0.2156,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Gold pares gains as Fed hike risks linger, eyes first weekly rise in three weeks",
+            "description": "Gold prices saw a notable uptick as investors seized the opportunity for bargain purchases, despite a robust US dollar and escalating yields causing some hesitance. After reaching a 15-month low recently, spot gold has recorded a potential weekly increase of …",
+            "source": "Economictimes.com",
+            "published_at": "2026-11-28T03:52:36Z",
+            "url": "https://m.economictimes.com/markets/commodities/news/gold-pares-gains-as-fed-hike-risks-linger-eyes-first-weekly-rise-in-three-weeks/articleshow/136237788.cms",
+            "sentiment_score": 0.1725,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Dollar set for weekly gain as risk appetite returns",
+            "description": "The Australian dollar and other risk-sensitive currencies strengthened on Friday, buoyed by a positive shift in market sentiment. The US dollar also noted slight gains for the week amid ongoing volatility in equity markets. Anticipation surrounding future Fed…",
+            "source": "Economictimes.com",
+            "published_at": "2026-11-28T03:51:52Z",
+            "url": "https://m.economictimes.com/markets/forex/forex-news/dollar-set-for-weekly-gain-as-risk-appetite-returns/articleshow/136237831.cms",
+            "sentiment_score": 0.4736,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "European shares log strong weekly gains; markets await Spanish election",
+            "description": "Investors in Europe are feeling optimistic as the benchmark share index climbs to a one-week high, with the pan-European STOXX 600 index up 1% after earlier losses. All eyes are now on Spain's upcoming snap election, which could reshape political landscapes i…",
+            "source": "Economictimes.com",
+            "published_at": "2026-11-28T03:48:20Z",
+            "url": "https://m.economictimes.com/markets/us-stocks/news/european-shares-log-strong-weekly-gains-markets-await-spanish-election/articleshow/136237685.cms",
+            "sentiment_score": 0.6606,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Wall St Week Ahead: Volatile stock market confronts jobs data, rate view as next tests",
+            "description": "Investor anxiety rises in response to ongoing fluctuations in AI stocks as the U.S. employment report draws near. The labor market data expected next week could significantly influence the Federal Reserve's interest rate strategies. Although Nvidia CEO Jensen…",
+            "source": "Economictimes.com",
+            "published_at": "2026-11-28T03:47:47Z",
+            "url": "https://m.economictimes.com/markets/us-stocks/news/wall-st-week-ahead-volatile-stock-market-confronts-jobs-data-rate-view-as-next-tests/articleshow/136237710.cms",
+            "sentiment_score": -0.063,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "3 US Financial Stocks Retail Investors Are Watching For Higher Cash Yields",
+            "description": "Higher inflation, stubbornly strong US growth and a Federal Reserve that looks comfortable keeping rates elevated for longer are rewarding patient holders of cash and short-term yield, while stretching valuations for longer-duration bets. That mix creates an …",
+            "source": "Biztoc.com",
+            "published_at": "2026-11-28T00:44:27Z",
+            "url": "https://biztoc.com/x/925ac1e09f7e17a0",
+            "sentiment_score": 0.2719,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
           {
             "currency": "USD",
             "title": "US pushed Venezuela, Iraq to quit OPEC to boost oil output: Report",
@@ -1195,106 +1325,6 @@
             "url": "https://www.ibtimes.com.au/wall-street-black-friday-shortened-trading-session-1879474",
             "sentiment_score": 0.1264,
             "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Bought gold or silver at peak? ETFs plunge up to 62% as late investors bear the brunt of sharp correction",
-            "description": "The correction has also exposed the risks of chasing assets after a sharp rally, with late investors bearing a disproportionate share of the losses.",
-            "source": "Livemint",
-            "published_at": "2026-11-27T13:54:50Z",
-            "url": "https://www.livemint.com/money/personal-finance/bought-gold-or-silver-at-peak-etfs-plunge-up-to-62-as-late-investors-bear-the-brunt-of-sharp-correction-11795782657816.html",
-            "sentiment_score": -0.0888,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "5 brutal retirement truths that give rich US boomers a big advantage. Can you face the music in 2027?",
-            "description": "Moneywise and Yahoo Finance LLC may earn commission or revenue through links in the content below.\nAmericans 55 and older collectively hold a whopping $140 trillion in aggregate wealth, according to Federal Reserve data (1). That's roughly three-quarters of t…",
-            "source": "Biztoc.com",
-            "published_at": "2026-11-27T12:38:42Z",
-            "url": "https://biztoc.com/x/2129153d88adcab1",
-            "sentiment_score": 0.5056,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "3 Great Dividend Stocks To Own In November 2026",
-            "description": "Central banks are back in the spotlight as the Federal Reserve signals another interest rate hike, which keeps pressure on bond yields and short term income options. That puts steady dividend payers in focus for anyone who wants cash flow that is not reset at…",
-            "source": "Biztoc.com",
-            "published_at": "2026-11-27T12:38:10Z",
-            "url": "https://biztoc.com/x/b4bdc27ede08e0a3",
-            "sentiment_score": 0.4981,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Elizabeth Warren is at the peak of her power",
-            "description": "Elizabeth Warren is entering the most powerful chapter of her Senate career, and she’s not waiting for a gavel to wield her influence.\nAlready poised to chair the Senate Banking Committee, where she will have broad oversight of Wall Street, the Federal Reserv…",
-            "source": "Biztoc.com",
-            "published_at": "2026-11-27T12:06:20Z",
-            "url": "https://biztoc.com/x/a27562034ac2aff0",
-            "sentiment_score": 0.1872,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
-            "description": "The November selloff has so far pushed the S&P 500 into a correction. History shows that a correction doesn't always lead to a bear market, or a recession.",
-            "source": "CNBC",
-            "published_at": "2026-11-27T12:06:17Z",
-            "url": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
-            "sentiment_score": -0.1264,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "ECB's gender gap set to widen further after Lagarde exit",
-            "description": "The European Central Bank is on course to become the most male-dominated major central bank in the world when President Christine Lagarde leaves in February, a jarring outcome for an institution that has spent years promoting gender balance.",
-            "source": "RTE",
-            "published_at": "2026-11-27T12:03:09Z",
-            "url": "https://www.rte.ie/news/business/2026/1127/1600895-ecbs-gender-gap-set-to-widen-further-after-lagarde-exit/",
-            "sentiment_score": 0.1084,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Trump has found something to blame for his midterm loss: ‘Fake’ growth numbers out of Howard Lutnick’s Commerce Department",
-            "description": "President Trump is blasting the Bureau of Economic Analysis (BEA) which sits under Howard Lutnick’s commerce department.",
-            "source": "Fortune",
-            "published_at": "2026-11-27T11:51:51Z",
-            "url": "https://fortune.com/2026/11/27/trump-blasts-bea-growth-data-midterm-election-lutnick/",
-            "sentiment_score": -0.1912,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "RBI gold share in forex reserves falls below 14% after price correction",
-            "description": "Gold’s share in India’s forex reserves fell to 13.98% by November 13, as prices dropped from their January peak while RBI gold holdings stayed nearly unchanged.",
-            "source": "BusinessLine",
-            "published_at": "2026-11-27T11:48:08Z",
-            "url": "https://www.thehindubusinessline.com/data-stories/data-focus/rbi-gold-share-in-forex-reserves-falls-below-14-after-price-correction/article71750525.ece",
-            "sentiment_score": 0.296,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Gold prices: Is the correction over? HSBC warns bullion could test $3,400 as global equity markets remain under pressure",
-            "description": "HSBC warns that gold prices may fall further, with $3,400 an ounce emerging as a key level to watch. The bank says it is too early to call a bottom as equity market weakness, a stronger US dollar and interest rate uncertainty weigh on bullion.",
-            "source": "Livemint",
-            "published_at": "2026-11-27T11:47:58Z",
-            "url": "https://www.livemint.com/money/personal-finance/gold-prices-is-the-correction-over-hsbc-warns-bullion-could-test-3-400-as-global-equity-markets-remain-under-pressure-11795779330096.html",
-            "sentiment_score": -0.2673,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "5 timeless investing lessons from Warren Buffett’s 1977 letter decoding how inflation eats into equity returns",
-            "description": "Warren Buffett’s 1977 Berkshire Hathaway shareholder letter offers timeless investing lessons on inflation, business costs, profitability, return on equity and valuations. Discover how investors can assess financial strength, protect returns and make smarter …",
-            "source": "Livemint",
-            "published_at": "2026-11-27T11:25:50Z",
-            "url": "https://www.livemint.com/money/personal-finance/5-timeless-investing-lessons-from-warren-buffett-s-1977-letter-decoding-how-inflation-eats-into-equity-returns-11795777925021.html",
-            "sentiment_score": 0.2616,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
           }
         ]
       },
@@ -1375,7 +1405,7 @@
           }
         ]
       },
-      "net_score": 0.0273,
+      "net_score": 0.0208,
       "bias": "ไม่มีความเอียงชัดเจนจากข่าว (สัญญาณอ่อน/เป็นกลาง)",
       "signal_risk_evaluation": {
         "confidence_level": "ต่ำ",
@@ -1406,7 +1436,7 @@
       "confidence": "-",
       "reason": "ไม่มีเทรนด์ชัด (MA กับ MACD ขัดกัน) — ไม่เทรดตอนไม่มีเทรนด์"
     },
-    "generated_at": "2026-11-29T00:23:28.886345+00:00"
+    "generated_at": "2026-11-29T08:33:50.695745+00:00"
   },
   {
     "pair": "AUDUSD",
@@ -1442,10 +1472,110 @@
         ]
       },
       "quote_sentiment": {
-        "average_score": 0.0911,
+        "average_score": 0.0846,
         "label": "บวกเล็กน้อย",
         "article_count": 30,
         "scored_articles": [
+          {
+            "currency": "USD",
+            "title": "Gold and silver prices recover, but Fed rate-hike risks persist: Where could prices head in six months? Expert views",
+            "description": "Gold and silver prices have rebounded after a sharp correction, but expectations of further US Federal Reserve rate hikes could limit their recovery. Expert shares the outlook for both precious metals and where prices could head over the next six and 12 month…",
+            "source": "Livemint",
+            "published_at": "2026-11-28T08:24:46Z",
+            "url": "https://www.livemint.com/money/personal-finance/gold-and-silver-prices-recover-but-fed-rate-hike-risks-persist-where-could-prices-head-in-six-months-expert-views-11795851043267.html",
+            "sentiment_score": -0.0242,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "RBI steps up gold loan scrutiny as bullion rout signals borrower stress",
+            "description": "The central bank is reviewing asset quality, borrower stress and loan-to-value ratios as a 30 per cent fall in gold prices raises concerns over collateral backing gold loans",
+            "source": "Business Standard",
+            "published_at": "2026-11-28T08:14:19Z",
+            "url": "https://www.business-standard.com/finance/news/rbi-checks-gold-loan-collateral-cover-amid-sharp-fall-in-bullion-prices-126112800358_1.html",
+            "sentiment_score": -0.3105,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Gold rally puzzles investors: Prices rise despite stronger dollar and higher yields; expert sees ₹1.50 lakh in one year",
+            "description": "Gold prices are recovering despite a stronger US dollar and rising Treasury yields. With the Federal Reserve's December policy decision approaching, experts assess the outlook for gold prices.&nbsp;",
+            "source": "Livemint",
+            "published_at": "2026-11-28T07:22:02Z",
+            "url": "https://www.livemint.com/money/personal-finance/gold-rally-puzzles-investors-prices-rise-despite-stronger-dollar-and-higher-yields-expert-sees-1-50-lakh-in-one-year-11795846655349.html",
+            "sentiment_score": -0.2343,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Gold, silver prices today, 28 November: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
+            "description": "Gold and silver prices today, 28 November: Check latest 24K, 22K gold and 999 silver retail rates across Delhi, Mumbai, Kolkata and other major Indian cities, along with MCX market updates.",
+            "source": "Livemint",
+            "published_at": "2026-11-28T05:38:17Z",
+            "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-28-november-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11795842197606.html",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "Trump and Nvidia: Good for stocks, worrying for investors?",
+            "description": "The US president’s intervention ‘sounds much more like Beijing than Washington’",
+            "source": "The Irish Times",
+            "published_at": "2026-11-28T05:23:00Z",
+            "url": "https://www.irishtimes.com/your-money/2026/11/28/trump-and-nvidia-good-for-stocks-worrying-for-investors/",
+            "sentiment_score": 0.2156,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Gold pares gains as Fed hike risks linger, eyes first weekly rise in three weeks",
+            "description": "Gold prices saw a notable uptick as investors seized the opportunity for bargain purchases, despite a robust US dollar and escalating yields causing some hesitance. After reaching a 15-month low recently, spot gold has recorded a potential weekly increase of …",
+            "source": "Economictimes.com",
+            "published_at": "2026-11-28T03:52:36Z",
+            "url": "https://m.economictimes.com/markets/commodities/news/gold-pares-gains-as-fed-hike-risks-linger-eyes-first-weekly-rise-in-three-weeks/articleshow/136237788.cms",
+            "sentiment_score": 0.1725,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Dollar set for weekly gain as risk appetite returns",
+            "description": "The Australian dollar and other risk-sensitive currencies strengthened on Friday, buoyed by a positive shift in market sentiment. The US dollar also noted slight gains for the week amid ongoing volatility in equity markets. Anticipation surrounding future Fed…",
+            "source": "Economictimes.com",
+            "published_at": "2026-11-28T03:51:52Z",
+            "url": "https://m.economictimes.com/markets/forex/forex-news/dollar-set-for-weekly-gain-as-risk-appetite-returns/articleshow/136237831.cms",
+            "sentiment_score": 0.4736,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "European shares log strong weekly gains; markets await Spanish election",
+            "description": "Investors in Europe are feeling optimistic as the benchmark share index climbs to a one-week high, with the pan-European STOXX 600 index up 1% after earlier losses. All eyes are now on Spain's upcoming snap election, which could reshape political landscapes i…",
+            "source": "Economictimes.com",
+            "published_at": "2026-11-28T03:48:20Z",
+            "url": "https://m.economictimes.com/markets/us-stocks/news/european-shares-log-strong-weekly-gains-markets-await-spanish-election/articleshow/136237685.cms",
+            "sentiment_score": 0.6606,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Wall St Week Ahead: Volatile stock market confronts jobs data, rate view as next tests",
+            "description": "Investor anxiety rises in response to ongoing fluctuations in AI stocks as the U.S. employment report draws near. The labor market data expected next week could significantly influence the Federal Reserve's interest rate strategies. Although Nvidia CEO Jensen…",
+            "source": "Economictimes.com",
+            "published_at": "2026-11-28T03:47:47Z",
+            "url": "https://m.economictimes.com/markets/us-stocks/news/wall-st-week-ahead-volatile-stock-market-confronts-jobs-data-rate-view-as-next-tests/articleshow/136237710.cms",
+            "sentiment_score": -0.063,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "3 US Financial Stocks Retail Investors Are Watching For Higher Cash Yields",
+            "description": "Higher inflation, stubbornly strong US growth and a Federal Reserve that looks comfortable keeping rates elevated for longer are rewarding patient holders of cash and short-term yield, while stretching valuations for longer-duration bets. That mix creates an …",
+            "source": "Biztoc.com",
+            "published_at": "2026-11-28T00:44:27Z",
+            "url": "https://biztoc.com/x/925ac1e09f7e17a0",
+            "sentiment_score": 0.2719,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
           {
             "currency": "USD",
             "title": "US pushed Venezuela, Iraq to quit OPEC to boost oil output: Report",
@@ -1645,110 +1775,10 @@
             "url": "https://www.ibtimes.com.au/wall-street-black-friday-shortened-trading-session-1879474",
             "sentiment_score": 0.1264,
             "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Bought gold or silver at peak? ETFs plunge up to 62% as late investors bear the brunt of sharp correction",
-            "description": "The correction has also exposed the risks of chasing assets after a sharp rally, with late investors bearing a disproportionate share of the losses.",
-            "source": "Livemint",
-            "published_at": "2026-11-27T13:54:50Z",
-            "url": "https://www.livemint.com/money/personal-finance/bought-gold-or-silver-at-peak-etfs-plunge-up-to-62-as-late-investors-bear-the-brunt-of-sharp-correction-11795782657816.html",
-            "sentiment_score": -0.0888,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "5 brutal retirement truths that give rich US boomers a big advantage. Can you face the music in 2027?",
-            "description": "Moneywise and Yahoo Finance LLC may earn commission or revenue through links in the content below.\nAmericans 55 and older collectively hold a whopping $140 trillion in aggregate wealth, according to Federal Reserve data (1). That's roughly three-quarters of t…",
-            "source": "Biztoc.com",
-            "published_at": "2026-11-27T12:38:42Z",
-            "url": "https://biztoc.com/x/2129153d88adcab1",
-            "sentiment_score": 0.5056,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "3 Great Dividend Stocks To Own In November 2026",
-            "description": "Central banks are back in the spotlight as the Federal Reserve signals another interest rate hike, which keeps pressure on bond yields and short term income options. That puts steady dividend payers in focus for anyone who wants cash flow that is not reset at…",
-            "source": "Biztoc.com",
-            "published_at": "2026-11-27T12:38:10Z",
-            "url": "https://biztoc.com/x/b4bdc27ede08e0a3",
-            "sentiment_score": 0.4981,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Elizabeth Warren is at the peak of her power",
-            "description": "Elizabeth Warren is entering the most powerful chapter of her Senate career, and she’s not waiting for a gavel to wield her influence.\nAlready poised to chair the Senate Banking Committee, where she will have broad oversight of Wall Street, the Federal Reserv…",
-            "source": "Biztoc.com",
-            "published_at": "2026-11-27T12:06:20Z",
-            "url": "https://biztoc.com/x/a27562034ac2aff0",
-            "sentiment_score": 0.1872,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
-            "description": "The November selloff has so far pushed the S&P 500 into a correction. History shows that a correction doesn't always lead to a bear market, or a recession.",
-            "source": "CNBC",
-            "published_at": "2026-11-27T12:06:17Z",
-            "url": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
-            "sentiment_score": -0.1264,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "ECB's gender gap set to widen further after Lagarde exit",
-            "description": "The European Central Bank is on course to become the most male-dominated major central bank in the world when President Christine Lagarde leaves in February, a jarring outcome for an institution that has spent years promoting gender balance.",
-            "source": "RTE",
-            "published_at": "2026-11-27T12:03:09Z",
-            "url": "https://www.rte.ie/news/business/2026/1127/1600895-ecbs-gender-gap-set-to-widen-further-after-lagarde-exit/",
-            "sentiment_score": 0.1084,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Trump has found something to blame for his midterm loss: ‘Fake’ growth numbers out of Howard Lutnick’s Commerce Department",
-            "description": "President Trump is blasting the Bureau of Economic Analysis (BEA) which sits under Howard Lutnick’s commerce department.",
-            "source": "Fortune",
-            "published_at": "2026-11-27T11:51:51Z",
-            "url": "https://fortune.com/2026/11/27/trump-blasts-bea-growth-data-midterm-election-lutnick/",
-            "sentiment_score": -0.1912,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "RBI gold share in forex reserves falls below 14% after price correction",
-            "description": "Gold’s share in India’s forex reserves fell to 13.98% by November 13, as prices dropped from their January peak while RBI gold holdings stayed nearly unchanged.",
-            "source": "BusinessLine",
-            "published_at": "2026-11-27T11:48:08Z",
-            "url": "https://www.thehindubusinessline.com/data-stories/data-focus/rbi-gold-share-in-forex-reserves-falls-below-14-after-price-correction/article71750525.ece",
-            "sentiment_score": 0.296,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Gold prices: Is the correction over? HSBC warns bullion could test $3,400 as global equity markets remain under pressure",
-            "description": "HSBC warns that gold prices may fall further, with $3,400 an ounce emerging as a key level to watch. The bank says it is too early to call a bottom as equity market weakness, a stronger US dollar and interest rate uncertainty weigh on bullion.",
-            "source": "Livemint",
-            "published_at": "2026-11-27T11:47:58Z",
-            "url": "https://www.livemint.com/money/personal-finance/gold-prices-is-the-correction-over-hsbc-warns-bullion-could-test-3-400-as-global-equity-markets-remain-under-pressure-11795779330096.html",
-            "sentiment_score": -0.2673,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "5 timeless investing lessons from Warren Buffett’s 1977 letter decoding how inflation eats into equity returns",
-            "description": "Warren Buffett’s 1977 Berkshire Hathaway shareholder letter offers timeless investing lessons on inflation, business costs, profitability, return on equity and valuations. Discover how investors can assess financial strength, protect returns and make smarter …",
-            "source": "Livemint",
-            "published_at": "2026-11-27T11:25:50Z",
-            "url": "https://www.livemint.com/money/personal-finance/5-timeless-investing-lessons-from-warren-buffett-s-1977-letter-decoding-how-inflation-eats-into-equity-returns-11795777925021.html",
-            "sentiment_score": 0.2616,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
           }
         ]
       },
-      "net_score": 0.1748,
+      "net_score": 0.1813,
       "bias": "เอียงบวกต่อ AUD (มีแนวโน้มหนุนราคาขึ้น)",
       "signal_risk_evaluation": {
         "confidence_level": "ปานกลาง",
@@ -1779,7 +1809,7 @@
       "confidence": "-",
       "reason": "ไม่มีเทรนด์ชัด (MA กับ MACD ขัดกัน) — ไม่เทรดตอนไม่มีเทรนด์"
     },
-    "generated_at": "2026-11-29T00:23:28.886345+00:00"
+    "generated_at": "2026-11-29T08:33:50.695745+00:00"
   },
   {
     "pair": "XAUUSD",
@@ -1788,10 +1818,60 @@
       "base_currency": "XAU",
       "quote_currency": "USD",
       "base_sentiment": {
-        "average_score": 0.2034,
+        "average_score": 0.1323,
         "label": "บวกเล็กน้อย",
-        "article_count": 20,
+        "article_count": 25,
         "scored_articles": [
+          {
+            "currency": "XAU",
+            "title": "Today’s Gold Rate: Latest gold prices in Coimbatore, Nagpur, Jaipur & other cities",
+            "description": "Gold Price Today, November 28, 2026: Check 22K and 24K gold rates in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow and Chandigarh.",
+            "source": "BusinessLine",
+            "published_at": "2026-11-28T08:18:47Z",
+            "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-november-28-2026/article71753949.ece",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "XAU",
+            "title": "Today’s Gold Rate, November 28: Check Gold Rates in Delhi, Mumbai, Chennai",
+            "description": "Gold Price Today, November 28, 2026: Check 22K and 24K gold rates in Delhi, Mumbai, Chennai, Kolkata, Bengaluru, Hyderabad and Pune.",
+            "source": "BusinessLine",
+            "published_at": "2026-11-28T08:12:32Z",
+            "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-november-28-2026/article71753948.ece",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "XAU",
+            "title": "Gold rally puzzles investors: Prices rise despite stronger dollar and higher yields; expert sees ₹1.50 lakh in one year",
+            "description": "Gold prices are recovering despite a stronger US dollar and rising Treasury yields. With the Federal Reserve's December policy decision approaching, experts assess the outlook for gold prices.&nbsp;",
+            "source": "Livemint",
+            "published_at": "2026-11-28T07:22:02Z",
+            "url": "https://www.livemint.com/money/personal-finance/gold-rally-puzzles-investors-prices-rise-despite-stronger-dollar-and-higher-yields-expert-sees-1-50-lakh-in-one-year-11795846655349.html",
+            "sentiment_score": -0.2343,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "XAU",
+            "title": "Gold pares gains as Fed hike risks linger, eyes first weekly rise in three weeks",
+            "description": "Gold prices saw a notable uptick as investors seized the opportunity for bargain purchases, despite a robust US dollar and escalating yields causing some hesitance. After reaching a 15-month low recently, spot gold has recorded a potential weekly increase of …",
+            "source": "Economictimes.com",
+            "published_at": "2026-11-28T03:52:36Z",
+            "url": "https://m.economictimes.com/markets/commodities/news/gold-pares-gains-as-fed-hike-risks-linger-eyes-first-weekly-rise-in-three-weeks/articleshow/136237788.cms",
+            "sentiment_score": 0.1725,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "XAU",
+            "title": "Economic Digest: A Snapshot of Nepal’s Business News",
+            "description": "KATHMANDU: Economic Digest presents a brief yet comprehensive roundup of major business developments in Nepal, delivered in clear and accessible summaries. Nepal’s latest developments reflect a mixed picture of economic uncertainty, policy adjustments, infras…",
+            "source": "Khabarhub.com",
+            "published_at": "2026-11-28T02:15:25Z",
+            "url": "https://english.khabarhub.com/2026/28/577311/",
+            "sentiment_score": 0.0888,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
           {
             "currency": "XAU",
             "title": "Gold pares gains as Fed-hike risks linger, eyes first weekly rise in three weeks",
@@ -1995,10 +2075,110 @@
         ]
       },
       "quote_sentiment": {
-        "average_score": 0.0911,
+        "average_score": 0.0846,
         "label": "บวกเล็กน้อย",
         "article_count": 30,
         "scored_articles": [
+          {
+            "currency": "USD",
+            "title": "Gold and silver prices recover, but Fed rate-hike risks persist: Where could prices head in six months? Expert views",
+            "description": "Gold and silver prices have rebounded after a sharp correction, but expectations of further US Federal Reserve rate hikes could limit their recovery. Expert shares the outlook for both precious metals and where prices could head over the next six and 12 month…",
+            "source": "Livemint",
+            "published_at": "2026-11-28T08:24:46Z",
+            "url": "https://www.livemint.com/money/personal-finance/gold-and-silver-prices-recover-but-fed-rate-hike-risks-persist-where-could-prices-head-in-six-months-expert-views-11795851043267.html",
+            "sentiment_score": -0.0242,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "RBI steps up gold loan scrutiny as bullion rout signals borrower stress",
+            "description": "The central bank is reviewing asset quality, borrower stress and loan-to-value ratios as a 30 per cent fall in gold prices raises concerns over collateral backing gold loans",
+            "source": "Business Standard",
+            "published_at": "2026-11-28T08:14:19Z",
+            "url": "https://www.business-standard.com/finance/news/rbi-checks-gold-loan-collateral-cover-amid-sharp-fall-in-bullion-prices-126112800358_1.html",
+            "sentiment_score": -0.3105,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Gold rally puzzles investors: Prices rise despite stronger dollar and higher yields; expert sees ₹1.50 lakh in one year",
+            "description": "Gold prices are recovering despite a stronger US dollar and rising Treasury yields. With the Federal Reserve's December policy decision approaching, experts assess the outlook for gold prices.&nbsp;",
+            "source": "Livemint",
+            "published_at": "2026-11-28T07:22:02Z",
+            "url": "https://www.livemint.com/money/personal-finance/gold-rally-puzzles-investors-prices-rise-despite-stronger-dollar-and-higher-yields-expert-sees-1-50-lakh-in-one-year-11795846655349.html",
+            "sentiment_score": -0.2343,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Gold, silver prices today, 28 November: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
+            "description": "Gold and silver prices today, 28 November: Check latest 24K, 22K gold and 999 silver retail rates across Delhi, Mumbai, Kolkata and other major Indian cities, along with MCX market updates.",
+            "source": "Livemint",
+            "published_at": "2026-11-28T05:38:17Z",
+            "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-28-november-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11795842197606.html",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "Trump and Nvidia: Good for stocks, worrying for investors?",
+            "description": "The US president’s intervention ‘sounds much more like Beijing than Washington’",
+            "source": "The Irish Times",
+            "published_at": "2026-11-28T05:23:00Z",
+            "url": "https://www.irishtimes.com/your-money/2026/11/28/trump-and-nvidia-good-for-stocks-worrying-for-investors/",
+            "sentiment_score": 0.2156,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Gold pares gains as Fed hike risks linger, eyes first weekly rise in three weeks",
+            "description": "Gold prices saw a notable uptick as investors seized the opportunity for bargain purchases, despite a robust US dollar and escalating yields causing some hesitance. After reaching a 15-month low recently, spot gold has recorded a potential weekly increase of …",
+            "source": "Economictimes.com",
+            "published_at": "2026-11-28T03:52:36Z",
+            "url": "https://m.economictimes.com/markets/commodities/news/gold-pares-gains-as-fed-hike-risks-linger-eyes-first-weekly-rise-in-three-weeks/articleshow/136237788.cms",
+            "sentiment_score": 0.1725,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Dollar set for weekly gain as risk appetite returns",
+            "description": "The Australian dollar and other risk-sensitive currencies strengthened on Friday, buoyed by a positive shift in market sentiment. The US dollar also noted slight gains for the week amid ongoing volatility in equity markets. Anticipation surrounding future Fed…",
+            "source": "Economictimes.com",
+            "published_at": "2026-11-28T03:51:52Z",
+            "url": "https://m.economictimes.com/markets/forex/forex-news/dollar-set-for-weekly-gain-as-risk-appetite-returns/articleshow/136237831.cms",
+            "sentiment_score": 0.4736,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "European shares log strong weekly gains; markets await Spanish election",
+            "description": "Investors in Europe are feeling optimistic as the benchmark share index climbs to a one-week high, with the pan-European STOXX 600 index up 1% after earlier losses. All eyes are now on Spain's upcoming snap election, which could reshape political landscapes i…",
+            "source": "Economictimes.com",
+            "published_at": "2026-11-28T03:48:20Z",
+            "url": "https://m.economictimes.com/markets/us-stocks/news/european-shares-log-strong-weekly-gains-markets-await-spanish-election/articleshow/136237685.cms",
+            "sentiment_score": 0.6606,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Wall St Week Ahead: Volatile stock market confronts jobs data, rate view as next tests",
+            "description": "Investor anxiety rises in response to ongoing fluctuations in AI stocks as the U.S. employment report draws near. The labor market data expected next week could significantly influence the Federal Reserve's interest rate strategies. Although Nvidia CEO Jensen…",
+            "source": "Economictimes.com",
+            "published_at": "2026-11-28T03:47:47Z",
+            "url": "https://m.economictimes.com/markets/us-stocks/news/wall-st-week-ahead-volatile-stock-market-confronts-jobs-data-rate-view-as-next-tests/articleshow/136237710.cms",
+            "sentiment_score": -0.063,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "3 US Financial Stocks Retail Investors Are Watching For Higher Cash Yields",
+            "description": "Higher inflation, stubbornly strong US growth and a Federal Reserve that looks comfortable keeping rates elevated for longer are rewarding patient holders of cash and short-term yield, while stretching valuations for longer-duration bets. That mix creates an …",
+            "source": "Biztoc.com",
+            "published_at": "2026-11-28T00:44:27Z",
+            "url": "https://biztoc.com/x/925ac1e09f7e17a0",
+            "sentiment_score": 0.2719,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
           {
             "currency": "USD",
             "title": "US pushed Venezuela, Iraq to quit OPEC to boost oil output: Report",
@@ -2198,110 +2378,10 @@
             "url": "https://www.ibtimes.com.au/wall-street-black-friday-shortened-trading-session-1879474",
             "sentiment_score": 0.1264,
             "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Bought gold or silver at peak? ETFs plunge up to 62% as late investors bear the brunt of sharp correction",
-            "description": "The correction has also exposed the risks of chasing assets after a sharp rally, with late investors bearing a disproportionate share of the losses.",
-            "source": "Livemint",
-            "published_at": "2026-11-27T13:54:50Z",
-            "url": "https://www.livemint.com/money/personal-finance/bought-gold-or-silver-at-peak-etfs-plunge-up-to-62-as-late-investors-bear-the-brunt-of-sharp-correction-11795782657816.html",
-            "sentiment_score": -0.0888,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "5 brutal retirement truths that give rich US boomers a big advantage. Can you face the music in 2027?",
-            "description": "Moneywise and Yahoo Finance LLC may earn commission or revenue through links in the content below.\nAmericans 55 and older collectively hold a whopping $140 trillion in aggregate wealth, according to Federal Reserve data (1). That's roughly three-quarters of t…",
-            "source": "Biztoc.com",
-            "published_at": "2026-11-27T12:38:42Z",
-            "url": "https://biztoc.com/x/2129153d88adcab1",
-            "sentiment_score": 0.5056,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "3 Great Dividend Stocks To Own In November 2026",
-            "description": "Central banks are back in the spotlight as the Federal Reserve signals another interest rate hike, which keeps pressure on bond yields and short term income options. That puts steady dividend payers in focus for anyone who wants cash flow that is not reset at…",
-            "source": "Biztoc.com",
-            "published_at": "2026-11-27T12:38:10Z",
-            "url": "https://biztoc.com/x/b4bdc27ede08e0a3",
-            "sentiment_score": 0.4981,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Elizabeth Warren is at the peak of her power",
-            "description": "Elizabeth Warren is entering the most powerful chapter of her Senate career, and she’s not waiting for a gavel to wield her influence.\nAlready poised to chair the Senate Banking Committee, where she will have broad oversight of Wall Street, the Federal Reserv…",
-            "source": "Biztoc.com",
-            "published_at": "2026-11-27T12:06:20Z",
-            "url": "https://biztoc.com/x/a27562034ac2aff0",
-            "sentiment_score": 0.1872,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
-            "description": "The November selloff has so far pushed the S&P 500 into a correction. History shows that a correction doesn't always lead to a bear market, or a recession.",
-            "source": "CNBC",
-            "published_at": "2026-11-27T12:06:17Z",
-            "url": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
-            "sentiment_score": -0.1264,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "ECB's gender gap set to widen further after Lagarde exit",
-            "description": "The European Central Bank is on course to become the most male-dominated major central bank in the world when President Christine Lagarde leaves in February, a jarring outcome for an institution that has spent years promoting gender balance.",
-            "source": "RTE",
-            "published_at": "2026-11-27T12:03:09Z",
-            "url": "https://www.rte.ie/news/business/2026/1127/1600895-ecbs-gender-gap-set-to-widen-further-after-lagarde-exit/",
-            "sentiment_score": 0.1084,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Trump has found something to blame for his midterm loss: ‘Fake’ growth numbers out of Howard Lutnick’s Commerce Department",
-            "description": "President Trump is blasting the Bureau of Economic Analysis (BEA) which sits under Howard Lutnick’s commerce department.",
-            "source": "Fortune",
-            "published_at": "2026-11-27T11:51:51Z",
-            "url": "https://fortune.com/2026/11/27/trump-blasts-bea-growth-data-midterm-election-lutnick/",
-            "sentiment_score": -0.1912,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "RBI gold share in forex reserves falls below 14% after price correction",
-            "description": "Gold’s share in India’s forex reserves fell to 13.98% by November 13, as prices dropped from their January peak while RBI gold holdings stayed nearly unchanged.",
-            "source": "BusinessLine",
-            "published_at": "2026-11-27T11:48:08Z",
-            "url": "https://www.thehindubusinessline.com/data-stories/data-focus/rbi-gold-share-in-forex-reserves-falls-below-14-after-price-correction/article71750525.ece",
-            "sentiment_score": 0.296,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Gold prices: Is the correction over? HSBC warns bullion could test $3,400 as global equity markets remain under pressure",
-            "description": "HSBC warns that gold prices may fall further, with $3,400 an ounce emerging as a key level to watch. The bank says it is too early to call a bottom as equity market weakness, a stronger US dollar and interest rate uncertainty weigh on bullion.",
-            "source": "Livemint",
-            "published_at": "2026-11-27T11:47:58Z",
-            "url": "https://www.livemint.com/money/personal-finance/gold-prices-is-the-correction-over-hsbc-warns-bullion-could-test-3-400-as-global-equity-markets-remain-under-pressure-11795779330096.html",
-            "sentiment_score": -0.2673,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "5 timeless investing lessons from Warren Buffett’s 1977 letter decoding how inflation eats into equity returns",
-            "description": "Warren Buffett’s 1977 Berkshire Hathaway shareholder letter offers timeless investing lessons on inflation, business costs, profitability, return on equity and valuations. Discover how investors can assess financial strength, protect returns and make smarter …",
-            "source": "Livemint",
-            "published_at": "2026-11-27T11:25:50Z",
-            "url": "https://www.livemint.com/money/personal-finance/5-timeless-investing-lessons-from-warren-buffett-s-1977-letter-decoding-how-inflation-eats-into-equity-returns-11795777925021.html",
-            "sentiment_score": 0.2616,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
           }
         ]
       },
-      "net_score": 0.1123,
+      "net_score": 0.0477,
       "bias": "ไม่มีความเอียงชัดเจนจากข่าว (สัญญาณอ่อน/เป็นกลาง)",
       "signal_risk_evaluation": {
         "confidence_level": "ต่ำ",
@@ -2311,7 +2391,7 @@
     },
     "technical": {
       "pair": "XAUUSD",
-      "price_now": 3674.6001,
+      "price_now": 3674.69995,
       "ma_signal": "ขาขึ้น (เส้นเร็วอยู่เหนือเส้นช้า)",
       "ma_crossed_this_bar": true,
       "rsi_value": 67.4,
@@ -2332,6 +2412,6 @@
       "confidence": "-",
       "reason": "เทรนด์ขาขึ้น (MA และ MACD เห็นตรงกัน) แต่ราคายังไม่ย่อ (RSI=67.4) — รอจังหวะเข้าที่ดีกว่า"
     },
-    "generated_at": "2026-11-29T00:23:28.886345+00:00"
+    "generated_at": "2026-11-29T08:33:50.695745+00:00"
   }
 ]
