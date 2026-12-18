@@ -1,15 +1,35 @@
 {
-  "fetched_at": "2026-12-18T19:38:09.249490+00:00",
+  "fetched_at": "2026-12-18T23:30:33.378130+00:00",
   "data": {
     "EURUSD": {
       "pair": "EURUSD",
       "base_currency": "EUR",
       "quote_currency": "USD",
       "base_sentiment": {
-        "average_score": 0.0171,
+        "average_score": 0.023,
         "label": "เป็นกลาง (Neutral)",
         "article_count": 30,
         "scored_articles": [
+          {
+            "currency": "EUR",
+            "title": "The Irish Times view on the ECB rate increase: squeeze tightens for borrowers",
+            "description": "Big banks are likely to follow the latest rise, hitting affordability in the Irish housing market",
+            "source": "The Irish Times",
+            "published_at": "2026-12-17T20:20:00Z",
+            "url": "https://www.irishtimes.com/opinion/editorials/2026/12/17/the-irish-times-view-on-the-ecb-rate-increase-squeeze-tightens-for-borrowers/",
+            "sentiment_score": 0.2227,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "EUR",
+            "title": "Here's What Happened Today: Thursday",
+            "description": "Dodgy box accounts shuttered after garda operation, ECB raises its benchmark inflation rate, and House of Representatives overrides Trump’s veto.",
+            "source": "TheJournal.ie",
+            "published_at": "2026-12-17T20:10:31Z",
+            "url": "https://www.thejournal.ie/news-fix-17-12-26-7262611-Dec2026/",
+            "sentiment_score": -0.0679,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
           {
             "currency": "EUR",
             "title": "European Central Bank Raises Rates for Third Time This Year - The New York Times",
@@ -289,34 +309,104 @@
             "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
             "sentiment_score": 0.0,
             "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "EUR",
-            "title": "Sensex claws back losses; IT slide deepens",
-            "description": "Sensex recovers modestly as banking and pharma offset IT declines amid cautious sentiment and looming global cues.",
-            "source": "BusinessLine",
-            "published_at": "2026-12-17T13:06:43Z",
-            "url": "https://www.thehindubusinessline.com/markets/sensex-claws-back-losses-it-slide-deepens/article71826867.ece",
-            "sentiment_score": -0.3492,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "EUR",
-            "title": "Tech Leads Stock Gains Ahead of Micron Earnings; Lutnick to Testify; BOE, ECB Decisions",
-            "description": "US equity futures rally ahead of results from Micron and rate decisions from the Bank of England and the European Central Bank.",
-            "source": "Biztoc.com",
-            "published_at": "2026-12-17T12:53:21Z",
-            "url": "https://biztoc.com/x/7f61c96363e3ced0",
-            "sentiment_score": 0.238,
-            "sentiment_label": "บวกเล็กน้อย"
           }
         ]
       },
       "quote_sentiment": {
-        "average_score": 0.0542,
-        "label": "บวกเล็กน้อย",
+        "average_score": -0.0364,
+        "label": "เป็นกลาง (Neutral)",
         "article_count": 30,
         "scored_articles": [
+          {
+            "currency": "USD",
+            "title": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
+            "description": "CNBC’s Jim Cramer said Thursday’s market rally was driven less by positive developments than by the absence of bad news.",
+            "source": "CNBC",
+            "published_at": "2026-12-17T23:15:50Z",
+            "url": "https://www.cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html",
+            "sentiment_score": -0.5629,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Another year, another weird economy. Let’s unpack.",
+            "description": "High prices,Fed rate hikes, a stalled housing market and AI fears shaped the 2026 economy.",
+            "source": "NerdWallet",
+            "published_at": "2026-12-17T22:32:49Z",
+            "url": "https://www.nerdwallet.com/finance/news/2026-economy",
+            "sentiment_score": -0.2918,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "After 17 years at $7.25, the federal minimum wage faces a $25 push",
+            "description": "Democratic lawmakers argue that a higher minimum wage is necessary to keep up with the rising cost of living across the U.S.",
+            "source": "CBS News",
+            "published_at": "2026-12-17T22:11:39Z",
+            "url": "https://www.cbsnews.com/news/federal-minimum-wage-25-dollars-democrats-7-25/",
+            "sentiment_score": -0.102,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Stocks surge, Nasdaq jumps about 4% as tech powers rally",
+            "description": "The S&P 500 technology index was also the biggest gainer of the 11 major S&P sectors.",
+            "source": "CNA",
+            "published_at": "2026-12-17T21:23:55Z",
+            "url": "https://www.channelnewsasia.com/business/stocks-surge-nasdaq-jumps-about-4-tech-powers-rally-6724121",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "As Fed raises interest rates, Trump says he's 'disappointed' in Chairman Warsh",
+            "description": "President Trump on Thursday expressed frustration with the Federal Reserve for raising interest rates, saying he's disappointed in Fed Chairman Kevin Warsh. \"They're highly political,\" Trump said of the Fed during an interview at the America Business Forum in…",
+            "source": "Yahoo Entertainment",
+            "published_at": "2026-12-17T21:00:09Z",
+            "url": "https://finance.yahoo.com/economy/policy/article/trump-is-disappointed-in-fed-chairman-warsh-so-far-210009721.html",
+            "sentiment_score": -0.1662,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "5 Charged in Plot Selling Access to National Security Clearances",
+            "description": "Federal prosecutors say they've broken up a black market pipeline into the US security clearance system that touched some of Washington's most sensitive agencies, NBC News reports. Five people have been charged and arrested, including two Navy insiders accuse…",
+            "source": "Newser",
+            "published_at": "2026-12-17T20:53:00Z",
+            "url": "https://www.newser.com/story/401872/5-charged-in-plot-selling-access-to-national-security-clearances.html",
+            "sentiment_score": -0.0971,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+            "description": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+            "source": "Federalreserve.gov",
+            "published_at": "2026-12-17T20:30:00Z",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "Now New Zealand Is Telling Citizens To Stockpile Cash In Case AI-Assisted Cyberattacks Make It Impossible To Get Money Out Of The Banks",
+            "description": "What would you do if you woke up some morning and you couldn’t get a single dime out of your bank? This is a very real threat, and I will describe how it could actually happen in this article. We are far more vulnerable than most people realize, and western l…",
+            "source": "Theeconomiccollapseblog.com",
+            "published_at": "2026-12-17T20:25:10Z",
+            "url": "http://theeconomiccollapseblog.com/now-new-zealand-is-telling-citizens-to-stockpile-cash-in-case-ai-assisted-cyberattacks-make-it-impossible-to-get-money-out-of-the-banks/",
+            "sentiment_score": -0.2121,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "CFOs Plan 4.4% Price Increases in 2027 as Inflation Concerns Persist",
+            "description": "Companies are preparing to raise prices in 2027 even as concerns grow that consumers may be running out of room to absorb higher costs. Chief financial officers expect their companies to raise prices by a median 4.4% next year, according to the latest CFO Sur…",
+            "source": "pymnts.com",
+            "published_at": "2026-12-17T20:19:27Z",
+            "url": "https://www.pymnts.com/economy/2026/chief-financial-officers-plan-4percent-price-increases-2027-inflation-concerns-persist/",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
           {
             "currency": "USD",
             "title": "DOJ charges 5 for allegedly selling access to security clearances",
@@ -526,100 +616,10 @@
             "url": "https://biztoc.com/x/9e88958b1bcc927a",
             "sentiment_score": -0.5183,
             "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Federal Reserve: Applications Downloaded on Board Mobile Devices Increased Risk to Board Information",
-            "description": "Mobile applications on government devices can create entry points for cybercriminals, foreign adversaries, and other bad actors to gain access to sensitive information. For example, former Board employee John Rogers shared restricted information with a foreig…",
-            "source": "Federalreserve.gov",
-            "published_at": "2026-12-17T15:00:00Z",
-            "url": "https://oig.federalreserve.gov/reports/board-mobile-application-risk-dec2026.htm",
-            "sentiment_score": -0.0155,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "ECB raises interest rates again amid Iran war energy inflation",
-            "description": "The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the \"energy shock that started in March\" amid the outbreak of conflict between Iran and the US.",
-            "source": "DW (English)",
-            "published_at": "2026-12-17T14:54:00Z",
-            "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905",
-            "sentiment_score": 0.0516,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Fed's Goolsbee says inflation picture is 'not great'",
-            "description": "United States Federal Reserve Bank of Chicago President Austan Goolsbee (pictured) said on Thursday that the situation with the country's inflation is not encouraging.Goolsbee told CNBC that he is con...",
-            "source": "Biztoc.com",
-            "published_at": "2026-12-17T14:52:42Z",
-            "url": "https://biztoc.com/x/52a0bc40eaf0e8e7",
-            "sentiment_score": -0.2303,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "ECB raises interest rates to 2.75% as West Asia conflict fuels inflation",
-            "description": "Despite risks to prices still being to the upside, the ECB said they've become more balanced. For growth, dangers remain to the downside",
-            "source": "Business Standard",
-            "published_at": "2026-12-17T14:34:46Z",
-            "url": "https://www.business-standard.com/world-news/ecb-raises-interest-rates-to-2-75-as-west-asia-conflict-fuels-inflation-126121701228_1.html",
-            "sentiment_score": 0.0844,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-            "description": "The policymaker noted there are growing signs that while price increases from energy and tariffs are beginning to wane",
-            "source": "CNBC",
-            "published_at": "2026-12-17T14:32:08Z",
-            "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-            "sentiment_score": -0.4227,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "European Central Bank raises rates by a quarter point to contain inflation",
-            "description": "The European Central Bank raised its benchmark interest rate by a quarter percentage point Thursday",
-            "source": "Abcnews.com",
-            "published_at": "2026-12-17T14:18:28Z",
-            "url": "https://abcnews.com/International/wireStory/european-central-bank-raises-rates-quarter-point-inflation-139002251",
-            "sentiment_score": 0.1376,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Apple Savings Account APY increases to 3.75%, staying 8x above the national average",
-            "description": "Effective December 16, 2026, the Annual Percentage Yield (APY) on Apple’s Savings account has increased from 3.50% to 3.75%…\nThe post Apple Savings Account APY increases to 3.75%, staying 8x above the national average appeared first on MacDailyNews.",
-            "source": "Macdailynews.com",
-            "published_at": "2026-12-17T14:10:55Z",
-            "url": "https://macdailynews.com/2026/12/17/apple-savings-account-apy-increases-to-3-75-staying-8x-above-the-national-average/",
-            "sentiment_score": 0.1911,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Rupee may weaken to 100 per dollar by December 2027: Axis Bank report",
-            "description": "Axis Bank expects the rupee to touch 98.50 per dollar by June 2027, citing lower foreign exchange reserves, India's external balance and the global AI investment cycle",
-            "source": "Business Standard",
-            "published_at": "2026-12-17T14:09:51Z",
-            "url": "https://www.business-standard.com/finance/news/rupee-may-weaken-to-100-per-dollar-by-december-2027-axis-bank-report-126121701173_1.html",
-            "sentiment_score": -0.3838,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Rupee may weaken to 100 per dollar by December 2027: Axis Bank report",
-            "description": "Axis Bank expects the rupee to touch 98.50 per dollar by June 2027, citing lower foreign exchange reserves, India's external balance and the global AI investment cycle",
-            "source": "Business Standard",
-            "published_at": "2026-12-17T14:09:19Z",
-            "url": "https://www.business-standard.com/finance/news/rupee-may-weaken-to-100-per-dollar-by-december-2027-axis-bank-report-126121701170_1.html",
-            "sentiment_score": -0.3838,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
           }
         ]
       },
-      "net_score": -0.0371,
+      "net_score": 0.0594,
       "bias": "ไม่มีความเอียงชัดเจนจากข่าว (สัญญาณอ่อน/เป็นกลาง)",
       "signal_risk_evaluation": {
         "confidence_level": "ต่ำ",
@@ -632,10 +632,20 @@
       "base_currency": "GBP",
       "quote_currency": "USD",
       "base_sentiment": {
-        "average_score": 0.1088,
+        "average_score": 0.0744,
         "label": "บวกเล็กน้อย",
         "article_count": 28,
         "scored_articles": [
+          {
+            "currency": "GBP",
+            "title": "Carney says cyberattacks could cut off cities as Canada urges citizens to prepare",
+            "description": "Canadian Prime Minister Mark Carney says that cyberattacks could temporarily cut off cities as AI threats grow, explaining why his government urged Canadians this week to keep emergency cash, paper maps and printed records on hand",
+            "source": "Abcnews.com",
+            "published_at": "2026-12-17T20:08:07Z",
+            "url": "https://abcnews.com/International/wireStory/carney-cyberattacks-cut-off-cities-canada-urges-citizens-139017452",
+            "sentiment_score": -0.3444,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
           {
             "currency": "GBP",
             "title": "European shares rally as tech stocks gain and investors digest ECB hike",
@@ -905,24 +915,104 @@
             "url": "https://www.bbc.co.uk/news/live/cmd61edqd39yt",
             "sentiment_score": 0.5029,
             "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "GBP",
-            "title": "The Bank of England’s Latest Climate Intervention Shows it Has Been Taken Over by Ideologues",
-            "description": "Central banks, far from managing risk, are instead heightening it.\nThe post The Bank of England’s Latest Climate Intervention Shows it Has Been Taken Over by Ideologues appeared first on Watts Up With That?.",
-            "source": "Wattsupwiththat.com",
-            "published_at": "2026-12-17T09:58:00Z",
-            "url": "https://wattsupwiththat.com/2026/12/17/the-bank-of-englands-latest-climate-intervention-shows-it-has-been-taken-over-by-ideologues/",
-            "sentiment_score": -0.082,
-            "sentiment_label": "ลบเล็กน้อย"
           }
         ]
       },
       "quote_sentiment": {
-        "average_score": 0.0542,
-        "label": "บวกเล็กน้อย",
+        "average_score": -0.0364,
+        "label": "เป็นกลาง (Neutral)",
         "article_count": 30,
         "scored_articles": [
+          {
+            "currency": "USD",
+            "title": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
+            "description": "CNBC’s Jim Cramer said Thursday’s market rally was driven less by positive developments than by the absence of bad news.",
+            "source": "CNBC",
+            "published_at": "2026-12-17T23:15:50Z",
+            "url": "https://www.cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html",
+            "sentiment_score": -0.5629,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Another year, another weird economy. Let’s unpack.",
+            "description": "High prices,Fed rate hikes, a stalled housing market and AI fears shaped the 2026 economy.",
+            "source": "NerdWallet",
+            "published_at": "2026-12-17T22:32:49Z",
+            "url": "https://www.nerdwallet.com/finance/news/2026-economy",
+            "sentiment_score": -0.2918,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "After 17 years at $7.25, the federal minimum wage faces a $25 push",
+            "description": "Democratic lawmakers argue that a higher minimum wage is necessary to keep up with the rising cost of living across the U.S.",
+            "source": "CBS News",
+            "published_at": "2026-12-17T22:11:39Z",
+            "url": "https://www.cbsnews.com/news/federal-minimum-wage-25-dollars-democrats-7-25/",
+            "sentiment_score": -0.102,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Stocks surge, Nasdaq jumps about 4% as tech powers rally",
+            "description": "The S&P 500 technology index was also the biggest gainer of the 11 major S&P sectors.",
+            "source": "CNA",
+            "published_at": "2026-12-17T21:23:55Z",
+            "url": "https://www.channelnewsasia.com/business/stocks-surge-nasdaq-jumps-about-4-tech-powers-rally-6724121",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "As Fed raises interest rates, Trump says he's 'disappointed' in Chairman Warsh",
+            "description": "President Trump on Thursday expressed frustration with the Federal Reserve for raising interest rates, saying he's disappointed in Fed Chairman Kevin Warsh. \"They're highly political,\" Trump said of the Fed during an interview at the America Business Forum in…",
+            "source": "Yahoo Entertainment",
+            "published_at": "2026-12-17T21:00:09Z",
+            "url": "https://finance.yahoo.com/economy/policy/article/trump-is-disappointed-in-fed-chairman-warsh-so-far-210009721.html",
+            "sentiment_score": -0.1662,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "5 Charged in Plot Selling Access to National Security Clearances",
+            "description": "Federal prosecutors say they've broken up a black market pipeline into the US security clearance system that touched some of Washington's most sensitive agencies, NBC News reports. Five people have been charged and arrested, including two Navy insiders accuse…",
+            "source": "Newser",
+            "published_at": "2026-12-17T20:53:00Z",
+            "url": "https://www.newser.com/story/401872/5-charged-in-plot-selling-access-to-national-security-clearances.html",
+            "sentiment_score": -0.0971,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+            "description": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+            "source": "Federalreserve.gov",
+            "published_at": "2026-12-17T20:30:00Z",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "Now New Zealand Is Telling Citizens To Stockpile Cash In Case AI-Assisted Cyberattacks Make It Impossible To Get Money Out Of The Banks",
+            "description": "What would you do if you woke up some morning and you couldn’t get a single dime out of your bank? This is a very real threat, and I will describe how it could actually happen in this article. We are far more vulnerable than most people realize, and western l…",
+            "source": "Theeconomiccollapseblog.com",
+            "published_at": "2026-12-17T20:25:10Z",
+            "url": "http://theeconomiccollapseblog.com/now-new-zealand-is-telling-citizens-to-stockpile-cash-in-case-ai-assisted-cyberattacks-make-it-impossible-to-get-money-out-of-the-banks/",
+            "sentiment_score": -0.2121,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "CFOs Plan 4.4% Price Increases in 2027 as Inflation Concerns Persist",
+            "description": "Companies are preparing to raise prices in 2027 even as concerns grow that consumers may be running out of room to absorb higher costs. Chief financial officers expect their companies to raise prices by a median 4.4% next year, according to the latest CFO Sur…",
+            "source": "pymnts.com",
+            "published_at": "2026-12-17T20:19:27Z",
+            "url": "https://www.pymnts.com/economy/2026/chief-financial-officers-plan-4percent-price-increases-2027-inflation-concerns-persist/",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
           {
             "currency": "USD",
             "title": "DOJ charges 5 for allegedly selling access to security clearances",
@@ -1132,100 +1222,10 @@
             "url": "https://biztoc.com/x/9e88958b1bcc927a",
             "sentiment_score": -0.5183,
             "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Federal Reserve: Applications Downloaded on Board Mobile Devices Increased Risk to Board Information",
-            "description": "Mobile applications on government devices can create entry points for cybercriminals, foreign adversaries, and other bad actors to gain access to sensitive information. For example, former Board employee John Rogers shared restricted information with a foreig…",
-            "source": "Federalreserve.gov",
-            "published_at": "2026-12-17T15:00:00Z",
-            "url": "https://oig.federalreserve.gov/reports/board-mobile-application-risk-dec2026.htm",
-            "sentiment_score": -0.0155,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "ECB raises interest rates again amid Iran war energy inflation",
-            "description": "The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the \"energy shock that started in March\" amid the outbreak of conflict between Iran and the US.",
-            "source": "DW (English)",
-            "published_at": "2026-12-17T14:54:00Z",
-            "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905",
-            "sentiment_score": 0.0516,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Fed's Goolsbee says inflation picture is 'not great'",
-            "description": "United States Federal Reserve Bank of Chicago President Austan Goolsbee (pictured) said on Thursday that the situation with the country's inflation is not encouraging.Goolsbee told CNBC that he is con...",
-            "source": "Biztoc.com",
-            "published_at": "2026-12-17T14:52:42Z",
-            "url": "https://biztoc.com/x/52a0bc40eaf0e8e7",
-            "sentiment_score": -0.2303,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "ECB raises interest rates to 2.75% as West Asia conflict fuels inflation",
-            "description": "Despite risks to prices still being to the upside, the ECB said they've become more balanced. For growth, dangers remain to the downside",
-            "source": "Business Standard",
-            "published_at": "2026-12-17T14:34:46Z",
-            "url": "https://www.business-standard.com/world-news/ecb-raises-interest-rates-to-2-75-as-west-asia-conflict-fuels-inflation-126121701228_1.html",
-            "sentiment_score": 0.0844,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-            "description": "The policymaker noted there are growing signs that while price increases from energy and tariffs are beginning to wane",
-            "source": "CNBC",
-            "published_at": "2026-12-17T14:32:08Z",
-            "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-            "sentiment_score": -0.4227,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "European Central Bank raises rates by a quarter point to contain inflation",
-            "description": "The European Central Bank raised its benchmark interest rate by a quarter percentage point Thursday",
-            "source": "Abcnews.com",
-            "published_at": "2026-12-17T14:18:28Z",
-            "url": "https://abcnews.com/International/wireStory/european-central-bank-raises-rates-quarter-point-inflation-139002251",
-            "sentiment_score": 0.1376,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Apple Savings Account APY increases to 3.75%, staying 8x above the national average",
-            "description": "Effective December 16, 2026, the Annual Percentage Yield (APY) on Apple’s Savings account has increased from 3.50% to 3.75%…\nThe post Apple Savings Account APY increases to 3.75%, staying 8x above the national average appeared first on MacDailyNews.",
-            "source": "Macdailynews.com",
-            "published_at": "2026-12-17T14:10:55Z",
-            "url": "https://macdailynews.com/2026/12/17/apple-savings-account-apy-increases-to-3-75-staying-8x-above-the-national-average/",
-            "sentiment_score": 0.1911,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Rupee may weaken to 100 per dollar by December 2027: Axis Bank report",
-            "description": "Axis Bank expects the rupee to touch 98.50 per dollar by June 2027, citing lower foreign exchange reserves, India's external balance and the global AI investment cycle",
-            "source": "Business Standard",
-            "published_at": "2026-12-17T14:09:51Z",
-            "url": "https://www.business-standard.com/finance/news/rupee-may-weaken-to-100-per-dollar-by-december-2027-axis-bank-report-126121701173_1.html",
-            "sentiment_score": -0.3838,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Rupee may weaken to 100 per dollar by December 2027: Axis Bank report",
-            "description": "Axis Bank expects the rupee to touch 98.50 per dollar by June 2027, citing lower foreign exchange reserves, India's external balance and the global AI investment cycle",
-            "source": "Business Standard",
-            "published_at": "2026-12-17T14:09:19Z",
-            "url": "https://www.business-standard.com/finance/news/rupee-may-weaken-to-100-per-dollar-by-december-2027-axis-bank-report-126121701170_1.html",
-            "sentiment_score": -0.3838,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
           }
         ]
       },
-      "net_score": 0.0546,
+      "net_score": 0.1108,
       "bias": "ไม่มีความเอียงชัดเจนจากข่าว (สัญญาณอ่อน/เป็นกลาง)",
       "signal_risk_evaluation": {
         "confidence_level": "ต่ำ",
@@ -1238,10 +1238,100 @@
       "base_currency": "USD",
       "quote_currency": "JPY",
       "base_sentiment": {
-        "average_score": 0.0542,
-        "label": "บวกเล็กน้อย",
+        "average_score": -0.0364,
+        "label": "เป็นกลาง (Neutral)",
         "article_count": 30,
         "scored_articles": [
+          {
+            "currency": "USD",
+            "title": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
+            "description": "CNBC’s Jim Cramer said Thursday’s market rally was driven less by positive developments than by the absence of bad news.",
+            "source": "CNBC",
+            "published_at": "2026-12-17T23:15:50Z",
+            "url": "https://www.cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html",
+            "sentiment_score": -0.5629,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Another year, another weird economy. Let’s unpack.",
+            "description": "High prices,Fed rate hikes, a stalled housing market and AI fears shaped the 2026 economy.",
+            "source": "NerdWallet",
+            "published_at": "2026-12-17T22:32:49Z",
+            "url": "https://www.nerdwallet.com/finance/news/2026-economy",
+            "sentiment_score": -0.2918,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "After 17 years at $7.25, the federal minimum wage faces a $25 push",
+            "description": "Democratic lawmakers argue that a higher minimum wage is necessary to keep up with the rising cost of living across the U.S.",
+            "source": "CBS News",
+            "published_at": "2026-12-17T22:11:39Z",
+            "url": "https://www.cbsnews.com/news/federal-minimum-wage-25-dollars-democrats-7-25/",
+            "sentiment_score": -0.102,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Stocks surge, Nasdaq jumps about 4% as tech powers rally",
+            "description": "The S&P 500 technology index was also the biggest gainer of the 11 major S&P sectors.",
+            "source": "CNA",
+            "published_at": "2026-12-17T21:23:55Z",
+            "url": "https://www.channelnewsasia.com/business/stocks-surge-nasdaq-jumps-about-4-tech-powers-rally-6724121",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "As Fed raises interest rates, Trump says he's 'disappointed' in Chairman Warsh",
+            "description": "President Trump on Thursday expressed frustration with the Federal Reserve for raising interest rates, saying he's disappointed in Fed Chairman Kevin Warsh. \"They're highly political,\" Trump said of the Fed during an interview at the America Business Forum in…",
+            "source": "Yahoo Entertainment",
+            "published_at": "2026-12-17T21:00:09Z",
+            "url": "https://finance.yahoo.com/economy/policy/article/trump-is-disappointed-in-fed-chairman-warsh-so-far-210009721.html",
+            "sentiment_score": -0.1662,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "5 Charged in Plot Selling Access to National Security Clearances",
+            "description": "Federal prosecutors say they've broken up a black market pipeline into the US security clearance system that touched some of Washington's most sensitive agencies, NBC News reports. Five people have been charged and arrested, including two Navy insiders accuse…",
+            "source": "Newser",
+            "published_at": "2026-12-17T20:53:00Z",
+            "url": "https://www.newser.com/story/401872/5-charged-in-plot-selling-access-to-national-security-clearances.html",
+            "sentiment_score": -0.0971,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+            "description": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+            "source": "Federalreserve.gov",
+            "published_at": "2026-12-17T20:30:00Z",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "Now New Zealand Is Telling Citizens To Stockpile Cash In Case AI-Assisted Cyberattacks Make It Impossible To Get Money Out Of The Banks",
+            "description": "What would you do if you woke up some morning and you couldn’t get a single dime out of your bank? This is a very real threat, and I will describe how it could actually happen in this article. We are far more vulnerable than most people realize, and western l…",
+            "source": "Theeconomiccollapseblog.com",
+            "published_at": "2026-12-17T20:25:10Z",
+            "url": "http://theeconomiccollapseblog.com/now-new-zealand-is-telling-citizens-to-stockpile-cash-in-case-ai-assisted-cyberattacks-make-it-impossible-to-get-money-out-of-the-banks/",
+            "sentiment_score": -0.2121,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "CFOs Plan 4.4% Price Increases in 2027 as Inflation Concerns Persist",
+            "description": "Companies are preparing to raise prices in 2027 even as concerns grow that consumers may be running out of room to absorb higher costs. Chief financial officers expect their companies to raise prices by a median 4.4% next year, according to the latest CFO Sur…",
+            "source": "pymnts.com",
+            "published_at": "2026-12-17T20:19:27Z",
+            "url": "https://www.pymnts.com/economy/2026/chief-financial-officers-plan-4percent-price-increases-2027-inflation-concerns-persist/",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
           {
             "currency": "USD",
             "title": "DOJ charges 5 for allegedly selling access to security clearances",
@@ -1451,104 +1541,24 @@
             "url": "https://biztoc.com/x/9e88958b1bcc927a",
             "sentiment_score": -0.5183,
             "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Federal Reserve: Applications Downloaded on Board Mobile Devices Increased Risk to Board Information",
-            "description": "Mobile applications on government devices can create entry points for cybercriminals, foreign adversaries, and other bad actors to gain access to sensitive information. For example, former Board employee John Rogers shared restricted information with a foreig…",
-            "source": "Federalreserve.gov",
-            "published_at": "2026-12-17T15:00:00Z",
-            "url": "https://oig.federalreserve.gov/reports/board-mobile-application-risk-dec2026.htm",
-            "sentiment_score": -0.0155,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "ECB raises interest rates again amid Iran war energy inflation",
-            "description": "The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the \"energy shock that started in March\" amid the outbreak of conflict between Iran and the US.",
-            "source": "DW (English)",
-            "published_at": "2026-12-17T14:54:00Z",
-            "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905",
-            "sentiment_score": 0.0516,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Fed's Goolsbee says inflation picture is 'not great'",
-            "description": "United States Federal Reserve Bank of Chicago President Austan Goolsbee (pictured) said on Thursday that the situation with the country's inflation is not encouraging.Goolsbee told CNBC that he is con...",
-            "source": "Biztoc.com",
-            "published_at": "2026-12-17T14:52:42Z",
-            "url": "https://biztoc.com/x/52a0bc40eaf0e8e7",
-            "sentiment_score": -0.2303,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "ECB raises interest rates to 2.75% as West Asia conflict fuels inflation",
-            "description": "Despite risks to prices still being to the upside, the ECB said they've become more balanced. For growth, dangers remain to the downside",
-            "source": "Business Standard",
-            "published_at": "2026-12-17T14:34:46Z",
-            "url": "https://www.business-standard.com/world-news/ecb-raises-interest-rates-to-2-75-as-west-asia-conflict-fuels-inflation-126121701228_1.html",
-            "sentiment_score": 0.0844,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-            "description": "The policymaker noted there are growing signs that while price increases from energy and tariffs are beginning to wane",
-            "source": "CNBC",
-            "published_at": "2026-12-17T14:32:08Z",
-            "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-            "sentiment_score": -0.4227,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "European Central Bank raises rates by a quarter point to contain inflation",
-            "description": "The European Central Bank raised its benchmark interest rate by a quarter percentage point Thursday",
-            "source": "Abcnews.com",
-            "published_at": "2026-12-17T14:18:28Z",
-            "url": "https://abcnews.com/International/wireStory/european-central-bank-raises-rates-quarter-point-inflation-139002251",
-            "sentiment_score": 0.1376,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Apple Savings Account APY increases to 3.75%, staying 8x above the national average",
-            "description": "Effective December 16, 2026, the Annual Percentage Yield (APY) on Apple’s Savings account has increased from 3.50% to 3.75%…\nThe post Apple Savings Account APY increases to 3.75%, staying 8x above the national average appeared first on MacDailyNews.",
-            "source": "Macdailynews.com",
-            "published_at": "2026-12-17T14:10:55Z",
-            "url": "https://macdailynews.com/2026/12/17/apple-savings-account-apy-increases-to-3-75-staying-8x-above-the-national-average/",
-            "sentiment_score": 0.1911,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Rupee may weaken to 100 per dollar by December 2027: Axis Bank report",
-            "description": "Axis Bank expects the rupee to touch 98.50 per dollar by June 2027, citing lower foreign exchange reserves, India's external balance and the global AI investment cycle",
-            "source": "Business Standard",
-            "published_at": "2026-12-17T14:09:51Z",
-            "url": "https://www.business-standard.com/finance/news/rupee-may-weaken-to-100-per-dollar-by-december-2027-axis-bank-report-126121701173_1.html",
-            "sentiment_score": -0.3838,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Rupee may weaken to 100 per dollar by December 2027: Axis Bank report",
-            "description": "Axis Bank expects the rupee to touch 98.50 per dollar by June 2027, citing lower foreign exchange reserves, India's external balance and the global AI investment cycle",
-            "source": "Business Standard",
-            "published_at": "2026-12-17T14:09:19Z",
-            "url": "https://www.business-standard.com/finance/news/rupee-may-weaken-to-100-per-dollar-by-december-2027-axis-bank-report-126121701170_1.html",
-            "sentiment_score": -0.3838,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
           }
         ]
       },
       "quote_sentiment": {
-        "average_score": 0.0435,
+        "average_score": 0.0412,
         "label": "เป็นกลาง (Neutral)",
         "article_count": 30,
         "scored_articles": [
+          {
+            "currency": "JPY",
+            "title": "Bank of Japan to raise rates to 31-year high, signal more hikes",
+            "description": "The BOJ's policy rate would still remain well below the Federal Reserve's 4.00-4.25 percent, leaving the yen vulnerable to selling.",
+            "source": "CNA",
+            "published_at": "2026-12-17T21:47:05Z",
+            "url": "https://www.channelnewsasia.com/business/bank-japan-raise-rates-31-year-high-signal-more-hikes-6724111",
+            "sentiment_score": 0.0155,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
           {
             "currency": "JPY",
             "title": "Bitcoin Jumps 7% as Bank of England Holds Rates at 4%",
@@ -1838,20 +1848,10 @@
             "url": "https://www.ibtimes.com.au/nikkei-225-falls-wall-street-rate-fears-1880572",
             "sentiment_score": -0.2654,
             "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "JPY",
-            "title": "Global Market Today: Asian stocks decline on Fed, AI trade concerns",
-            "description": "Asian shares fell as US inflation revived Fed hike expectations, rattling tech investors. South Korean and Japanese stocks led losses, while chipmakers tracked overnight declines in US tech shares. The S&P 500 neared erasing gains, while Nasdaq stayed below i…",
-            "source": "Economictimes.com",
-            "published_at": "2026-12-16T00:46:57Z",
-            "url": "https://m.economictimes.com/markets/us-stocks/news/global-market-today-asian-stocks-decline-on-fed-ai-trade-concerns/articleshow/136774454.cms",
-            "sentiment_score": 0.143,
-            "sentiment_label": "บวกเล็กน้อย"
           }
         ]
       },
-      "net_score": 0.0107,
+      "net_score": -0.0776,
       "bias": "ไม่มีความเอียงชัดเจนจากข่าว (สัญญาณอ่อน/เป็นกลาง)",
       "signal_risk_evaluation": {
         "confidence_level": "ต่ำ",
@@ -1864,10 +1864,20 @@
       "base_currency": "AUD",
       "quote_currency": "USD",
       "base_sentiment": {
-        "average_score": -0.066,
+        "average_score": -0.1195,
         "label": "ลบเล็กน้อย",
-        "article_count": 6,
+        "article_count": 7,
         "scored_articles": [
+          {
+            "currency": "AUD",
+            "title": "The media cabal employs new weapon of mass disruption",
+            "description": "With the Victorian Election done and dusted, and with the assistance of its latest pinup party, the mainstream media cabal can now focus fully on Federal Labor.",
+            "source": "Independent Australia",
+            "published_at": "2026-12-17T21:08:53Z",
+            "url": "https://independentaustralia.net/business/business-display/the-media-cabal-employs-new-weapon-of-mass-disruption,21965",
+            "sentiment_score": -0.2798,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
           {
             "currency": "AUD",
             "title": "ASX 200 Bounces Back Early As Wall Street Chip Rally And Oil Surge Lift Australian Shares Ahead Of Jobs Data",
@@ -1931,10 +1941,100 @@
         ]
       },
       "quote_sentiment": {
-        "average_score": 0.0542,
-        "label": "บวกเล็กน้อย",
+        "average_score": -0.0364,
+        "label": "เป็นกลาง (Neutral)",
         "article_count": 30,
         "scored_articles": [
+          {
+            "currency": "USD",
+            "title": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
+            "description": "CNBC’s Jim Cramer said Thursday’s market rally was driven less by positive developments than by the absence of bad news.",
+            "source": "CNBC",
+            "published_at": "2026-12-17T23:15:50Z",
+            "url": "https://www.cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html",
+            "sentiment_score": -0.5629,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Another year, another weird economy. Let’s unpack.",
+            "description": "High prices,Fed rate hikes, a stalled housing market and AI fears shaped the 2026 economy.",
+            "source": "NerdWallet",
+            "published_at": "2026-12-17T22:32:49Z",
+            "url": "https://www.nerdwallet.com/finance/news/2026-economy",
+            "sentiment_score": -0.2918,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "After 17 years at $7.25, the federal minimum wage faces a $25 push",
+            "description": "Democratic lawmakers argue that a higher minimum wage is necessary to keep up with the rising cost of living across the U.S.",
+            "source": "CBS News",
+            "published_at": "2026-12-17T22:11:39Z",
+            "url": "https://www.cbsnews.com/news/federal-minimum-wage-25-dollars-democrats-7-25/",
+            "sentiment_score": -0.102,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Stocks surge, Nasdaq jumps about 4% as tech powers rally",
+            "description": "The S&P 500 technology index was also the biggest gainer of the 11 major S&P sectors.",
+            "source": "CNA",
+            "published_at": "2026-12-17T21:23:55Z",
+            "url": "https://www.channelnewsasia.com/business/stocks-surge-nasdaq-jumps-about-4-tech-powers-rally-6724121",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "As Fed raises interest rates, Trump says he's 'disappointed' in Chairman Warsh",
+            "description": "President Trump on Thursday expressed frustration with the Federal Reserve for raising interest rates, saying he's disappointed in Fed Chairman Kevin Warsh. \"They're highly political,\" Trump said of the Fed during an interview at the America Business Forum in…",
+            "source": "Yahoo Entertainment",
+            "published_at": "2026-12-17T21:00:09Z",
+            "url": "https://finance.yahoo.com/economy/policy/article/trump-is-disappointed-in-fed-chairman-warsh-so-far-210009721.html",
+            "sentiment_score": -0.1662,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "5 Charged in Plot Selling Access to National Security Clearances",
+            "description": "Federal prosecutors say they've broken up a black market pipeline into the US security clearance system that touched some of Washington's most sensitive agencies, NBC News reports. Five people have been charged and arrested, including two Navy insiders accuse…",
+            "source": "Newser",
+            "published_at": "2026-12-17T20:53:00Z",
+            "url": "https://www.newser.com/story/401872/5-charged-in-plot-selling-access-to-national-security-clearances.html",
+            "sentiment_score": -0.0971,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+            "description": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+            "source": "Federalreserve.gov",
+            "published_at": "2026-12-17T20:30:00Z",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "Now New Zealand Is Telling Citizens To Stockpile Cash In Case AI-Assisted Cyberattacks Make It Impossible To Get Money Out Of The Banks",
+            "description": "What would you do if you woke up some morning and you couldn’t get a single dime out of your bank? This is a very real threat, and I will describe how it could actually happen in this article. We are far more vulnerable than most people realize, and western l…",
+            "source": "Theeconomiccollapseblog.com",
+            "published_at": "2026-12-17T20:25:10Z",
+            "url": "http://theeconomiccollapseblog.com/now-new-zealand-is-telling-citizens-to-stockpile-cash-in-case-ai-assisted-cyberattacks-make-it-impossible-to-get-money-out-of-the-banks/",
+            "sentiment_score": -0.2121,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "CFOs Plan 4.4% Price Increases in 2027 as Inflation Concerns Persist",
+            "description": "Companies are preparing to raise prices in 2027 even as concerns grow that consumers may be running out of room to absorb higher costs. Chief financial officers expect their companies to raise prices by a median 4.4% next year, according to the latest CFO Sur…",
+            "source": "pymnts.com",
+            "published_at": "2026-12-17T20:19:27Z",
+            "url": "https://www.pymnts.com/economy/2026/chief-financial-officers-plan-4percent-price-increases-2027-inflation-concerns-persist/",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
           {
             "currency": "USD",
             "title": "DOJ charges 5 for allegedly selling access to security clearances",
@@ -2144,100 +2244,10 @@
             "url": "https://biztoc.com/x/9e88958b1bcc927a",
             "sentiment_score": -0.5183,
             "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Federal Reserve: Applications Downloaded on Board Mobile Devices Increased Risk to Board Information",
-            "description": "Mobile applications on government devices can create entry points for cybercriminals, foreign adversaries, and other bad actors to gain access to sensitive information. For example, former Board employee John Rogers shared restricted information with a foreig…",
-            "source": "Federalreserve.gov",
-            "published_at": "2026-12-17T15:00:00Z",
-            "url": "https://oig.federalreserve.gov/reports/board-mobile-application-risk-dec2026.htm",
-            "sentiment_score": -0.0155,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "ECB raises interest rates again amid Iran war energy inflation",
-            "description": "The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the \"energy shock that started in March\" amid the outbreak of conflict between Iran and the US.",
-            "source": "DW (English)",
-            "published_at": "2026-12-17T14:54:00Z",
-            "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905",
-            "sentiment_score": 0.0516,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Fed's Goolsbee says inflation picture is 'not great'",
-            "description": "United States Federal Reserve Bank of Chicago President Austan Goolsbee (pictured) said on Thursday that the situation with the country's inflation is not encouraging.Goolsbee told CNBC that he is con...",
-            "source": "Biztoc.com",
-            "published_at": "2026-12-17T14:52:42Z",
-            "url": "https://biztoc.com/x/52a0bc40eaf0e8e7",
-            "sentiment_score": -0.2303,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "ECB raises interest rates to 2.75% as West Asia conflict fuels inflation",
-            "description": "Despite risks to prices still being to the upside, the ECB said they've become more balanced. For growth, dangers remain to the downside",
-            "source": "Business Standard",
-            "published_at": "2026-12-17T14:34:46Z",
-            "url": "https://www.business-standard.com/world-news/ecb-raises-interest-rates-to-2-75-as-west-asia-conflict-fuels-inflation-126121701228_1.html",
-            "sentiment_score": 0.0844,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-            "description": "The policymaker noted there are growing signs that while price increases from energy and tariffs are beginning to wane",
-            "source": "CNBC",
-            "published_at": "2026-12-17T14:32:08Z",
-            "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-            "sentiment_score": -0.4227,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "European Central Bank raises rates by a quarter point to contain inflation",
-            "description": "The European Central Bank raised its benchmark interest rate by a quarter percentage point Thursday",
-            "source": "Abcnews.com",
-            "published_at": "2026-12-17T14:18:28Z",
-            "url": "https://abcnews.com/International/wireStory/european-central-bank-raises-rates-quarter-point-inflation-139002251",
-            "sentiment_score": 0.1376,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Apple Savings Account APY increases to 3.75%, staying 8x above the national average",
-            "description": "Effective December 16, 2026, the Annual Percentage Yield (APY) on Apple’s Savings account has increased from 3.50% to 3.75%…\nThe post Apple Savings Account APY increases to 3.75%, staying 8x above the national average appeared first on MacDailyNews.",
-            "source": "Macdailynews.com",
-            "published_at": "2026-12-17T14:10:55Z",
-            "url": "https://macdailynews.com/2026/12/17/apple-savings-account-apy-increases-to-3-75-staying-8x-above-the-national-average/",
-            "sentiment_score": 0.1911,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Rupee may weaken to 100 per dollar by December 2027: Axis Bank report",
-            "description": "Axis Bank expects the rupee to touch 98.50 per dollar by June 2027, citing lower foreign exchange reserves, India's external balance and the global AI investment cycle",
-            "source": "Business Standard",
-            "published_at": "2026-12-17T14:09:51Z",
-            "url": "https://www.business-standard.com/finance/news/rupee-may-weaken-to-100-per-dollar-by-december-2027-axis-bank-report-126121701173_1.html",
-            "sentiment_score": -0.3838,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Rupee may weaken to 100 per dollar by December 2027: Axis Bank report",
-            "description": "Axis Bank expects the rupee to touch 98.50 per dollar by June 2027, citing lower foreign exchange reserves, India's external balance and the global AI investment cycle",
-            "source": "Business Standard",
-            "published_at": "2026-12-17T14:09:19Z",
-            "url": "https://www.business-standard.com/finance/news/rupee-may-weaken-to-100-per-dollar-by-december-2027-axis-bank-report-126121701170_1.html",
-            "sentiment_score": -0.3838,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
           }
         ]
       },
-      "net_score": -0.1202,
+      "net_score": -0.0831,
       "bias": "ไม่มีความเอียงชัดเจนจากข่าว (สัญญาณอ่อน/เป็นกลาง)",
       "signal_risk_evaluation": {
         "confidence_level": "ต่ำ",
@@ -2427,10 +2437,100 @@
         ]
       },
       "quote_sentiment": {
-        "average_score": 0.0542,
-        "label": "บวกเล็กน้อย",
+        "average_score": -0.0364,
+        "label": "เป็นกลาง (Neutral)",
         "article_count": 30,
         "scored_articles": [
+          {
+            "currency": "USD",
+            "title": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
+            "description": "CNBC’s Jim Cramer said Thursday’s market rally was driven less by positive developments than by the absence of bad news.",
+            "source": "CNBC",
+            "published_at": "2026-12-17T23:15:50Z",
+            "url": "https://www.cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html",
+            "sentiment_score": -0.5629,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Another year, another weird economy. Let’s unpack.",
+            "description": "High prices,Fed rate hikes, a stalled housing market and AI fears shaped the 2026 economy.",
+            "source": "NerdWallet",
+            "published_at": "2026-12-17T22:32:49Z",
+            "url": "https://www.nerdwallet.com/finance/news/2026-economy",
+            "sentiment_score": -0.2918,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "After 17 years at $7.25, the federal minimum wage faces a $25 push",
+            "description": "Democratic lawmakers argue that a higher minimum wage is necessary to keep up with the rising cost of living across the U.S.",
+            "source": "CBS News",
+            "published_at": "2026-12-17T22:11:39Z",
+            "url": "https://www.cbsnews.com/news/federal-minimum-wage-25-dollars-democrats-7-25/",
+            "sentiment_score": -0.102,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Stocks surge, Nasdaq jumps about 4% as tech powers rally",
+            "description": "The S&P 500 technology index was also the biggest gainer of the 11 major S&P sectors.",
+            "source": "CNA",
+            "published_at": "2026-12-17T21:23:55Z",
+            "url": "https://www.channelnewsasia.com/business/stocks-surge-nasdaq-jumps-about-4-tech-powers-rally-6724121",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "As Fed raises interest rates, Trump says he's 'disappointed' in Chairman Warsh",
+            "description": "President Trump on Thursday expressed frustration with the Federal Reserve for raising interest rates, saying he's disappointed in Fed Chairman Kevin Warsh. \"They're highly political,\" Trump said of the Fed during an interview at the America Business Forum in…",
+            "source": "Yahoo Entertainment",
+            "published_at": "2026-12-17T21:00:09Z",
+            "url": "https://finance.yahoo.com/economy/policy/article/trump-is-disappointed-in-fed-chairman-warsh-so-far-210009721.html",
+            "sentiment_score": -0.1662,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "5 Charged in Plot Selling Access to National Security Clearances",
+            "description": "Federal prosecutors say they've broken up a black market pipeline into the US security clearance system that touched some of Washington's most sensitive agencies, NBC News reports. Five people have been charged and arrested, including two Navy insiders accuse…",
+            "source": "Newser",
+            "published_at": "2026-12-17T20:53:00Z",
+            "url": "https://www.newser.com/story/401872/5-charged-in-plot-selling-access-to-national-security-clearances.html",
+            "sentiment_score": -0.0971,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+            "description": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+            "source": "Federalreserve.gov",
+            "published_at": "2026-12-17T20:30:00Z",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "Now New Zealand Is Telling Citizens To Stockpile Cash In Case AI-Assisted Cyberattacks Make It Impossible To Get Money Out Of The Banks",
+            "description": "What would you do if you woke up some morning and you couldn’t get a single dime out of your bank? This is a very real threat, and I will describe how it could actually happen in this article. We are far more vulnerable than most people realize, and western l…",
+            "source": "Theeconomiccollapseblog.com",
+            "published_at": "2026-12-17T20:25:10Z",
+            "url": "http://theeconomiccollapseblog.com/now-new-zealand-is-telling-citizens-to-stockpile-cash-in-case-ai-assisted-cyberattacks-make-it-impossible-to-get-money-out-of-the-banks/",
+            "sentiment_score": -0.2121,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "CFOs Plan 4.4% Price Increases in 2027 as Inflation Concerns Persist",
+            "description": "Companies are preparing to raise prices in 2027 even as concerns grow that consumers may be running out of room to absorb higher costs. Chief financial officers expect their companies to raise prices by a median 4.4% next year, according to the latest CFO Sur…",
+            "source": "pymnts.com",
+            "published_at": "2026-12-17T20:19:27Z",
+            "url": "https://www.pymnts.com/economy/2026/chief-financial-officers-plan-4percent-price-increases-2027-inflation-concerns-persist/",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
           {
             "currency": "USD",
             "title": "DOJ charges 5 for allegedly selling access to security clearances",
@@ -2640,100 +2740,10 @@
             "url": "https://biztoc.com/x/9e88958b1bcc927a",
             "sentiment_score": -0.5183,
             "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Federal Reserve: Applications Downloaded on Board Mobile Devices Increased Risk to Board Information",
-            "description": "Mobile applications on government devices can create entry points for cybercriminals, foreign adversaries, and other bad actors to gain access to sensitive information. For example, former Board employee John Rogers shared restricted information with a foreig…",
-            "source": "Federalreserve.gov",
-            "published_at": "2026-12-17T15:00:00Z",
-            "url": "https://oig.federalreserve.gov/reports/board-mobile-application-risk-dec2026.htm",
-            "sentiment_score": -0.0155,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "ECB raises interest rates again amid Iran war energy inflation",
-            "description": "The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the \"energy shock that started in March\" amid the outbreak of conflict between Iran and the US.",
-            "source": "DW (English)",
-            "published_at": "2026-12-17T14:54:00Z",
-            "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905",
-            "sentiment_score": 0.0516,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Fed's Goolsbee says inflation picture is 'not great'",
-            "description": "United States Federal Reserve Bank of Chicago President Austan Goolsbee (pictured) said on Thursday that the situation with the country's inflation is not encouraging.Goolsbee told CNBC that he is con...",
-            "source": "Biztoc.com",
-            "published_at": "2026-12-17T14:52:42Z",
-            "url": "https://biztoc.com/x/52a0bc40eaf0e8e7",
-            "sentiment_score": -0.2303,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "ECB raises interest rates to 2.75% as West Asia conflict fuels inflation",
-            "description": "Despite risks to prices still being to the upside, the ECB said they've become more balanced. For growth, dangers remain to the downside",
-            "source": "Business Standard",
-            "published_at": "2026-12-17T14:34:46Z",
-            "url": "https://www.business-standard.com/world-news/ecb-raises-interest-rates-to-2-75-as-west-asia-conflict-fuels-inflation-126121701228_1.html",
-            "sentiment_score": 0.0844,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-            "description": "The policymaker noted there are growing signs that while price increases from energy and tariffs are beginning to wane",
-            "source": "CNBC",
-            "published_at": "2026-12-17T14:32:08Z",
-            "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-            "sentiment_score": -0.4227,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "European Central Bank raises rates by a quarter point to contain inflation",
-            "description": "The European Central Bank raised its benchmark interest rate by a quarter percentage point Thursday",
-            "source": "Abcnews.com",
-            "published_at": "2026-12-17T14:18:28Z",
-            "url": "https://abcnews.com/International/wireStory/european-central-bank-raises-rates-quarter-point-inflation-139002251",
-            "sentiment_score": 0.1376,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Apple Savings Account APY increases to 3.75%, staying 8x above the national average",
-            "description": "Effective December 16, 2026, the Annual Percentage Yield (APY) on Apple’s Savings account has increased from 3.50% to 3.75%…\nThe post Apple Savings Account APY increases to 3.75%, staying 8x above the national average appeared first on MacDailyNews.",
-            "source": "Macdailynews.com",
-            "published_at": "2026-12-17T14:10:55Z",
-            "url": "https://macdailynews.com/2026/12/17/apple-savings-account-apy-increases-to-3-75-staying-8x-above-the-national-average/",
-            "sentiment_score": 0.1911,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Rupee may weaken to 100 per dollar by December 2027: Axis Bank report",
-            "description": "Axis Bank expects the rupee to touch 98.50 per dollar by June 2027, citing lower foreign exchange reserves, India's external balance and the global AI investment cycle",
-            "source": "Business Standard",
-            "published_at": "2026-12-17T14:09:51Z",
-            "url": "https://www.business-standard.com/finance/news/rupee-may-weaken-to-100-per-dollar-by-december-2027-axis-bank-report-126121701173_1.html",
-            "sentiment_score": -0.3838,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Rupee may weaken to 100 per dollar by December 2027: Axis Bank report",
-            "description": "Axis Bank expects the rupee to touch 98.50 per dollar by June 2027, citing lower foreign exchange reserves, India's external balance and the global AI investment cycle",
-            "source": "Business Standard",
-            "published_at": "2026-12-17T14:09:19Z",
-            "url": "https://www.business-standard.com/finance/news/rupee-may-weaken-to-100-per-dollar-by-december-2027-axis-bank-report-126121701170_1.html",
-            "sentiment_score": -0.3838,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
           }
         ]
       },
-      "net_score": -0.0097,
+      "net_score": 0.0809,
       "bias": "ไม่มีความเอียงชัดเจนจากข่าว (สัญญาณอ่อน/เป็นกลาง)",
       "signal_risk_evaluation": {
         "confidence_level": "ต่ำ",
