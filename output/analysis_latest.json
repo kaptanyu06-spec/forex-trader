@@ -6,10 +6,60 @@
       "base_currency": "EUR",
       "quote_currency": "USD",
       "base_sentiment": {
-        "average_score": 0.1503,
+        "average_score": 0.1684,
         "label": "บวกเล็กน้อย",
         "article_count": 30,
         "scored_articles": [
+          {
+            "currency": "EUR",
+            "title": "What in the World?",
+            "description": "Test yourself on the week of Dec. 12: Israel launches a commission of inquiry, world leaders attend the G-20 summit, and Taiwan signs an agreement with Japan.",
+            "source": "Foreign Policy",
+            "published_at": "2026-12-18T19:03:28Z",
+            "url": "https://foreignpolicy.com/2026/12/18/news-quiz-israel-commission-inquiry-g20-taiwan-japan-agreement/",
+            "sentiment_score": 0.1482,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "EUR",
+            "title": "European shares rise as markets digest ECB rate rise",
+            "description": "Iseq  closes 1% higher, buoyed by strength in financial and food stocks",
+            "source": "The Irish Times",
+            "published_at": "2026-12-18T18:36:08Z",
+            "url": "https://www.irishtimes.com/business/markets/2026/12/18/european-shares-rise-as-markets-digest-ecb-rate-rise/",
+            "sentiment_score": 0.3554,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "EUR",
+            "title": "Borrowers face more rate hikes next year, Central Bank governor warns",
+            "description": "Gabriel Makhlouf would support raising interest rates again if inflation threatens to push up wages",
+            "source": "Irish Examiner",
+            "published_at": "2026-12-18T18:18:52Z",
+            "url": "https://www.irishexaminer.com/business/economy/arid-41952370.html",
+            "sentiment_score": 0.0711,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "EUR",
+            "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+            "description": "Bitcoin climbed back above $45,000 as Japan raised interest rates to 1.5% and US spot Bitcoin ETF outflows reached $1.15 billion over six trading days.",
+            "source": "Cointelegraph",
+            "published_at": "2026-12-18T17:40:44Z",
+            "url": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high",
+            "sentiment_score": 0.4792,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "EUR",
+            "title": "Bank of Japan raises interest rates to 31-year high, signals more hikes",
+            "description": "The Bank of Japan raised its policy rate by 25 basis points to 1.5 per cent, the highest since 1995, as a weakening yen and inflationary pressures fuel monetary tightening",
+            "source": "Business Standard",
+            "published_at": "2026-12-18T16:46:35Z",
+            "url": "https://www.business-standard.com/world-news/bank-of-japan-raises-interest-rates-to-31-year-high-signals-more-hikes-126121801409_1.html",
+            "sentiment_score": 0.1539,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
           {
             "currency": "EUR",
             "title": "ECB policymakers sparred over inflation projections",
@@ -259,64 +309,164 @@
             "url": "https://www.channelnewsasia.com/business/yen-holds-ground-boj-delivers-expected-hike-dollar-eyes-best-run-2023-6724466",
             "sentiment_score": 0.6773,
             "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "EUR",
-            "title": "Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023",
-            "description": "HONG KONG, Dec 18 : The yen languished near a four-month low on Friday as investors awaited the Bank of Japan's policy decision, while the dollar was on track for the longest winning streak in more than three years.  The yen last traded at 161.59 per dollar, …",
-            "source": "CNA",
-            "published_at": "2026-12-18T00:56:27Z",
-            "url": "https://www.channelnewsasia.com/business/yen-sags-markets-brace-boj-hike-dollar-eyes-best-run-2023-6724466",
-            "sentiment_score": 0.5346,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "EUR",
-            "title": "The Irish Times view on the ECB rate increase: squeeze tightens for borrowers",
-            "description": "Big banks are likely to follow the latest rise, hitting affordability in the Irish housing market",
-            "source": "The Irish Times",
-            "published_at": "2026-12-17T20:20:00Z",
-            "url": "https://www.irishtimes.com/opinion/editorials/2026/12/17/the-irish-times-view-on-the-ecb-rate-increase-squeeze-tightens-for-borrowers/",
-            "sentiment_score": 0.2227,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "EUR",
-            "title": "Here's What Happened Today: Thursday",
-            "description": "Dodgy box accounts shuttered after garda operation, ECB raises its benchmark inflation rate, and House of Representatives overrides Trump’s veto.",
-            "source": "TheJournal.ie",
-            "published_at": "2026-12-17T20:10:31Z",
-            "url": "https://www.thejournal.ie/news-fix-17-12-26-7262611-Dec2026/",
-            "sentiment_score": -0.0679,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "EUR",
-            "title": "European Central Bank Raises Rates for Third Time This Year - The New York Times",
-            "description": "European Central Bank Raises Rates for Third Time This YearThe New York Times ECB raises rates and opens door to further hike as inflation risesReuters Why Europe’s Central Banks Are Cooling on Rate HikesWSJ European Central Bank follows Fed with rate hike af…",
-            "source": "Slashdot.org",
-            "published_at": "2026-12-17T19:13:22Z",
-            "url": "https://slashdot.org/firehose.pl?op=view&id=187092258",
-            "sentiment_score": 0.0,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "EUR",
-            "title": "Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China",
-            "description": "U.S. stocks surged Thursday after testimony from Commerce Secretary Howard Lutnick appeared to lessen some of the pressure on Nvidia and the scandal surrounding its CEO, Jensen Huang.",
-            "source": "NBC News",
-            "published_at": "2026-12-17T18:50:11Z",
-            "url": "https://www.nbcnews.com/business/markets/tech-stocks-gain-15-trillion-value-lutnick-says-unlikely-nvidia-chips-rcna615198",
-            "sentiment_score": 0.3027,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
           }
         ]
       },
       "quote_sentiment": {
-        "average_score": 0.0882,
+        "average_score": 0.072,
         "label": "บวกเล็กน้อย",
-        "article_count": 29,
+        "article_count": 30,
         "scored_articles": [
+          {
+            "currency": "USD",
+            "title": "‘Co-residence’: Record number of young Americans living with parents well into their 30s",
+            "description": "Median age for first-time homebuyer reaches 40",
+            "source": "Wnd.com",
+            "published_at": "2026-12-18T19:33:14Z",
+            "url": "https://www.wnd.com/2026/12/co-residence-record-number-young-americans-living-parents/",
+            "sentiment_score": 0.2535,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "5 Sanity Checks For Gold - The Lie Detector Of A Broken Financial System",
+            "description": "5 Sanity Checks For Gold - The Lie Detector Of A Broken Financial System\n\n Authored by Matthew Piepenburg via VON GREYERZ,\r\nAs we approach the end of 2026, we are once again tasked with giving context to the past in order to soberly navigate the future with c…",
+            "source": "Zerohedge.com",
+            "published_at": "2026-12-18T18:50:00Z",
+            "url": "https://www.zerohedge.com/precious-metals/5-sanity-checks-gold-lie-detector-broken-financial-system",
+            "sentiment_score": -0.3871,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "AI-fueled cyberattacks are overwhelming the experts who stop them",
+            "description": "Cybersecurity pros are overwhelmed by the rising volume of cyberattacks as AI enables hackers to work at machine speed.",
+            "source": "CBS News",
+            "published_at": "2026-12-18T18:37:12Z",
+            "url": "https://www.cbsnews.com/news/ai-cyberattacks-cybersecurity-experts-overwhelmed/",
+            "sentiment_score": -0.1917,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Top Fed official warns of an ‘inflationary mindset’ after finding out job candidates turn down offers if a rival firm promises pennies more per hour",
+            "description": "\"It can become a self-fulfilling prophecy, making it harder for monetary policy to bring inflation back under control.\"",
+            "source": "Fortune",
+            "published_at": "2026-12-18T18:17:49Z",
+            "url": "https://fortune.com/2026/12/18/fed-rate-hikes-outlook-inflationary-mindset-wage-price-spiral-consumer-psychology/",
+            "sentiment_score": 0.3212,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
+            "description": "Around 240 allegedly used their clearances for government work, including 180 working for the Pentagon",
+            "source": "Theregister.com",
+            "published_at": "2026-12-18T18:06:04Z",
+            "url": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
+            "sentiment_score": 0.1072,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "\"Nothing Had Been Hacked...\" Yet: Bitcoin's 23% Quantum Plunge Is A Warning Shot For Bank Bondholders",
+            "description": "\"Nothing Had Been Hacked...\" Yet: Bitcoin's 23% Quantum Plunge Is A Warning Shot For Bank Bondholders\n\n Authored by Adrian Cighi via M&G Investments' Bond Vigilantes,\r\nBank Bonds: Cracking The Code On Unpriced Cyber Risk\r\nWe believe the bond market is not pri…",
+            "source": "Zerohedge.com",
+            "published_at": "2026-12-18T18:05:00Z",
+            "url": "https://www.zerohedge.com/markets/nothing-had-been-hacked-yet-bitcoins-23-quantum-plunge-warning-shot-bank-bondholders",
+            "sentiment_score": -0.1172,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+            "description": "Bitcoin climbed back above $45,000 as Japan raised interest rates to 1.5% and US spot Bitcoin ETF outflows reached $1.15 billion over six trading days.",
+            "source": "Cointelegraph",
+            "published_at": "2026-12-18T17:40:44Z",
+            "url": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high",
+            "sentiment_score": 0.4792,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Small businesses end 2026 with ‘healthy-looking sales and thin margins’ as tariff bills pile up",
+            "description": "Holiday sales are forecast to top $1 trillion, but tariffs paid months before the sale are thinning Main Street margins and forcing cuts to marketing, inventory and hiring.",
+            "source": "Fortune",
+            "published_at": "2026-12-18T17:29:26Z",
+            "url": "https://fortune.com/2026/12/18/small-business-tariffs-rising-costs-holiday-season/",
+            "sentiment_score": -0.0422,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "Trump, Congress and Supreme Court justices forced to sell stocks under sweeping bipartisan proposal",
+            "description": "The new Gillibrand-Moody bill would force Congress, Trump, the Supreme Court and Fed officials to divest stocks, crypto and memecoins in 90 days.",
+            "source": "Fox News",
+            "published_at": "2026-12-18T17:27:44Z",
+            "url": "https://www.foxnews.com/politics/trump-congress-supreme-court-justices-forced-sell-stocks-under-sweeping-bipartisan-proposal",
+            "sentiment_score": 0.2744,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Behind closed doors, 70% of top CEOs and leaders are worried about a recession next year. They’re looking at the data",
+            "description": "Most business leaders at the Yale CEO Summit fear a downturn. \"The bleak portrait was alarming,\" Yale's Jeff Sonnenfeld told Fortune.",
+            "source": "Fortune",
+            "published_at": "2026-12-18T17:22:31Z",
+            "url": "https://fortune.com/2026/12/18/yale-ceo-summit-poll-recession-fed-rate-hike-bowman/",
+            "sentiment_score": -0.5173,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Illinois Quick Hits: Marathon Pipe Line agrees to pay more than $7M for pipeline ruptures - Regional Media News",
+            "description": "(The Center Square) – Federal and state officials have announced a settlement agreement with Marathon Pipe Line LLC to resolve a complaint alleging Clean Water Act violations in Illinois and Indiana. The violations stemmed from four separate ruptures of pipel…",
+            "source": "Regionalmedianews.com",
+            "published_at": "2026-12-18T17:08:13Z",
+            "url": "https://www.regionalmedianews.com/news/national/health/illinois-quick-hits-marathon-pipe-line-agrees-to-pay-more-than-7m-for-pipeline-ruptures/",
+            "sentiment_score": 0.0335,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "Trump lashes out at his hand-picked Fed chair Kevin Warsh and fumes over interest rate hikes: 'I'm very disappointed'",
+            "description": "The comments mark a notable change in tone towards Warsh, whom Trump praised just last week as a 'good man' who wanted to do the right thing.",
+            "source": "Dailymail.com",
+            "published_at": "2026-12-18T16:50:42Z",
+            "url": "https://www.dailymail.com/yourmoney/article-16379371/trump-fed-chair-kevin-warsh-rates.html",
+            "sentiment_score": 0.1297,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Bank of Japan raises interest rates to 31-year high, signals more hikes",
+            "description": "The Bank of Japan raised its policy rate by 25 basis points to 1.5 per cent, the highest since 1995, as a weakening yen and inflationary pressures fuel monetary tightening",
+            "source": "Business Standard",
+            "published_at": "2026-12-18T16:46:35Z",
+            "url": "https://www.business-standard.com/world-news/bank-of-japan-raises-interest-rates-to-31-year-high-signals-more-hikes-126121801409_1.html",
+            "sentiment_score": 0.1539,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Feds Charge Five with Selling National Security Clearances so Buyers Could Get Sensitive Government Jobs",
+            "description": "Federal authorities have charged five people, including two U.S. Navy employees, with selling security clearances so buyers could use them to secure sensitive, well-paying government jobs at various agencies.\nThe post Feds Charge Five with Selling National Se…",
+            "source": "Breitbart News",
+            "published_at": "2026-12-18T16:26:15Z",
+            "url": "https://www.breitbart.com/national-security/2026/12/18/feds-charge-five-with-selling-national-security-clearances-so-buyers-could-get-sensitive-government-jobs/",
+            "sentiment_score": 0.3756,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Bowman, Opening Remarks",
+            "description": "Thank you, Chairman Hill, for the invitation to participate in this event in Little Rock today.  1     It is pleasure to be here and to be able to hear directl",
+            "source": "Federalreserve.gov",
+            "published_at": "2026-12-18T16:00:00Z",
+            "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
+            "sentiment_score": 0.2205,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
           {
             "currency": "USD",
             "title": "Shocking 'Cash-For-Clearance' Scheme: Navy Insiders Sold Top Secret Access On TikTok, Feds Say",
@@ -466,150 +616,10 @@
             "url": "https://m.economictimes.com/markets/forex/forex-news/rupee-slips-to-one-week-low-on-dollar-rally-debt-outflows/articleshow/136849926.cms",
             "sentiment_score": -0.4756,
             "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Persona introduces spoken authorization to defend against phishing and injection attacks",
-            "description": "Persona has introduced automated Voice Attestation, a new capability built on its existing identity verification and liveness detection. In a short video selfie, users read randomized digits aloud and say what they’re authorizing, such as opening an account o…",
-            "source": "Help Net Security",
-            "published_at": "2026-12-18T11:05:52Z",
-            "url": "https://www.helpnetsecurity.com/2026/12/18/persona-voice-attestation/",
-            "sentiment_score": -0.3083,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Natalie Harp's Latest Try To Help Her Dear President Totally Flops: Report",
-            "description": "The doting assistant will have to take an L for this one.",
-            "source": "HuffPost",
-            "published_at": "2026-12-18T11:02:06Z",
-            "url": "https://www.huffpost.com/entry/natalie-harp-texts-house-members-donald-trump-veto-epstein-files-transparency-bill_n_6b24fd44e4b01f37956864a0",
-            "sentiment_score": 0.4412,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Bitcoin likely to remain subdued next year after a painful 2026",
-            "description": "Dec 18 : After a bruising year for bitcoin, analysts and industry executives expect macroeconomic and cybersecurity risks to weigh on the world's most widely held cryptocurrency in 2027.Bitcoin is down roughly 46 per cent in 2026 and on track for its worst an…",
-            "source": "CNA",
-            "published_at": "2026-12-18T11:01:43Z",
-            "url": "https://www.channelnewsasia.com/business/bitcoin-likely-remain-subdued-next-year-after-painful-2026-6725506",
-            "sentiment_score": -0.5288,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Rupee falls 8 paise to close at 92.35 against US dollar",
-            "description": "Rupee ends at 92.35, down 8 paise amid crude oil, strong dollar, and yields, with limited downside from buy-and-hold flows.",
-            "source": "BusinessLine",
-            "published_at": "2026-12-18T10:51:01Z",
-            "url": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-8-paise-to-close-at-9235-against-us-dollar/article71830764.ece",
-            "sentiment_score": -0.1532,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Budget 2027: Rising credit, sticky inflation to test India's growth momentum",
-            "description": "Union Budget 2027: India's foreign exchange reserves reached $698.59 billion in December, keeping reserves near the $700-billion level. Foreign currency assets totalled $579.59 billion, while gold reserves reached $95.93 billion after weekly gains. Reserves r…",
-            "source": "Economictimes.com",
-            "published_at": "2026-12-18T08:07:44Z",
-            "url": "https://m.economictimes.com/news/economy/finance/budget-2027-rising-credit-sticky-inflation-to-test-indias-growth-momentum/articleshow/136843404.cms",
-            "sentiment_score": 0.6257,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Budget 2027: India's forex cushion faces a test from dollar strength and global uncertainty",
-            "description": "Union Budget 2027: India's foreign exchange reserves reached $698.59 billion in December, keeping reserves near the $700-billion level. Foreign currency assets totalled $579.59 billion, while gold reserves reached $95.93 billion after weekly gains. Reserves r…",
-            "source": "Economictimes.com",
-            "published_at": "2026-12-18T08:07:44Z",
-            "url": "https://m.economictimes.com/news/economy/finance/budget-2027-india-forex-reserves-rupee-dollar-exchange-rate-rbi-currency-outlook/articleshow/136843404.cms",
-            "sentiment_score": 0.3214,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Sensex, Nifty recover early losses; BSE up 7.69%",
-            "description": "The Sensex was at 83,753.23, up 166.68 points or 0.20% from its previous close of 83,586.55; Nifty was at 25,743.55, up 83.30 points or 0.32% from 25,660.25",
-            "source": "BusinessLine",
-            "published_at": "2026-12-18T07:38:30Z",
-            "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-recover-early-losses-bse-up-769/article71830258.ece",
-            "sentiment_score": 0.1206,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Gold, silver prices fall again amid fears of further Fed rate hikes",
-            "description": "At the time of writing, gold futures on Comex were trading at around $3,695 per ounce, while silver was hovering around $43 per ounce",
-            "source": "Business Standard",
-            "published_at": "2026-12-18T07:37:53Z",
-            "url": "https://www.business-standard.com/markets/commodities/gold-silver-prices-fall-again-amid-fears-of-further-fed-rate-hikes-126121800414_1.html",
-            "sentiment_score": -0.295,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Justice Department charges 5 in alleged scheme to sell US security clearances",
-            "description": "The Justice Department says two U.S. Navy employees sold high-level security clearances to over 1,000 people, allowing them access to classified information",
-            "source": "Abcnews.com",
-            "published_at": "2026-12-18T07:24:18Z",
-            "url": "https://abcnews.com/US/wireStory/justice-department-charges-5-alleged-scheme-sell-us-139023243",
-            "sentiment_score": 0.6104,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Bitcoin ETF Outflows Hit Record Amid Federal Reserve Rate Hikes",
-            "description": "US spot Bitcoin ETFs saw record outflows in November as investors reacted to Federal Reserve interest rate hikes and broader market volatility.",
-            "source": "Earthdailyrecord.com",
-            "published_at": "2026-12-18T06:51:56Z",
-            "url": "https://www.earthdailyrecord.com/business/bitcoin-etf-outflows-hit-record-amid-federal-reserve-rate-hikes-317630",
-            "sentiment_score": 0.1376,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Southwest’s CEO predicts 18 more months of whack-a-mole against software outage-causing AI agents",
-            "description": "CEO Bob Jordan said AI agents are finding software flaws quickly, and patching them often leads to outages.",
-            "source": "Business Insider",
-            "published_at": "2026-12-18T06:21:57Z",
-            "url": "https://www.businessinsider.com/southwest-ceo-bob-jordan-18-months-ai-agents-software-outages-2026-12",
-            "sentiment_score": 0.0,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "Asian benchmarks mostly rise after an AI stock rally sent Wall Street higher",
-            "description": "Asian benchmarks mostly rise after an AI stock rally sent Wall Street higherksat.com",
-            "source": "KSAT San Antonio",
-            "published_at": "2026-12-18T06:21:55Z",
-            "url": "https://www.ksat.com/business/2026/12/18/asian-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/",
-            "sentiment_score": 0.0,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "Global markets face fresh risks in 2027 as investors underestimate Fed’s hawkish stance",
-            "description": "Persistent US inflation, mounting fiscal pressures and weak Chinese domestic demand could test investor confidence and reshape financial market expectations next year",
-            "source": "BusinessLine",
-            "published_at": "2026-12-18T06:12:02Z",
-            "url": "https://www.thehindubusinessline.com/markets/global-markets-face-fresh-risks-in-2027-as-investors-underestimate-feds-hawkish-stance/article71830050.ece",
-            "sentiment_score": -0.277,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Cyberattacks Cloud Decline in Weekly Jobless Claims Back to More Than 57-Year Lows",
-            "description": "The number of Americans filing new claims for unemployment benefits dropped back to more than 57-year lows last week, suggesting a rebound in nonfarm payrolls after November’s surprise decline. A wave of cyberattacks against unemployment insurance systems in …",
-            "source": "Insurance Journal",
-            "published_at": "2026-12-18T06:07:44Z",
-            "url": "https://www.insurancejournal.com/news/national/2026/12/18/896389.htm",
-            "sentiment_score": -0.3154,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
           }
         ]
       },
-      "net_score": 0.0621,
+      "net_score": 0.0964,
       "bias": "ไม่มีความเอียงชัดเจนจากข่าว (สัญญาณอ่อน/เป็นกลาง)",
       "signal_risk_evaluation": {
         "confidence_level": "ต่ำ",
@@ -640,7 +650,7 @@
       "confidence": "-",
       "reason": "ไม่มีเทรนด์ชัด (MA กับ MACD ขัดกัน) — ไม่เทรดตอนไม่มีเทรนด์"
     },
-    "generated_at": "2026-12-19T15:46:55.426830+00:00"
+    "generated_at": "2026-12-19T19:41:49.261309+00:00"
   },
   {
     "pair": "GBPUSD",
@@ -649,10 +659,50 @@
       "base_currency": "GBP",
       "quote_currency": "USD",
       "base_sentiment": {
-        "average_score": 0.1522,
+        "average_score": 0.1209,
         "label": "บวกเล็กน้อย",
-        "article_count": 29,
+        "article_count": 27,
         "scored_articles": [
+          {
+            "currency": "GBP",
+            "title": "\"Nothing Had Been Hacked...\" Yet: Bitcoin's 23% Quantum Plunge Is A Warning Shot For Bank Bondholders",
+            "description": "\"Nothing Had Been Hacked...\" Yet: Bitcoin's 23% Quantum Plunge Is A Warning Shot For Bank Bondholders\n\n Authored by Adrian Cighi via M&G Investments' Bond Vigilantes,\r\nBank Bonds: Cracking The Code On Unpriced Cyber Risk\r\nWe believe the bond market is not pri…",
+            "source": "Zerohedge.com",
+            "published_at": "2026-12-18T18:05:00Z",
+            "url": "https://www.zerohedge.com/markets/nothing-had-been-hacked-yet-bitcoins-23-quantum-plunge-warning-shot-bank-bondholders",
+            "sentiment_score": -0.1172,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "GBP",
+            "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+            "description": "Bitcoin climbed back above $45,000 as Japan raised interest rates to 1.5% and US spot Bitcoin ETF outflows reached $1.15 billion over six trading days.",
+            "source": "Cointelegraph",
+            "published_at": "2026-12-18T17:40:44Z",
+            "url": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high",
+            "sentiment_score": 0.4792,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "GBP",
+            "title": "Bank of Japan raises interest rates to 31-year high, signals more hikes",
+            "description": "The Bank of Japan raised its policy rate by 25 basis points to 1.5 per cent, the highest since 1995, as a weakening yen and inflationary pressures fuel monetary tightening",
+            "source": "Business Standard",
+            "published_at": "2026-12-18T16:46:35Z",
+            "url": "https://www.business-standard.com/world-news/bank-of-japan-raises-interest-rates-to-31-year-high-signals-more-hikes-126121801409_1.html",
+            "sentiment_score": 0.1539,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "GBP",
+            "title": "Same Shock, Different Conclusions",
+            "description": "Same Shock, Different Conclusions\n\n By Elwin de Groot, head of macro strategy at Rabobank\r\nOne energy shock, three central banks, and not quite the same conclusion, eh? The Bank of England unexpectedly held Bank Rate at 4% yesterday, while the ECB raised its …",
+            "source": "Zerohedge.com",
+            "published_at": "2026-12-18T15:55:00Z",
+            "url": "https://www.zerohedge.com/markets/same-shock-different-conclusions",
+            "sentiment_score": -0.4103,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
           {
             "currency": "GBP",
             "title": "\"More Inclined To Sell Rallies Than Buy Dips\": Futures Slip As Micron Crashes The Gamma Claus Party On Record $7.6 Trillion OpEx Day",
@@ -825,22 +875,22 @@
           },
           {
             "currency": "GBP",
-            "title": "Yen holds ground as BOJ delivers expected hike, dollar eyes best run since 2023",
-            "description": "HONG KONG, Dec 18 : The yen strengthened from a four-month low on Friday after the Bank of Japan delivered an expected hike, while the dollar was on track for the longest winning streak in more than three years.  The yen was 0.2 per cent stronger at 161.15 pe…",
-            "source": "CNA",
-            "published_at": "2026-12-18T00:56:27Z",
-            "url": "https://www.channelnewsasia.com/business/yen-holds-ground-boj-delivers-expected-hike-dollar-eyes-best-run-2023-6724466",
-            "sentiment_score": 0.6773,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "GBP",
             "title": "Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023",
             "description": "HONG KONG, Dec 18 : The yen languished near a four-month low on Friday as investors awaited the Bank of Japan's policy decision, while the dollar was on track for the longest winning streak in more than three years.  The yen last traded at 161.59 per dollar, …",
             "source": "CNA",
             "published_at": "2026-12-18T00:56:27Z",
             "url": "https://www.channelnewsasia.com/business/yen-sags-markets-brace-boj-hike-dollar-eyes-best-run-2023-6724466",
             "sentiment_score": 0.5346,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "GBP",
+            "title": "Yen holds ground as BOJ delivers expected hike, dollar eyes best run since 2023",
+            "description": "HONG KONG, Dec 18 : The yen strengthened from a four-month low on Friday after the Bank of Japan delivered an expected hike, while the dollar was on track for the longest winning streak in more than three years.  The yen was 0.2 per cent stronger at 161.15 pe…",
+            "source": "CNA",
+            "published_at": "2026-12-18T00:56:27Z",
+            "url": "https://www.channelnewsasia.com/business/yen-holds-ground-boj-delivers-expected-hike-dollar-eyes-best-run-2023-6724466",
+            "sentiment_score": 0.6773,
             "sentiment_label": "บวกชัดเจน (Bullish)"
           },
           {
@@ -882,74 +932,164 @@
             "url": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates",
             "sentiment_score": 0.0,
             "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "GBP",
-            "title": "Bank of England Holds at 4% but Says a February Hike Is Possible",
-            "description": "The Bank of England held interest rates at four per cent today but suggested a hike could come “as soon as February” as members await further evidence on the inflationary pressures caused by the Iran war. Five of the central bank’s rate-setters were swayed by…",
-            "source": "OilPrice.com",
-            "published_at": "2026-12-17T16:00:00Z",
-            "url": "https://oilprice.com/Finance/the-Economy/Bank-of-England-Holds-at-4-but-Says-a-February-Hike-Is-Possible.html",
-            "sentiment_score": -0.2315,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "GBP",
-            "title": "Bitcoin Jumps 7% as Bank of England Holds Rates at 4%",
-            "description": "Why is bitcoin going up? Bitcoin gained 7% in 24 hours after the Bank of England held rates at 4%, surprising markets ahead of Japan's rate decision.\nThe post Bitcoin Jumps 7% as Bank of England Holds Rates at 4% appeared first on Bitcoin Foundation.",
-            "source": "Bitcoinfoundation.org",
-            "published_at": "2026-12-17T15:49:03Z",
-            "url": "https://bitcoinfoundation.org/news/bitcoin/bitcoin-jumps-7-as-bank-of-england-holds-rates-at-4/",
-            "sentiment_score": 0.1716,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "GBP",
-            "title": "Will MMT Crash the Pound?",
-            "description": "A discussion of MMT and the pound helps explain how MMT views foreign exchange rates and how monetary operations can affect them.",
-            "source": "Nakedcapitalism.com",
-            "published_at": "2026-12-17T14:55:05Z",
-            "url": "https://www.nakedcapitalism.com/2026/12/will-mmt-crash-the-pound.html",
-            "sentiment_score": -0.1668,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "GBP",
-            "title": "ECB raises interest rates to 2.75% as West Asia conflict fuels inflation",
-            "description": "Despite risks to prices still being to the upside, the ECB said they've become more balanced. For growth, dangers remain to the downside",
-            "source": "Business Standard",
-            "published_at": "2026-12-17T14:34:46Z",
-            "url": "https://www.business-standard.com/world-news/ecb-raises-interest-rates-to-2-75-as-west-asia-conflict-fuels-inflation-126121701228_1.html",
-            "sentiment_score": 0.0844,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "GBP",
-            "title": "ECB Hikes To 2.75% As Expected, Now Sees Inflation Above Target Until 2029 As Lagarde Leaves 2027 Problem To De Cos",
-            "description": "ECB Hikes To 2.75% As Expected, Now Sees Inflation Above Target Until 2029 As Lagarde Leaves 2027 Problem To De Cos\n \nA little more than an hour after the Bank of England surprised markets with a 5-4 vote to hold (and then said it may well hike in February an…",
-            "source": "Biztoc.com",
-            "published_at": "2026-12-17T14:05:38Z",
-            "url": "https://biztoc.com/x/d9d403da08e6ab8a",
-            "sentiment_score": -0.2582,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "GBP",
-            "title": "Dynamic BIM-based cost-effectiveness analyses for classifying reusability of damaged precast building components",
-            "description": "The generation of construction waste poses a significant challenge to the EU's waste reduction goals. The concept of deconstruction, promoted by the circular economy (CE), offers a potential solution. However, deconstruction is a costly and time-consuming pro…",
-            "source": "Plos.org",
-            "published_at": "2026-12-17T14:00:00Z",
-            "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364489",
-            "sentiment_score": -0.0386,
-            "sentiment_label": "เป็นกลาง (Neutral)"
           }
         ]
       },
       "quote_sentiment": {
-        "average_score": 0.0882,
+        "average_score": 0.072,
         "label": "บวกเล็กน้อย",
-        "article_count": 29,
+        "article_count": 30,
         "scored_articles": [
+          {
+            "currency": "USD",
+            "title": "‘Co-residence’: Record number of young Americans living with parents well into their 30s",
+            "description": "Median age for first-time homebuyer reaches 40",
+            "source": "Wnd.com",
+            "published_at": "2026-12-18T19:33:14Z",
+            "url": "https://www.wnd.com/2026/12/co-residence-record-number-young-americans-living-parents/",
+            "sentiment_score": 0.2535,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "5 Sanity Checks For Gold - The Lie Detector Of A Broken Financial System",
+            "description": "5 Sanity Checks For Gold - The Lie Detector Of A Broken Financial System\n\n Authored by Matthew Piepenburg via VON GREYERZ,\r\nAs we approach the end of 2026, we are once again tasked with giving context to the past in order to soberly navigate the future with c…",
+            "source": "Zerohedge.com",
+            "published_at": "2026-12-18T18:50:00Z",
+            "url": "https://www.zerohedge.com/precious-metals/5-sanity-checks-gold-lie-detector-broken-financial-system",
+            "sentiment_score": -0.3871,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "AI-fueled cyberattacks are overwhelming the experts who stop them",
+            "description": "Cybersecurity pros are overwhelmed by the rising volume of cyberattacks as AI enables hackers to work at machine speed.",
+            "source": "CBS News",
+            "published_at": "2026-12-18T18:37:12Z",
+            "url": "https://www.cbsnews.com/news/ai-cyberattacks-cybersecurity-experts-overwhelmed/",
+            "sentiment_score": -0.1917,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Top Fed official warns of an ‘inflationary mindset’ after finding out job candidates turn down offers if a rival firm promises pennies more per hour",
+            "description": "\"It can become a self-fulfilling prophecy, making it harder for monetary policy to bring inflation back under control.\"",
+            "source": "Fortune",
+            "published_at": "2026-12-18T18:17:49Z",
+            "url": "https://fortune.com/2026/12/18/fed-rate-hikes-outlook-inflationary-mindset-wage-price-spiral-consumer-psychology/",
+            "sentiment_score": 0.3212,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
+            "description": "Around 240 allegedly used their clearances for government work, including 180 working for the Pentagon",
+            "source": "Theregister.com",
+            "published_at": "2026-12-18T18:06:04Z",
+            "url": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
+            "sentiment_score": 0.1072,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "\"Nothing Had Been Hacked...\" Yet: Bitcoin's 23% Quantum Plunge Is A Warning Shot For Bank Bondholders",
+            "description": "\"Nothing Had Been Hacked...\" Yet: Bitcoin's 23% Quantum Plunge Is A Warning Shot For Bank Bondholders\n\n Authored by Adrian Cighi via M&G Investments' Bond Vigilantes,\r\nBank Bonds: Cracking The Code On Unpriced Cyber Risk\r\nWe believe the bond market is not pri…",
+            "source": "Zerohedge.com",
+            "published_at": "2026-12-18T18:05:00Z",
+            "url": "https://www.zerohedge.com/markets/nothing-had-been-hacked-yet-bitcoins-23-quantum-plunge-warning-shot-bank-bondholders",
+            "sentiment_score": -0.1172,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+            "description": "Bitcoin climbed back above $45,000 as Japan raised interest rates to 1.5% and US spot Bitcoin ETF outflows reached $1.15 billion over six trading days.",
+            "source": "Cointelegraph",
+            "published_at": "2026-12-18T17:40:44Z",
+            "url": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high",
+            "sentiment_score": 0.4792,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Small businesses end 2026 with ‘healthy-looking sales and thin margins’ as tariff bills pile up",
+            "description": "Holiday sales are forecast to top $1 trillion, but tariffs paid months before the sale are thinning Main Street margins and forcing cuts to marketing, inventory and hiring.",
+            "source": "Fortune",
+            "published_at": "2026-12-18T17:29:26Z",
+            "url": "https://fortune.com/2026/12/18/small-business-tariffs-rising-costs-holiday-season/",
+            "sentiment_score": -0.0422,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "Trump, Congress and Supreme Court justices forced to sell stocks under sweeping bipartisan proposal",
+            "description": "The new Gillibrand-Moody bill would force Congress, Trump, the Supreme Court and Fed officials to divest stocks, crypto and memecoins in 90 days.",
+            "source": "Fox News",
+            "published_at": "2026-12-18T17:27:44Z",
+            "url": "https://www.foxnews.com/politics/trump-congress-supreme-court-justices-forced-sell-stocks-under-sweeping-bipartisan-proposal",
+            "sentiment_score": 0.2744,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Behind closed doors, 70% of top CEOs and leaders are worried about a recession next year. They’re looking at the data",
+            "description": "Most business leaders at the Yale CEO Summit fear a downturn. \"The bleak portrait was alarming,\" Yale's Jeff Sonnenfeld told Fortune.",
+            "source": "Fortune",
+            "published_at": "2026-12-18T17:22:31Z",
+            "url": "https://fortune.com/2026/12/18/yale-ceo-summit-poll-recession-fed-rate-hike-bowman/",
+            "sentiment_score": -0.5173,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Illinois Quick Hits: Marathon Pipe Line agrees to pay more than $7M for pipeline ruptures - Regional Media News",
+            "description": "(The Center Square) – Federal and state officials have announced a settlement agreement with Marathon Pipe Line LLC to resolve a complaint alleging Clean Water Act violations in Illinois and Indiana. The violations stemmed from four separate ruptures of pipel…",
+            "source": "Regionalmedianews.com",
+            "published_at": "2026-12-18T17:08:13Z",
+            "url": "https://www.regionalmedianews.com/news/national/health/illinois-quick-hits-marathon-pipe-line-agrees-to-pay-more-than-7m-for-pipeline-ruptures/",
+            "sentiment_score": 0.0335,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "Trump lashes out at his hand-picked Fed chair Kevin Warsh and fumes over interest rate hikes: 'I'm very disappointed'",
+            "description": "The comments mark a notable change in tone towards Warsh, whom Trump praised just last week as a 'good man' who wanted to do the right thing.",
+            "source": "Dailymail.com",
+            "published_at": "2026-12-18T16:50:42Z",
+            "url": "https://www.dailymail.com/yourmoney/article-16379371/trump-fed-chair-kevin-warsh-rates.html",
+            "sentiment_score": 0.1297,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Bank of Japan raises interest rates to 31-year high, signals more hikes",
+            "description": "The Bank of Japan raised its policy rate by 25 basis points to 1.5 per cent, the highest since 1995, as a weakening yen and inflationary pressures fuel monetary tightening",
+            "source": "Business Standard",
+            "published_at": "2026-12-18T16:46:35Z",
+            "url": "https://www.business-standard.com/world-news/bank-of-japan-raises-interest-rates-to-31-year-high-signals-more-hikes-126121801409_1.html",
+            "sentiment_score": 0.1539,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Feds Charge Five with Selling National Security Clearances so Buyers Could Get Sensitive Government Jobs",
+            "description": "Federal authorities have charged five people, including two U.S. Navy employees, with selling security clearances so buyers could use them to secure sensitive, well-paying government jobs at various agencies.\nThe post Feds Charge Five with Selling National Se…",
+            "source": "Breitbart News",
+            "published_at": "2026-12-18T16:26:15Z",
+            "url": "https://www.breitbart.com/national-security/2026/12/18/feds-charge-five-with-selling-national-security-clearances-so-buyers-could-get-sensitive-government-jobs/",
+            "sentiment_score": 0.3756,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Bowman, Opening Remarks",
+            "description": "Thank you, Chairman Hill, for the invitation to participate in this event in Little Rock today.  1     It is pleasure to be here and to be able to hear directl",
+            "source": "Federalreserve.gov",
+            "published_at": "2026-12-18T16:00:00Z",
+            "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
+            "sentiment_score": 0.2205,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
           {
             "currency": "USD",
             "title": "Shocking 'Cash-For-Clearance' Scheme: Navy Insiders Sold Top Secret Access On TikTok, Feds Say",
@@ -1099,150 +1239,10 @@
             "url": "https://m.economictimes.com/markets/forex/forex-news/rupee-slips-to-one-week-low-on-dollar-rally-debt-outflows/articleshow/136849926.cms",
             "sentiment_score": -0.4756,
             "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Persona introduces spoken authorization to defend against phishing and injection attacks",
-            "description": "Persona has introduced automated Voice Attestation, a new capability built on its existing identity verification and liveness detection. In a short video selfie, users read randomized digits aloud and say what they’re authorizing, such as opening an account o…",
-            "source": "Help Net Security",
-            "published_at": "2026-12-18T11:05:52Z",
-            "url": "https://www.helpnetsecurity.com/2026/12/18/persona-voice-attestation/",
-            "sentiment_score": -0.3083,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Natalie Harp's Latest Try To Help Her Dear President Totally Flops: Report",
-            "description": "The doting assistant will have to take an L for this one.",
-            "source": "HuffPost",
-            "published_at": "2026-12-18T11:02:06Z",
-            "url": "https://www.huffpost.com/entry/natalie-harp-texts-house-members-donald-trump-veto-epstein-files-transparency-bill_n_6b24fd44e4b01f37956864a0",
-            "sentiment_score": 0.4412,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Bitcoin likely to remain subdued next year after a painful 2026",
-            "description": "Dec 18 : After a bruising year for bitcoin, analysts and industry executives expect macroeconomic and cybersecurity risks to weigh on the world's most widely held cryptocurrency in 2027.Bitcoin is down roughly 46 per cent in 2026 and on track for its worst an…",
-            "source": "CNA",
-            "published_at": "2026-12-18T11:01:43Z",
-            "url": "https://www.channelnewsasia.com/business/bitcoin-likely-remain-subdued-next-year-after-painful-2026-6725506",
-            "sentiment_score": -0.5288,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Rupee falls 8 paise to close at 92.35 against US dollar",
-            "description": "Rupee ends at 92.35, down 8 paise amid crude oil, strong dollar, and yields, with limited downside from buy-and-hold flows.",
-            "source": "BusinessLine",
-            "published_at": "2026-12-18T10:51:01Z",
-            "url": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-8-paise-to-close-at-9235-against-us-dollar/article71830764.ece",
-            "sentiment_score": -0.1532,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Budget 2027: Rising credit, sticky inflation to test India's growth momentum",
-            "description": "Union Budget 2027: India's foreign exchange reserves reached $698.59 billion in December, keeping reserves near the $700-billion level. Foreign currency assets totalled $579.59 billion, while gold reserves reached $95.93 billion after weekly gains. Reserves r…",
-            "source": "Economictimes.com",
-            "published_at": "2026-12-18T08:07:44Z",
-            "url": "https://m.economictimes.com/news/economy/finance/budget-2027-rising-credit-sticky-inflation-to-test-indias-growth-momentum/articleshow/136843404.cms",
-            "sentiment_score": 0.6257,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Budget 2027: India's forex cushion faces a test from dollar strength and global uncertainty",
-            "description": "Union Budget 2027: India's foreign exchange reserves reached $698.59 billion in December, keeping reserves near the $700-billion level. Foreign currency assets totalled $579.59 billion, while gold reserves reached $95.93 billion after weekly gains. Reserves r…",
-            "source": "Economictimes.com",
-            "published_at": "2026-12-18T08:07:44Z",
-            "url": "https://m.economictimes.com/news/economy/finance/budget-2027-india-forex-reserves-rupee-dollar-exchange-rate-rbi-currency-outlook/articleshow/136843404.cms",
-            "sentiment_score": 0.3214,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Sensex, Nifty recover early losses; BSE up 7.69%",
-            "description": "The Sensex was at 83,753.23, up 166.68 points or 0.20% from its previous close of 83,586.55; Nifty was at 25,743.55, up 83.30 points or 0.32% from 25,660.25",
-            "source": "BusinessLine",
-            "published_at": "2026-12-18T07:38:30Z",
-            "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-recover-early-losses-bse-up-769/article71830258.ece",
-            "sentiment_score": 0.1206,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Gold, silver prices fall again amid fears of further Fed rate hikes",
-            "description": "At the time of writing, gold futures on Comex were trading at around $3,695 per ounce, while silver was hovering around $43 per ounce",
-            "source": "Business Standard",
-            "published_at": "2026-12-18T07:37:53Z",
-            "url": "https://www.business-standard.com/markets/commodities/gold-silver-prices-fall-again-amid-fears-of-further-fed-rate-hikes-126121800414_1.html",
-            "sentiment_score": -0.295,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Justice Department charges 5 in alleged scheme to sell US security clearances",
-            "description": "The Justice Department says two U.S. Navy employees sold high-level security clearances to over 1,000 people, allowing them access to classified information",
-            "source": "Abcnews.com",
-            "published_at": "2026-12-18T07:24:18Z",
-            "url": "https://abcnews.com/US/wireStory/justice-department-charges-5-alleged-scheme-sell-us-139023243",
-            "sentiment_score": 0.6104,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Bitcoin ETF Outflows Hit Record Amid Federal Reserve Rate Hikes",
-            "description": "US spot Bitcoin ETFs saw record outflows in November as investors reacted to Federal Reserve interest rate hikes and broader market volatility.",
-            "source": "Earthdailyrecord.com",
-            "published_at": "2026-12-18T06:51:56Z",
-            "url": "https://www.earthdailyrecord.com/business/bitcoin-etf-outflows-hit-record-amid-federal-reserve-rate-hikes-317630",
-            "sentiment_score": 0.1376,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Southwest’s CEO predicts 18 more months of whack-a-mole against software outage-causing AI agents",
-            "description": "CEO Bob Jordan said AI agents are finding software flaws quickly, and patching them often leads to outages.",
-            "source": "Business Insider",
-            "published_at": "2026-12-18T06:21:57Z",
-            "url": "https://www.businessinsider.com/southwest-ceo-bob-jordan-18-months-ai-agents-software-outages-2026-12",
-            "sentiment_score": 0.0,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "Asian benchmarks mostly rise after an AI stock rally sent Wall Street higher",
-            "description": "Asian benchmarks mostly rise after an AI stock rally sent Wall Street higherksat.com",
-            "source": "KSAT San Antonio",
-            "published_at": "2026-12-18T06:21:55Z",
-            "url": "https://www.ksat.com/business/2026/12/18/asian-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/",
-            "sentiment_score": 0.0,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "Global markets face fresh risks in 2027 as investors underestimate Fed’s hawkish stance",
-            "description": "Persistent US inflation, mounting fiscal pressures and weak Chinese domestic demand could test investor confidence and reshape financial market expectations next year",
-            "source": "BusinessLine",
-            "published_at": "2026-12-18T06:12:02Z",
-            "url": "https://www.thehindubusinessline.com/markets/global-markets-face-fresh-risks-in-2027-as-investors-underestimate-feds-hawkish-stance/article71830050.ece",
-            "sentiment_score": -0.277,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Cyberattacks Cloud Decline in Weekly Jobless Claims Back to More Than 57-Year Lows",
-            "description": "The number of Americans filing new claims for unemployment benefits dropped back to more than 57-year lows last week, suggesting a rebound in nonfarm payrolls after November’s surprise decline. A wave of cyberattacks against unemployment insurance systems in …",
-            "source": "Insurance Journal",
-            "published_at": "2026-12-18T06:07:44Z",
-            "url": "https://www.insurancejournal.com/news/national/2026/12/18/896389.htm",
-            "sentiment_score": -0.3154,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
           }
         ]
       },
-      "net_score": 0.064,
+      "net_score": 0.0489,
       "bias": "ไม่มีความเอียงชัดเจนจากข่าว (สัญญาณอ่อน/เป็นกลาง)",
       "signal_risk_evaluation": {
         "confidence_level": "ต่ำ",
@@ -1273,7 +1273,7 @@
       "confidence": "-",
       "reason": "ไม่มีเทรนด์ชัด (MA กับ MACD ขัดกัน) — ไม่เทรดตอนไม่มีเทรนด์"
     },
-    "generated_at": "2026-12-19T15:46:55.426830+00:00"
+    "generated_at": "2026-12-19T19:41:49.261309+00:00"
   },
   {
     "pair": "USDJPY",
@@ -1282,10 +1282,160 @@
       "base_currency": "USD",
       "quote_currency": "JPY",
       "base_sentiment": {
-        "average_score": 0.0882,
+        "average_score": 0.072,
         "label": "บวกเล็กน้อย",
-        "article_count": 29,
+        "article_count": 30,
         "scored_articles": [
+          {
+            "currency": "USD",
+            "title": "‘Co-residence’: Record number of young Americans living with parents well into their 30s",
+            "description": "Median age for first-time homebuyer reaches 40",
+            "source": "Wnd.com",
+            "published_at": "2026-12-18T19:33:14Z",
+            "url": "https://www.wnd.com/2026/12/co-residence-record-number-young-americans-living-parents/",
+            "sentiment_score": 0.2535,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "5 Sanity Checks For Gold - The Lie Detector Of A Broken Financial System",
+            "description": "5 Sanity Checks For Gold - The Lie Detector Of A Broken Financial System\n\n Authored by Matthew Piepenburg via VON GREYERZ,\r\nAs we approach the end of 2026, we are once again tasked with giving context to the past in order to soberly navigate the future with c…",
+            "source": "Zerohedge.com",
+            "published_at": "2026-12-18T18:50:00Z",
+            "url": "https://www.zerohedge.com/precious-metals/5-sanity-checks-gold-lie-detector-broken-financial-system",
+            "sentiment_score": -0.3871,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "AI-fueled cyberattacks are overwhelming the experts who stop them",
+            "description": "Cybersecurity pros are overwhelmed by the rising volume of cyberattacks as AI enables hackers to work at machine speed.",
+            "source": "CBS News",
+            "published_at": "2026-12-18T18:37:12Z",
+            "url": "https://www.cbsnews.com/news/ai-cyberattacks-cybersecurity-experts-overwhelmed/",
+            "sentiment_score": -0.1917,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Top Fed official warns of an ‘inflationary mindset’ after finding out job candidates turn down offers if a rival firm promises pennies more per hour",
+            "description": "\"It can become a self-fulfilling prophecy, making it harder for monetary policy to bring inflation back under control.\"",
+            "source": "Fortune",
+            "published_at": "2026-12-18T18:17:49Z",
+            "url": "https://fortune.com/2026/12/18/fed-rate-hikes-outlook-inflationary-mindset-wage-price-spiral-consumer-psychology/",
+            "sentiment_score": 0.3212,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
+            "description": "Around 240 allegedly used their clearances for government work, including 180 working for the Pentagon",
+            "source": "Theregister.com",
+            "published_at": "2026-12-18T18:06:04Z",
+            "url": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
+            "sentiment_score": 0.1072,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "\"Nothing Had Been Hacked...\" Yet: Bitcoin's 23% Quantum Plunge Is A Warning Shot For Bank Bondholders",
+            "description": "\"Nothing Had Been Hacked...\" Yet: Bitcoin's 23% Quantum Plunge Is A Warning Shot For Bank Bondholders\n\n Authored by Adrian Cighi via M&G Investments' Bond Vigilantes,\r\nBank Bonds: Cracking The Code On Unpriced Cyber Risk\r\nWe believe the bond market is not pri…",
+            "source": "Zerohedge.com",
+            "published_at": "2026-12-18T18:05:00Z",
+            "url": "https://www.zerohedge.com/markets/nothing-had-been-hacked-yet-bitcoins-23-quantum-plunge-warning-shot-bank-bondholders",
+            "sentiment_score": -0.1172,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+            "description": "Bitcoin climbed back above $45,000 as Japan raised interest rates to 1.5% and US spot Bitcoin ETF outflows reached $1.15 billion over six trading days.",
+            "source": "Cointelegraph",
+            "published_at": "2026-12-18T17:40:44Z",
+            "url": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high",
+            "sentiment_score": 0.4792,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Small businesses end 2026 with ‘healthy-looking sales and thin margins’ as tariff bills pile up",
+            "description": "Holiday sales are forecast to top $1 trillion, but tariffs paid months before the sale are thinning Main Street margins and forcing cuts to marketing, inventory and hiring.",
+            "source": "Fortune",
+            "published_at": "2026-12-18T17:29:26Z",
+            "url": "https://fortune.com/2026/12/18/small-business-tariffs-rising-costs-holiday-season/",
+            "sentiment_score": -0.0422,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "Trump, Congress and Supreme Court justices forced to sell stocks under sweeping bipartisan proposal",
+            "description": "The new Gillibrand-Moody bill would force Congress, Trump, the Supreme Court and Fed officials to divest stocks, crypto and memecoins in 90 days.",
+            "source": "Fox News",
+            "published_at": "2026-12-18T17:27:44Z",
+            "url": "https://www.foxnews.com/politics/trump-congress-supreme-court-justices-forced-sell-stocks-under-sweeping-bipartisan-proposal",
+            "sentiment_score": 0.2744,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Behind closed doors, 70% of top CEOs and leaders are worried about a recession next year. They’re looking at the data",
+            "description": "Most business leaders at the Yale CEO Summit fear a downturn. \"The bleak portrait was alarming,\" Yale's Jeff Sonnenfeld told Fortune.",
+            "source": "Fortune",
+            "published_at": "2026-12-18T17:22:31Z",
+            "url": "https://fortune.com/2026/12/18/yale-ceo-summit-poll-recession-fed-rate-hike-bowman/",
+            "sentiment_score": -0.5173,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Illinois Quick Hits: Marathon Pipe Line agrees to pay more than $7M for pipeline ruptures - Regional Media News",
+            "description": "(The Center Square) – Federal and state officials have announced a settlement agreement with Marathon Pipe Line LLC to resolve a complaint alleging Clean Water Act violations in Illinois and Indiana. The violations stemmed from four separate ruptures of pipel…",
+            "source": "Regionalmedianews.com",
+            "published_at": "2026-12-18T17:08:13Z",
+            "url": "https://www.regionalmedianews.com/news/national/health/illinois-quick-hits-marathon-pipe-line-agrees-to-pay-more-than-7m-for-pipeline-ruptures/",
+            "sentiment_score": 0.0335,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "Trump lashes out at his hand-picked Fed chair Kevin Warsh and fumes over interest rate hikes: 'I'm very disappointed'",
+            "description": "The comments mark a notable change in tone towards Warsh, whom Trump praised just last week as a 'good man' who wanted to do the right thing.",
+            "source": "Dailymail.com",
+            "published_at": "2026-12-18T16:50:42Z",
+            "url": "https://www.dailymail.com/yourmoney/article-16379371/trump-fed-chair-kevin-warsh-rates.html",
+            "sentiment_score": 0.1297,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Bank of Japan raises interest rates to 31-year high, signals more hikes",
+            "description": "The Bank of Japan raised its policy rate by 25 basis points to 1.5 per cent, the highest since 1995, as a weakening yen and inflationary pressures fuel monetary tightening",
+            "source": "Business Standard",
+            "published_at": "2026-12-18T16:46:35Z",
+            "url": "https://www.business-standard.com/world-news/bank-of-japan-raises-interest-rates-to-31-year-high-signals-more-hikes-126121801409_1.html",
+            "sentiment_score": 0.1539,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Feds Charge Five with Selling National Security Clearances so Buyers Could Get Sensitive Government Jobs",
+            "description": "Federal authorities have charged five people, including two U.S. Navy employees, with selling security clearances so buyers could use them to secure sensitive, well-paying government jobs at various agencies.\nThe post Feds Charge Five with Selling National Se…",
+            "source": "Breitbart News",
+            "published_at": "2026-12-18T16:26:15Z",
+            "url": "https://www.breitbart.com/national-security/2026/12/18/feds-charge-five-with-selling-national-security-clearances-so-buyers-could-get-sensitive-government-jobs/",
+            "sentiment_score": 0.3756,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Bowman, Opening Remarks",
+            "description": "Thank you, Chairman Hill, for the invitation to participate in this event in Little Rock today.  1     It is pleasure to be here and to be able to hear directl",
+            "source": "Federalreserve.gov",
+            "published_at": "2026-12-18T16:00:00Z",
+            "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
+            "sentiment_score": 0.2205,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
           {
             "currency": "USD",
             "title": "Shocking 'Cash-For-Clearance' Scheme: Navy Insiders Sold Top Secret Access On TikTok, Feds Say",
@@ -1435,154 +1585,54 @@
             "url": "https://m.economictimes.com/markets/forex/forex-news/rupee-slips-to-one-week-low-on-dollar-rally-debt-outflows/articleshow/136849926.cms",
             "sentiment_score": -0.4756,
             "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Persona introduces spoken authorization to defend against phishing and injection attacks",
-            "description": "Persona has introduced automated Voice Attestation, a new capability built on its existing identity verification and liveness detection. In a short video selfie, users read randomized digits aloud and say what they’re authorizing, such as opening an account o…",
-            "source": "Help Net Security",
-            "published_at": "2026-12-18T11:05:52Z",
-            "url": "https://www.helpnetsecurity.com/2026/12/18/persona-voice-attestation/",
-            "sentiment_score": -0.3083,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Natalie Harp's Latest Try To Help Her Dear President Totally Flops: Report",
-            "description": "The doting assistant will have to take an L for this one.",
-            "source": "HuffPost",
-            "published_at": "2026-12-18T11:02:06Z",
-            "url": "https://www.huffpost.com/entry/natalie-harp-texts-house-members-donald-trump-veto-epstein-files-transparency-bill_n_6b24fd44e4b01f37956864a0",
-            "sentiment_score": 0.4412,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Bitcoin likely to remain subdued next year after a painful 2026",
-            "description": "Dec 18 : After a bruising year for bitcoin, analysts and industry executives expect macroeconomic and cybersecurity risks to weigh on the world's most widely held cryptocurrency in 2027.Bitcoin is down roughly 46 per cent in 2026 and on track for its worst an…",
-            "source": "CNA",
-            "published_at": "2026-12-18T11:01:43Z",
-            "url": "https://www.channelnewsasia.com/business/bitcoin-likely-remain-subdued-next-year-after-painful-2026-6725506",
-            "sentiment_score": -0.5288,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Rupee falls 8 paise to close at 92.35 against US dollar",
-            "description": "Rupee ends at 92.35, down 8 paise amid crude oil, strong dollar, and yields, with limited downside from buy-and-hold flows.",
-            "source": "BusinessLine",
-            "published_at": "2026-12-18T10:51:01Z",
-            "url": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-8-paise-to-close-at-9235-against-us-dollar/article71830764.ece",
-            "sentiment_score": -0.1532,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Budget 2027: Rising credit, sticky inflation to test India's growth momentum",
-            "description": "Union Budget 2027: India's foreign exchange reserves reached $698.59 billion in December, keeping reserves near the $700-billion level. Foreign currency assets totalled $579.59 billion, while gold reserves reached $95.93 billion after weekly gains. Reserves r…",
-            "source": "Economictimes.com",
-            "published_at": "2026-12-18T08:07:44Z",
-            "url": "https://m.economictimes.com/news/economy/finance/budget-2027-rising-credit-sticky-inflation-to-test-indias-growth-momentum/articleshow/136843404.cms",
-            "sentiment_score": 0.6257,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Budget 2027: India's forex cushion faces a test from dollar strength and global uncertainty",
-            "description": "Union Budget 2027: India's foreign exchange reserves reached $698.59 billion in December, keeping reserves near the $700-billion level. Foreign currency assets totalled $579.59 billion, while gold reserves reached $95.93 billion after weekly gains. Reserves r…",
-            "source": "Economictimes.com",
-            "published_at": "2026-12-18T08:07:44Z",
-            "url": "https://m.economictimes.com/news/economy/finance/budget-2027-india-forex-reserves-rupee-dollar-exchange-rate-rbi-currency-outlook/articleshow/136843404.cms",
-            "sentiment_score": 0.3214,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Sensex, Nifty recover early losses; BSE up 7.69%",
-            "description": "The Sensex was at 83,753.23, up 166.68 points or 0.20% from its previous close of 83,586.55; Nifty was at 25,743.55, up 83.30 points or 0.32% from 25,660.25",
-            "source": "BusinessLine",
-            "published_at": "2026-12-18T07:38:30Z",
-            "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-recover-early-losses-bse-up-769/article71830258.ece",
-            "sentiment_score": 0.1206,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Gold, silver prices fall again amid fears of further Fed rate hikes",
-            "description": "At the time of writing, gold futures on Comex were trading at around $3,695 per ounce, while silver was hovering around $43 per ounce",
-            "source": "Business Standard",
-            "published_at": "2026-12-18T07:37:53Z",
-            "url": "https://www.business-standard.com/markets/commodities/gold-silver-prices-fall-again-amid-fears-of-further-fed-rate-hikes-126121800414_1.html",
-            "sentiment_score": -0.295,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Justice Department charges 5 in alleged scheme to sell US security clearances",
-            "description": "The Justice Department says two U.S. Navy employees sold high-level security clearances to over 1,000 people, allowing them access to classified information",
-            "source": "Abcnews.com",
-            "published_at": "2026-12-18T07:24:18Z",
-            "url": "https://abcnews.com/US/wireStory/justice-department-charges-5-alleged-scheme-sell-us-139023243",
-            "sentiment_score": 0.6104,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Bitcoin ETF Outflows Hit Record Amid Federal Reserve Rate Hikes",
-            "description": "US spot Bitcoin ETFs saw record outflows in November as investors reacted to Federal Reserve interest rate hikes and broader market volatility.",
-            "source": "Earthdailyrecord.com",
-            "published_at": "2026-12-18T06:51:56Z",
-            "url": "https://www.earthdailyrecord.com/business/bitcoin-etf-outflows-hit-record-amid-federal-reserve-rate-hikes-317630",
-            "sentiment_score": 0.1376,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Southwest’s CEO predicts 18 more months of whack-a-mole against software outage-causing AI agents",
-            "description": "CEO Bob Jordan said AI agents are finding software flaws quickly, and patching them often leads to outages.",
-            "source": "Business Insider",
-            "published_at": "2026-12-18T06:21:57Z",
-            "url": "https://www.businessinsider.com/southwest-ceo-bob-jordan-18-months-ai-agents-software-outages-2026-12",
-            "sentiment_score": 0.0,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "Asian benchmarks mostly rise after an AI stock rally sent Wall Street higher",
-            "description": "Asian benchmarks mostly rise after an AI stock rally sent Wall Street higherksat.com",
-            "source": "KSAT San Antonio",
-            "published_at": "2026-12-18T06:21:55Z",
-            "url": "https://www.ksat.com/business/2026/12/18/asian-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/",
-            "sentiment_score": 0.0,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "Global markets face fresh risks in 2027 as investors underestimate Fed’s hawkish stance",
-            "description": "Persistent US inflation, mounting fiscal pressures and weak Chinese domestic demand could test investor confidence and reshape financial market expectations next year",
-            "source": "BusinessLine",
-            "published_at": "2026-12-18T06:12:02Z",
-            "url": "https://www.thehindubusinessline.com/markets/global-markets-face-fresh-risks-in-2027-as-investors-underestimate-feds-hawkish-stance/article71830050.ece",
-            "sentiment_score": -0.277,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Cyberattacks Cloud Decline in Weekly Jobless Claims Back to More Than 57-Year Lows",
-            "description": "The number of Americans filing new claims for unemployment benefits dropped back to more than 57-year lows last week, suggesting a rebound in nonfarm payrolls after November’s surprise decline. A wave of cyberattacks against unemployment insurance systems in …",
-            "source": "Insurance Journal",
-            "published_at": "2026-12-18T06:07:44Z",
-            "url": "https://www.insurancejournal.com/news/national/2026/12/18/896389.htm",
-            "sentiment_score": -0.3154,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
           }
         ]
       },
       "quote_sentiment": {
-        "average_score": 0.2393,
+        "average_score": 0.2,
         "label": "บวกเล็กน้อย",
         "article_count": 30,
         "scored_articles": [
+          {
+            "currency": "JPY",
+            "title": "(Update 2) BOJ Decides to Raise Rates to 1.5 Pct in 3rd Hike This Year | JIJI PRESS",
+            "description": "Tokyo, Dec. 18 (Jiji Press)--The Bank of Japan decided to raise its policy interest rate for the third time this year, at a two-day meeting of its Policy",
+            "source": "Jiji.com",
+            "published_at": "2026-12-18T17:55:28Z",
+            "url": "https://jen.jiji.com/business/economy/2026121801175/",
+            "sentiment_score": 0.1376,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "JPY",
+            "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+            "description": "Bitcoin climbed back above $45,000 as Japan raised interest rates to 1.5% and US spot Bitcoin ETF outflows reached $1.15 billion over six trading days.",
+            "source": "Cointelegraph",
+            "published_at": "2026-12-18T17:40:44Z",
+            "url": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high",
+            "sentiment_score": 0.4792,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "JPY",
+            "title": "Bank of Japan raises interest rates to 31-year high, signals more hikes",
+            "description": "The Bank of Japan raised its policy rate by 25 basis points to 1.5 per cent, the highest since 1995, as a weakening yen and inflationary pressures fuel monetary tightening",
+            "source": "Business Standard",
+            "published_at": "2026-12-18T16:46:35Z",
+            "url": "https://www.business-standard.com/world-news/bank-of-japan-raises-interest-rates-to-31-year-high-signals-more-hikes-126121801409_1.html",
+            "sentiment_score": 0.1539,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "JPY",
+            "title": "Same Shock, Different Conclusions",
+            "description": "Same Shock, Different Conclusions\n\n By Elwin de Groot, head of macro strategy at Rabobank\r\nOne energy shock, three central banks, and not quite the same conclusion, eh? The Bank of England unexpectedly held Bank Rate at 4% yesterday, while the ECB raised its …",
+            "source": "Zerohedge.com",
+            "published_at": "2026-12-18T15:55:00Z",
+            "url": "https://www.zerohedge.com/markets/same-shock-different-conclusions",
+            "sentiment_score": -0.4103,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
           {
             "currency": "JPY",
             "title": "\"More Inclined To Sell Rallies Than Buy Dips\": Futures Slip As Micron Crashes The Gamma Claus Party On Record $7.6 Trillion OpEx Day",
@@ -1842,54 +1892,14 @@
             "url": "https://www.channelnewsasia.com/business/investors-react-bojs-decision-raise-rates-6724706",
             "sentiment_score": 0.0679,
             "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "JPY",
-            "title": "BOJ raises interest rates to 31-year high",
-            "description": "TOKYO, Dec 18 : The Bank of Japan raised interest rates to a 31-year high on Friday in a widely expected move to forestall the risk of inflation overshooting its 2 per cent target.At the two-day meeting that ended on Friday, the central bank raised its policy…",
-            "source": "CNA",
-            "published_at": "2026-12-18T03:03:46Z",
-            "url": "https://www.channelnewsasia.com/business/boj-raises-interest-rates-31-year-high-6724681",
-            "sentiment_score": 0.389,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "JPY",
-            "title": "Asian stocks edge higher after US tech rally; yen awaits BOJ rate call",
-            "description": "Global stocks have been hammered in the past few weeks due to mounting worries about the AI trade, but investors have rushed back into the beaten-down stocks in the past couple of days",
-            "source": "Business Standard",
-            "published_at": "2026-12-18T02:10:57Z",
-            "url": "https://www.business-standard.com/markets/news/asian-stocks-edge-higher-after-us-tech-rally-yen-awaits-boj-rate-call-126121800061_1.html",
-            "sentiment_score": -0.0138,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "JPY",
-            "title": "Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023",
-            "description": "The Bank of Japan is widely expected to raise its policy rate from 1.25% to a 31-year high of 1.5%, though forecasts vary widely on how high rates will ultimately go.",
-            "source": "Free Malaysia Today",
-            "published_at": "2026-12-18T01:18:00Z",
-            "url": "https://www.freemalaysiatoday.com/category/business/2026/12/18/yen-sags-as-markets-brace-for-boj-hike-dollar-eyes-best-run-since-2023",
-            "sentiment_score": 0.4458,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "JPY",
-            "title": "Yen holds ground as BOJ delivers expected hike, dollar eyes best run since 2023",
-            "description": "HONG KONG, Dec 18 : The yen strengthened from a four-month low on Friday after the Bank of Japan delivered an expected hike, while the dollar was on track for the longest winning streak in more than three years.  The yen was 0.2 per cent stronger at 161.15 pe…",
-            "source": "CNA",
-            "published_at": "2026-12-18T00:56:27Z",
-            "url": "https://www.channelnewsasia.com/business/yen-holds-ground-boj-delivers-expected-hike-dollar-eyes-best-run-2023-6724466",
-            "sentiment_score": 0.6773,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
           }
         ]
       },
-      "net_score": -0.1511,
-      "bias": "เอียงลบต่อ USD (มีแนวโน้มกดราคาลง)",
+      "net_score": -0.128,
+      "bias": "ไม่มีความเอียงชัดเจนจากข่าว (สัญญาณอ่อน/เป็นกลาง)",
       "signal_risk_evaluation": {
-        "confidence_level": "ปานกลาง",
-        "reason": "มีความเอียงพอสมควร แต่ควรยืนยันด้วย technical analysis ร่วมด้วย",
+        "confidence_level": "ต่ำ",
+        "reason": "คะแนน sentiment อ่อน ไม่ชัดเจนพอ",
         "warning": "คำเตือน: สัญญาณจากข่าวเพียงอย่างเดียวไม่ควรใช้ตัดสินใจเข้าเทรด ควรใช้ร่วมกับ technical analysis, risk management ที่เข้มงวด และไม่ควรถือเป็นคำแนะนำการลงทุน"
       }
     },
@@ -1916,7 +1926,7 @@
       "confidence": "-",
       "reason": "ไม่มีเทรนด์ชัด (MA กับ MACD ขัดกัน) — ไม่เทรดตอนไม่มีเทรนด์"
     },
-    "generated_at": "2026-12-19T15:46:55.426830+00:00"
+    "generated_at": "2026-12-19T19:41:49.261309+00:00"
   },
   {
     "pair": "AUDUSD",
@@ -1925,10 +1935,20 @@
       "base_currency": "AUD",
       "quote_currency": "USD",
       "base_sentiment": {
-        "average_score": -0.1204,
+        "average_score": -0.1327,
         "label": "ลบเล็กน้อย",
-        "article_count": 3,
+        "article_count": 4,
         "scored_articles": [
+          {
+            "currency": "AUD",
+            "title": "Tempted by 5.75% term deposits? Here's the maths that will make you think twice",
+            "description": "What are you really left with after tax and inflation are taken into account?\nThe post Tempted by 5.75% term deposits? Here's the maths that will make you think twice appeared first on The Motley Fool Australia.",
+            "source": "Motley Fool Australia",
+            "published_at": "2026-12-18T17:30:00Z",
+            "url": "https://www.fool.com.au/2026/12/19/tempted-by-5-75-term-deposits-heres-the-maths-that-will-make-you-think-twice/",
+            "sentiment_score": -0.1512,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
           {
             "currency": "AUD",
             "title": "Most major central banks hiked in unison this year",
@@ -1962,10 +1982,160 @@
         ]
       },
       "quote_sentiment": {
-        "average_score": 0.0882,
+        "average_score": 0.072,
         "label": "บวกเล็กน้อย",
-        "article_count": 29,
+        "article_count": 30,
         "scored_articles": [
+          {
+            "currency": "USD",
+            "title": "‘Co-residence’: Record number of young Americans living with parents well into their 30s",
+            "description": "Median age for first-time homebuyer reaches 40",
+            "source": "Wnd.com",
+            "published_at": "2026-12-18T19:33:14Z",
+            "url": "https://www.wnd.com/2026/12/co-residence-record-number-young-americans-living-parents/",
+            "sentiment_score": 0.2535,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "5 Sanity Checks For Gold - The Lie Detector Of A Broken Financial System",
+            "description": "5 Sanity Checks For Gold - The Lie Detector Of A Broken Financial System\n\n Authored by Matthew Piepenburg via VON GREYERZ,\r\nAs we approach the end of 2026, we are once again tasked with giving context to the past in order to soberly navigate the future with c…",
+            "source": "Zerohedge.com",
+            "published_at": "2026-12-18T18:50:00Z",
+            "url": "https://www.zerohedge.com/precious-metals/5-sanity-checks-gold-lie-detector-broken-financial-system",
+            "sentiment_score": -0.3871,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "AI-fueled cyberattacks are overwhelming the experts who stop them",
+            "description": "Cybersecurity pros are overwhelmed by the rising volume of cyberattacks as AI enables hackers to work at machine speed.",
+            "source": "CBS News",
+            "published_at": "2026-12-18T18:37:12Z",
+            "url": "https://www.cbsnews.com/news/ai-cyberattacks-cybersecurity-experts-overwhelmed/",
+            "sentiment_score": -0.1917,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Top Fed official warns of an ‘inflationary mindset’ after finding out job candidates turn down offers if a rival firm promises pennies more per hour",
+            "description": "\"It can become a self-fulfilling prophecy, making it harder for monetary policy to bring inflation back under control.\"",
+            "source": "Fortune",
+            "published_at": "2026-12-18T18:17:49Z",
+            "url": "https://fortune.com/2026/12/18/fed-rate-hikes-outlook-inflationary-mindset-wage-price-spiral-consumer-psychology/",
+            "sentiment_score": 0.3212,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
+            "description": "Around 240 allegedly used their clearances for government work, including 180 working for the Pentagon",
+            "source": "Theregister.com",
+            "published_at": "2026-12-18T18:06:04Z",
+            "url": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
+            "sentiment_score": 0.1072,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "\"Nothing Had Been Hacked...\" Yet: Bitcoin's 23% Quantum Plunge Is A Warning Shot For Bank Bondholders",
+            "description": "\"Nothing Had Been Hacked...\" Yet: Bitcoin's 23% Quantum Plunge Is A Warning Shot For Bank Bondholders\n\n Authored by Adrian Cighi via M&G Investments' Bond Vigilantes,\r\nBank Bonds: Cracking The Code On Unpriced Cyber Risk\r\nWe believe the bond market is not pri…",
+            "source": "Zerohedge.com",
+            "published_at": "2026-12-18T18:05:00Z",
+            "url": "https://www.zerohedge.com/markets/nothing-had-been-hacked-yet-bitcoins-23-quantum-plunge-warning-shot-bank-bondholders",
+            "sentiment_score": -0.1172,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+            "description": "Bitcoin climbed back above $45,000 as Japan raised interest rates to 1.5% and US spot Bitcoin ETF outflows reached $1.15 billion over six trading days.",
+            "source": "Cointelegraph",
+            "published_at": "2026-12-18T17:40:44Z",
+            "url": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high",
+            "sentiment_score": 0.4792,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Small businesses end 2026 with ‘healthy-looking sales and thin margins’ as tariff bills pile up",
+            "description": "Holiday sales are forecast to top $1 trillion, but tariffs paid months before the sale are thinning Main Street margins and forcing cuts to marketing, inventory and hiring.",
+            "source": "Fortune",
+            "published_at": "2026-12-18T17:29:26Z",
+            "url": "https://fortune.com/2026/12/18/small-business-tariffs-rising-costs-holiday-season/",
+            "sentiment_score": -0.0422,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "Trump, Congress and Supreme Court justices forced to sell stocks under sweeping bipartisan proposal",
+            "description": "The new Gillibrand-Moody bill would force Congress, Trump, the Supreme Court and Fed officials to divest stocks, crypto and memecoins in 90 days.",
+            "source": "Fox News",
+            "published_at": "2026-12-18T17:27:44Z",
+            "url": "https://www.foxnews.com/politics/trump-congress-supreme-court-justices-forced-sell-stocks-under-sweeping-bipartisan-proposal",
+            "sentiment_score": 0.2744,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Behind closed doors, 70% of top CEOs and leaders are worried about a recession next year. They’re looking at the data",
+            "description": "Most business leaders at the Yale CEO Summit fear a downturn. \"The bleak portrait was alarming,\" Yale's Jeff Sonnenfeld told Fortune.",
+            "source": "Fortune",
+            "published_at": "2026-12-18T17:22:31Z",
+            "url": "https://fortune.com/2026/12/18/yale-ceo-summit-poll-recession-fed-rate-hike-bowman/",
+            "sentiment_score": -0.5173,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Illinois Quick Hits: Marathon Pipe Line agrees to pay more than $7M for pipeline ruptures - Regional Media News",
+            "description": "(The Center Square) – Federal and state officials have announced a settlement agreement with Marathon Pipe Line LLC to resolve a complaint alleging Clean Water Act violations in Illinois and Indiana. The violations stemmed from four separate ruptures of pipel…",
+            "source": "Regionalmedianews.com",
+            "published_at": "2026-12-18T17:08:13Z",
+            "url": "https://www.regionalmedianews.com/news/national/health/illinois-quick-hits-marathon-pipe-line-agrees-to-pay-more-than-7m-for-pipeline-ruptures/",
+            "sentiment_score": 0.0335,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "Trump lashes out at his hand-picked Fed chair Kevin Warsh and fumes over interest rate hikes: 'I'm very disappointed'",
+            "description": "The comments mark a notable change in tone towards Warsh, whom Trump praised just last week as a 'good man' who wanted to do the right thing.",
+            "source": "Dailymail.com",
+            "published_at": "2026-12-18T16:50:42Z",
+            "url": "https://www.dailymail.com/yourmoney/article-16379371/trump-fed-chair-kevin-warsh-rates.html",
+            "sentiment_score": 0.1297,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Bank of Japan raises interest rates to 31-year high, signals more hikes",
+            "description": "The Bank of Japan raised its policy rate by 25 basis points to 1.5 per cent, the highest since 1995, as a weakening yen and inflationary pressures fuel monetary tightening",
+            "source": "Business Standard",
+            "published_at": "2026-12-18T16:46:35Z",
+            "url": "https://www.business-standard.com/world-news/bank-of-japan-raises-interest-rates-to-31-year-high-signals-more-hikes-126121801409_1.html",
+            "sentiment_score": 0.1539,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Feds Charge Five with Selling National Security Clearances so Buyers Could Get Sensitive Government Jobs",
+            "description": "Federal authorities have charged five people, including two U.S. Navy employees, with selling security clearances so buyers could use them to secure sensitive, well-paying government jobs at various agencies.\nThe post Feds Charge Five with Selling National Se…",
+            "source": "Breitbart News",
+            "published_at": "2026-12-18T16:26:15Z",
+            "url": "https://www.breitbart.com/national-security/2026/12/18/feds-charge-five-with-selling-national-security-clearances-so-buyers-could-get-sensitive-government-jobs/",
+            "sentiment_score": 0.3756,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Bowman, Opening Remarks",
+            "description": "Thank you, Chairman Hill, for the invitation to participate in this event in Little Rock today.  1     It is pleasure to be here and to be able to hear directl",
+            "source": "Federalreserve.gov",
+            "published_at": "2026-12-18T16:00:00Z",
+            "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
+            "sentiment_score": 0.2205,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
           {
             "currency": "USD",
             "title": "Shocking 'Cash-For-Clearance' Scheme: Navy Insiders Sold Top Secret Access On TikTok, Feds Say",
@@ -2115,150 +2285,10 @@
             "url": "https://m.economictimes.com/markets/forex/forex-news/rupee-slips-to-one-week-low-on-dollar-rally-debt-outflows/articleshow/136849926.cms",
             "sentiment_score": -0.4756,
             "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Persona introduces spoken authorization to defend against phishing and injection attacks",
-            "description": "Persona has introduced automated Voice Attestation, a new capability built on its existing identity verification and liveness detection. In a short video selfie, users read randomized digits aloud and say what they’re authorizing, such as opening an account o…",
-            "source": "Help Net Security",
-            "published_at": "2026-12-18T11:05:52Z",
-            "url": "https://www.helpnetsecurity.com/2026/12/18/persona-voice-attestation/",
-            "sentiment_score": -0.3083,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Natalie Harp's Latest Try To Help Her Dear President Totally Flops: Report",
-            "description": "The doting assistant will have to take an L for this one.",
-            "source": "HuffPost",
-            "published_at": "2026-12-18T11:02:06Z",
-            "url": "https://www.huffpost.com/entry/natalie-harp-texts-house-members-donald-trump-veto-epstein-files-transparency-bill_n_6b24fd44e4b01f37956864a0",
-            "sentiment_score": 0.4412,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Bitcoin likely to remain subdued next year after a painful 2026",
-            "description": "Dec 18 : After a bruising year for bitcoin, analysts and industry executives expect macroeconomic and cybersecurity risks to weigh on the world's most widely held cryptocurrency in 2027.Bitcoin is down roughly 46 per cent in 2026 and on track for its worst an…",
-            "source": "CNA",
-            "published_at": "2026-12-18T11:01:43Z",
-            "url": "https://www.channelnewsasia.com/business/bitcoin-likely-remain-subdued-next-year-after-painful-2026-6725506",
-            "sentiment_score": -0.5288,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Rupee falls 8 paise to close at 92.35 against US dollar",
-            "description": "Rupee ends at 92.35, down 8 paise amid crude oil, strong dollar, and yields, with limited downside from buy-and-hold flows.",
-            "source": "BusinessLine",
-            "published_at": "2026-12-18T10:51:01Z",
-            "url": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-8-paise-to-close-at-9235-against-us-dollar/article71830764.ece",
-            "sentiment_score": -0.1532,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Budget 2027: Rising credit, sticky inflation to test India's growth momentum",
-            "description": "Union Budget 2027: India's foreign exchange reserves reached $698.59 billion in December, keeping reserves near the $700-billion level. Foreign currency assets totalled $579.59 billion, while gold reserves reached $95.93 billion after weekly gains. Reserves r…",
-            "source": "Economictimes.com",
-            "published_at": "2026-12-18T08:07:44Z",
-            "url": "https://m.economictimes.com/news/economy/finance/budget-2027-rising-credit-sticky-inflation-to-test-indias-growth-momentum/articleshow/136843404.cms",
-            "sentiment_score": 0.6257,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Budget 2027: India's forex cushion faces a test from dollar strength and global uncertainty",
-            "description": "Union Budget 2027: India's foreign exchange reserves reached $698.59 billion in December, keeping reserves near the $700-billion level. Foreign currency assets totalled $579.59 billion, while gold reserves reached $95.93 billion after weekly gains. Reserves r…",
-            "source": "Economictimes.com",
-            "published_at": "2026-12-18T08:07:44Z",
-            "url": "https://m.economictimes.com/news/economy/finance/budget-2027-india-forex-reserves-rupee-dollar-exchange-rate-rbi-currency-outlook/articleshow/136843404.cms",
-            "sentiment_score": 0.3214,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Sensex, Nifty recover early losses; BSE up 7.69%",
-            "description": "The Sensex was at 83,753.23, up 166.68 points or 0.20% from its previous close of 83,586.55; Nifty was at 25,743.55, up 83.30 points or 0.32% from 25,660.25",
-            "source": "BusinessLine",
-            "published_at": "2026-12-18T07:38:30Z",
-            "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-recover-early-losses-bse-up-769/article71830258.ece",
-            "sentiment_score": 0.1206,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Gold, silver prices fall again amid fears of further Fed rate hikes",
-            "description": "At the time of writing, gold futures on Comex were trading at around $3,695 per ounce, while silver was hovering around $43 per ounce",
-            "source": "Business Standard",
-            "published_at": "2026-12-18T07:37:53Z",
-            "url": "https://www.business-standard.com/markets/commodities/gold-silver-prices-fall-again-amid-fears-of-further-fed-rate-hikes-126121800414_1.html",
-            "sentiment_score": -0.295,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Justice Department charges 5 in alleged scheme to sell US security clearances",
-            "description": "The Justice Department says two U.S. Navy employees sold high-level security clearances to over 1,000 people, allowing them access to classified information",
-            "source": "Abcnews.com",
-            "published_at": "2026-12-18T07:24:18Z",
-            "url": "https://abcnews.com/US/wireStory/justice-department-charges-5-alleged-scheme-sell-us-139023243",
-            "sentiment_score": 0.6104,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Bitcoin ETF Outflows Hit Record Amid Federal Reserve Rate Hikes",
-            "description": "US spot Bitcoin ETFs saw record outflows in November as investors reacted to Federal Reserve interest rate hikes and broader market volatility.",
-            "source": "Earthdailyrecord.com",
-            "published_at": "2026-12-18T06:51:56Z",
-            "url": "https://www.earthdailyrecord.com/business/bitcoin-etf-outflows-hit-record-amid-federal-reserve-rate-hikes-317630",
-            "sentiment_score": 0.1376,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Southwest’s CEO predicts 18 more months of whack-a-mole against software outage-causing AI agents",
-            "description": "CEO Bob Jordan said AI agents are finding software flaws quickly, and patching them often leads to outages.",
-            "source": "Business Insider",
-            "published_at": "2026-12-18T06:21:57Z",
-            "url": "https://www.businessinsider.com/southwest-ceo-bob-jordan-18-months-ai-agents-software-outages-2026-12",
-            "sentiment_score": 0.0,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "Asian benchmarks mostly rise after an AI stock rally sent Wall Street higher",
-            "description": "Asian benchmarks mostly rise after an AI stock rally sent Wall Street higherksat.com",
-            "source": "KSAT San Antonio",
-            "published_at": "2026-12-18T06:21:55Z",
-            "url": "https://www.ksat.com/business/2026/12/18/asian-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/",
-            "sentiment_score": 0.0,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "Global markets face fresh risks in 2027 as investors underestimate Fed’s hawkish stance",
-            "description": "Persistent US inflation, mounting fiscal pressures and weak Chinese domestic demand could test investor confidence and reshape financial market expectations next year",
-            "source": "BusinessLine",
-            "published_at": "2026-12-18T06:12:02Z",
-            "url": "https://www.thehindubusinessline.com/markets/global-markets-face-fresh-risks-in-2027-as-investors-underestimate-feds-hawkish-stance/article71830050.ece",
-            "sentiment_score": -0.277,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Cyberattacks Cloud Decline in Weekly Jobless Claims Back to More Than 57-Year Lows",
-            "description": "The number of Americans filing new claims for unemployment benefits dropped back to more than 57-year lows last week, suggesting a rebound in nonfarm payrolls after November’s surprise decline. A wave of cyberattacks against unemployment insurance systems in …",
-            "source": "Insurance Journal",
-            "published_at": "2026-12-18T06:07:44Z",
-            "url": "https://www.insurancejournal.com/news/national/2026/12/18/896389.htm",
-            "sentiment_score": -0.3154,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
           }
         ]
       },
-      "net_score": -0.2086,
+      "net_score": -0.2047,
       "bias": "เอียงลบต่อ AUD (มีแนวโน้มกดราคาลง)",
       "signal_risk_evaluation": {
         "confidence_level": "ปานกลาง",
@@ -2289,7 +2319,7 @@
       "confidence": "-",
       "reason": "ไม่มีเทรนด์ชัด (MA กับ MACD ขัดกัน) — ไม่เทรดตอนไม่มีเทรนด์"
     },
-    "generated_at": "2026-12-19T15:46:55.426830+00:00"
+    "generated_at": "2026-12-19T19:41:49.261309+00:00"
   },
   {
     "pair": "XAUUSD",
@@ -2425,10 +2455,160 @@
         ]
       },
       "quote_sentiment": {
-        "average_score": 0.0882,
+        "average_score": 0.072,
         "label": "บวกเล็กน้อย",
-        "article_count": 29,
+        "article_count": 30,
         "scored_articles": [
+          {
+            "currency": "USD",
+            "title": "‘Co-residence’: Record number of young Americans living with parents well into their 30s",
+            "description": "Median age for first-time homebuyer reaches 40",
+            "source": "Wnd.com",
+            "published_at": "2026-12-18T19:33:14Z",
+            "url": "https://www.wnd.com/2026/12/co-residence-record-number-young-americans-living-parents/",
+            "sentiment_score": 0.2535,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "5 Sanity Checks For Gold - The Lie Detector Of A Broken Financial System",
+            "description": "5 Sanity Checks For Gold - The Lie Detector Of A Broken Financial System\n\n Authored by Matthew Piepenburg via VON GREYERZ,\r\nAs we approach the end of 2026, we are once again tasked with giving context to the past in order to soberly navigate the future with c…",
+            "source": "Zerohedge.com",
+            "published_at": "2026-12-18T18:50:00Z",
+            "url": "https://www.zerohedge.com/precious-metals/5-sanity-checks-gold-lie-detector-broken-financial-system",
+            "sentiment_score": -0.3871,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "AI-fueled cyberattacks are overwhelming the experts who stop them",
+            "description": "Cybersecurity pros are overwhelmed by the rising volume of cyberattacks as AI enables hackers to work at machine speed.",
+            "source": "CBS News",
+            "published_at": "2026-12-18T18:37:12Z",
+            "url": "https://www.cbsnews.com/news/ai-cyberattacks-cybersecurity-experts-overwhelmed/",
+            "sentiment_score": -0.1917,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Top Fed official warns of an ‘inflationary mindset’ after finding out job candidates turn down offers if a rival firm promises pennies more per hour",
+            "description": "\"It can become a self-fulfilling prophecy, making it harder for monetary policy to bring inflation back under control.\"",
+            "source": "Fortune",
+            "published_at": "2026-12-18T18:17:49Z",
+            "url": "https://fortune.com/2026/12/18/fed-rate-hikes-outlook-inflationary-mindset-wage-price-spiral-consumer-psychology/",
+            "sentiment_score": 0.3212,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
+            "description": "Around 240 allegedly used their clearances for government work, including 180 working for the Pentagon",
+            "source": "Theregister.com",
+            "published_at": "2026-12-18T18:06:04Z",
+            "url": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
+            "sentiment_score": 0.1072,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "\"Nothing Had Been Hacked...\" Yet: Bitcoin's 23% Quantum Plunge Is A Warning Shot For Bank Bondholders",
+            "description": "\"Nothing Had Been Hacked...\" Yet: Bitcoin's 23% Quantum Plunge Is A Warning Shot For Bank Bondholders\n\n Authored by Adrian Cighi via M&G Investments' Bond Vigilantes,\r\nBank Bonds: Cracking The Code On Unpriced Cyber Risk\r\nWe believe the bond market is not pri…",
+            "source": "Zerohedge.com",
+            "published_at": "2026-12-18T18:05:00Z",
+            "url": "https://www.zerohedge.com/markets/nothing-had-been-hacked-yet-bitcoins-23-quantum-plunge-warning-shot-bank-bondholders",
+            "sentiment_score": -0.1172,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+            "description": "Bitcoin climbed back above $45,000 as Japan raised interest rates to 1.5% and US spot Bitcoin ETF outflows reached $1.15 billion over six trading days.",
+            "source": "Cointelegraph",
+            "published_at": "2026-12-18T17:40:44Z",
+            "url": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high",
+            "sentiment_score": 0.4792,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Small businesses end 2026 with ‘healthy-looking sales and thin margins’ as tariff bills pile up",
+            "description": "Holiday sales are forecast to top $1 trillion, but tariffs paid months before the sale are thinning Main Street margins and forcing cuts to marketing, inventory and hiring.",
+            "source": "Fortune",
+            "published_at": "2026-12-18T17:29:26Z",
+            "url": "https://fortune.com/2026/12/18/small-business-tariffs-rising-costs-holiday-season/",
+            "sentiment_score": -0.0422,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "Trump, Congress and Supreme Court justices forced to sell stocks under sweeping bipartisan proposal",
+            "description": "The new Gillibrand-Moody bill would force Congress, Trump, the Supreme Court and Fed officials to divest stocks, crypto and memecoins in 90 days.",
+            "source": "Fox News",
+            "published_at": "2026-12-18T17:27:44Z",
+            "url": "https://www.foxnews.com/politics/trump-congress-supreme-court-justices-forced-sell-stocks-under-sweeping-bipartisan-proposal",
+            "sentiment_score": 0.2744,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Behind closed doors, 70% of top CEOs and leaders are worried about a recession next year. They’re looking at the data",
+            "description": "Most business leaders at the Yale CEO Summit fear a downturn. \"The bleak portrait was alarming,\" Yale's Jeff Sonnenfeld told Fortune.",
+            "source": "Fortune",
+            "published_at": "2026-12-18T17:22:31Z",
+            "url": "https://fortune.com/2026/12/18/yale-ceo-summit-poll-recession-fed-rate-hike-bowman/",
+            "sentiment_score": -0.5173,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Illinois Quick Hits: Marathon Pipe Line agrees to pay more than $7M for pipeline ruptures - Regional Media News",
+            "description": "(The Center Square) – Federal and state officials have announced a settlement agreement with Marathon Pipe Line LLC to resolve a complaint alleging Clean Water Act violations in Illinois and Indiana. The violations stemmed from four separate ruptures of pipel…",
+            "source": "Regionalmedianews.com",
+            "published_at": "2026-12-18T17:08:13Z",
+            "url": "https://www.regionalmedianews.com/news/national/health/illinois-quick-hits-marathon-pipe-line-agrees-to-pay-more-than-7m-for-pipeline-ruptures/",
+            "sentiment_score": 0.0335,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "Trump lashes out at his hand-picked Fed chair Kevin Warsh and fumes over interest rate hikes: 'I'm very disappointed'",
+            "description": "The comments mark a notable change in tone towards Warsh, whom Trump praised just last week as a 'good man' who wanted to do the right thing.",
+            "source": "Dailymail.com",
+            "published_at": "2026-12-18T16:50:42Z",
+            "url": "https://www.dailymail.com/yourmoney/article-16379371/trump-fed-chair-kevin-warsh-rates.html",
+            "sentiment_score": 0.1297,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Bank of Japan raises interest rates to 31-year high, signals more hikes",
+            "description": "The Bank of Japan raised its policy rate by 25 basis points to 1.5 per cent, the highest since 1995, as a weakening yen and inflationary pressures fuel monetary tightening",
+            "source": "Business Standard",
+            "published_at": "2026-12-18T16:46:35Z",
+            "url": "https://www.business-standard.com/world-news/bank-of-japan-raises-interest-rates-to-31-year-high-signals-more-hikes-126121801409_1.html",
+            "sentiment_score": 0.1539,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Feds Charge Five with Selling National Security Clearances so Buyers Could Get Sensitive Government Jobs",
+            "description": "Federal authorities have charged five people, including two U.S. Navy employees, with selling security clearances so buyers could use them to secure sensitive, well-paying government jobs at various agencies.\nThe post Feds Charge Five with Selling National Se…",
+            "source": "Breitbart News",
+            "published_at": "2026-12-18T16:26:15Z",
+            "url": "https://www.breitbart.com/national-security/2026/12/18/feds-charge-five-with-selling-national-security-clearances-so-buyers-could-get-sensitive-government-jobs/",
+            "sentiment_score": 0.3756,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Bowman, Opening Remarks",
+            "description": "Thank you, Chairman Hill, for the invitation to participate in this event in Little Rock today.  1     It is pleasure to be here and to be able to hear directl",
+            "source": "Federalreserve.gov",
+            "published_at": "2026-12-18T16:00:00Z",
+            "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
+            "sentiment_score": 0.2205,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
           {
             "currency": "USD",
             "title": "Shocking 'Cash-For-Clearance' Scheme: Navy Insiders Sold Top Secret Access On TikTok, Feds Say",
@@ -2578,150 +2758,10 @@
             "url": "https://m.economictimes.com/markets/forex/forex-news/rupee-slips-to-one-week-low-on-dollar-rally-debt-outflows/articleshow/136849926.cms",
             "sentiment_score": -0.4756,
             "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Persona introduces spoken authorization to defend against phishing and injection attacks",
-            "description": "Persona has introduced automated Voice Attestation, a new capability built on its existing identity verification and liveness detection. In a short video selfie, users read randomized digits aloud and say what they’re authorizing, such as opening an account o…",
-            "source": "Help Net Security",
-            "published_at": "2026-12-18T11:05:52Z",
-            "url": "https://www.helpnetsecurity.com/2026/12/18/persona-voice-attestation/",
-            "sentiment_score": -0.3083,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Natalie Harp's Latest Try To Help Her Dear President Totally Flops: Report",
-            "description": "The doting assistant will have to take an L for this one.",
-            "source": "HuffPost",
-            "published_at": "2026-12-18T11:02:06Z",
-            "url": "https://www.huffpost.com/entry/natalie-harp-texts-house-members-donald-trump-veto-epstein-files-transparency-bill_n_6b24fd44e4b01f37956864a0",
-            "sentiment_score": 0.4412,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Bitcoin likely to remain subdued next year after a painful 2026",
-            "description": "Dec 18 : After a bruising year for bitcoin, analysts and industry executives expect macroeconomic and cybersecurity risks to weigh on the world's most widely held cryptocurrency in 2027.Bitcoin is down roughly 46 per cent in 2026 and on track for its worst an…",
-            "source": "CNA",
-            "published_at": "2026-12-18T11:01:43Z",
-            "url": "https://www.channelnewsasia.com/business/bitcoin-likely-remain-subdued-next-year-after-painful-2026-6725506",
-            "sentiment_score": -0.5288,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Rupee falls 8 paise to close at 92.35 against US dollar",
-            "description": "Rupee ends at 92.35, down 8 paise amid crude oil, strong dollar, and yields, with limited downside from buy-and-hold flows.",
-            "source": "BusinessLine",
-            "published_at": "2026-12-18T10:51:01Z",
-            "url": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-8-paise-to-close-at-9235-against-us-dollar/article71830764.ece",
-            "sentiment_score": -0.1532,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Budget 2027: Rising credit, sticky inflation to test India's growth momentum",
-            "description": "Union Budget 2027: India's foreign exchange reserves reached $698.59 billion in December, keeping reserves near the $700-billion level. Foreign currency assets totalled $579.59 billion, while gold reserves reached $95.93 billion after weekly gains. Reserves r…",
-            "source": "Economictimes.com",
-            "published_at": "2026-12-18T08:07:44Z",
-            "url": "https://m.economictimes.com/news/economy/finance/budget-2027-rising-credit-sticky-inflation-to-test-indias-growth-momentum/articleshow/136843404.cms",
-            "sentiment_score": 0.6257,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Budget 2027: India's forex cushion faces a test from dollar strength and global uncertainty",
-            "description": "Union Budget 2027: India's foreign exchange reserves reached $698.59 billion in December, keeping reserves near the $700-billion level. Foreign currency assets totalled $579.59 billion, while gold reserves reached $95.93 billion after weekly gains. Reserves r…",
-            "source": "Economictimes.com",
-            "published_at": "2026-12-18T08:07:44Z",
-            "url": "https://m.economictimes.com/news/economy/finance/budget-2027-india-forex-reserves-rupee-dollar-exchange-rate-rbi-currency-outlook/articleshow/136843404.cms",
-            "sentiment_score": 0.3214,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Sensex, Nifty recover early losses; BSE up 7.69%",
-            "description": "The Sensex was at 83,753.23, up 166.68 points or 0.20% from its previous close of 83,586.55; Nifty was at 25,743.55, up 83.30 points or 0.32% from 25,660.25",
-            "source": "BusinessLine",
-            "published_at": "2026-12-18T07:38:30Z",
-            "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-recover-early-losses-bse-up-769/article71830258.ece",
-            "sentiment_score": 0.1206,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Gold, silver prices fall again amid fears of further Fed rate hikes",
-            "description": "At the time of writing, gold futures on Comex were trading at around $3,695 per ounce, while silver was hovering around $43 per ounce",
-            "source": "Business Standard",
-            "published_at": "2026-12-18T07:37:53Z",
-            "url": "https://www.business-standard.com/markets/commodities/gold-silver-prices-fall-again-amid-fears-of-further-fed-rate-hikes-126121800414_1.html",
-            "sentiment_score": -0.295,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Justice Department charges 5 in alleged scheme to sell US security clearances",
-            "description": "The Justice Department says two U.S. Navy employees sold high-level security clearances to over 1,000 people, allowing them access to classified information",
-            "source": "Abcnews.com",
-            "published_at": "2026-12-18T07:24:18Z",
-            "url": "https://abcnews.com/US/wireStory/justice-department-charges-5-alleged-scheme-sell-us-139023243",
-            "sentiment_score": 0.6104,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Bitcoin ETF Outflows Hit Record Amid Federal Reserve Rate Hikes",
-            "description": "US spot Bitcoin ETFs saw record outflows in November as investors reacted to Federal Reserve interest rate hikes and broader market volatility.",
-            "source": "Earthdailyrecord.com",
-            "published_at": "2026-12-18T06:51:56Z",
-            "url": "https://www.earthdailyrecord.com/business/bitcoin-etf-outflows-hit-record-amid-federal-reserve-rate-hikes-317630",
-            "sentiment_score": 0.1376,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Southwest’s CEO predicts 18 more months of whack-a-mole against software outage-causing AI agents",
-            "description": "CEO Bob Jordan said AI agents are finding software flaws quickly, and patching them often leads to outages.",
-            "source": "Business Insider",
-            "published_at": "2026-12-18T06:21:57Z",
-            "url": "https://www.businessinsider.com/southwest-ceo-bob-jordan-18-months-ai-agents-software-outages-2026-12",
-            "sentiment_score": 0.0,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "Asian benchmarks mostly rise after an AI stock rally sent Wall Street higher",
-            "description": "Asian benchmarks mostly rise after an AI stock rally sent Wall Street higherksat.com",
-            "source": "KSAT San Antonio",
-            "published_at": "2026-12-18T06:21:55Z",
-            "url": "https://www.ksat.com/business/2026/12/18/asian-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/",
-            "sentiment_score": 0.0,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "Global markets face fresh risks in 2027 as investors underestimate Fed’s hawkish stance",
-            "description": "Persistent US inflation, mounting fiscal pressures and weak Chinese domestic demand could test investor confidence and reshape financial market expectations next year",
-            "source": "BusinessLine",
-            "published_at": "2026-12-18T06:12:02Z",
-            "url": "https://www.thehindubusinessline.com/markets/global-markets-face-fresh-risks-in-2027-as-investors-underestimate-feds-hawkish-stance/article71830050.ece",
-            "sentiment_score": -0.277,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Cyberattacks Cloud Decline in Weekly Jobless Claims Back to More Than 57-Year Lows",
-            "description": "The number of Americans filing new claims for unemployment benefits dropped back to more than 57-year lows last week, suggesting a rebound in nonfarm payrolls after November’s surprise decline. A wave of cyberattacks against unemployment insurance systems in …",
-            "source": "Insurance Journal",
-            "published_at": "2026-12-18T06:07:44Z",
-            "url": "https://www.insurancejournal.com/news/national/2026/12/18/896389.htm",
-            "sentiment_score": -0.3154,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
           }
         ]
       },
-      "net_score": 0.054,
+      "net_score": 0.0702,
       "bias": "ไม่มีความเอียงชัดเจนจากข่าว (สัญญาณอ่อน/เป็นกลาง)",
       "signal_risk_evaluation": {
         "confidence_level": "ต่ำ",
@@ -2752,6 +2792,6 @@
       "confidence": "-",
       "reason": "ไม่มีเทรนด์ชัด (MA กับ MACD ขัดกัน) — ไม่เทรดตอนไม่มีเทรนด์"
     },
-    "generated_at": "2026-12-19T15:46:55.426830+00:00"
+    "generated_at": "2026-12-19T19:41:49.261309+00:00"
   }
 ]
