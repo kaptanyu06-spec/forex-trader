@@ -6,10 +6,20 @@
       "base_currency": "EUR",
       "quote_currency": "USD",
       "base_sentiment": {
-        "average_score": 0.2018,
+        "average_score": 0.2033,
         "label": "บวกเล็กน้อย",
         "article_count": 30,
         "scored_articles": [
+          {
+            "currency": "EUR",
+            "title": "Is There an EU Fine Big Enough to Get You Off Your Tiktok FYP?",
+            "description": "Tiktok has been slapped with a record $2 billion fine for its addictive design. Will it change anything?",
+            "source": "Slate Magazine",
+            "published_at": "2026-12-19T14:21:38Z",
+            "url": "https://slate.com/podcasts/slate-money/2026/12/eu-slaps-tiktok-record-2-billion-dollar-fine-addictive-design-fyp-europe-central-bank-leader-tech",
+            "sentiment_score": 0.2023,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
           {
             "currency": "EUR",
             "title": "High-yield opportunities are here: Here’s how to navigate them",
@@ -299,24 +309,64 @@
             "url": "https://www.irishtimes.com/business/economy/2026/12/18/latest-ecb-rate-hike-to-bring-annual-repayments-up-to-more-than-1000/",
             "sentiment_score": 0.0955,
             "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "EUR",
-            "title": "ECB Raises Key Interest Rate",
-            "description": "Photo Credit:\n \n European Central BankBy Thomas KolbePolicymakers in the ECB’s Frankfurt tower are fighting a losing battle: the euro is caught in the geopolitical vice of the U.S. Federal Reserve.",
-            "source": "Americanthinker.com",
-            "published_at": "2026-12-18T05:00:00Z",
-            "url": "https://www.americanthinker.com/articles/2026/12/ecb-raises-key-interest-rate/",
-            "sentiment_score": 0.1337,
-            "sentiment_label": "บวกเล็กน้อย"
           }
         ]
       },
       "quote_sentiment": {
-        "average_score": 0.0218,
+        "average_score": -0.0079,
         "label": "เป็นกลาง (Neutral)",
         "article_count": 30,
         "scored_articles": [
+          {
+            "currency": "USD",
+            "title": "Donald Trump renews bid to fire Fed's Lisa Cook",
+            "description": "Trump said he wanted to remove Federal Reserve Governor Lisa Cook as a White House review continued. A panel of three Trump-aligned officials heard Justice Department evidence at a Monday meeting Cook declined to attend. The officials include Kevin Hassett, K…",
+            "source": "Economictimes.com",
+            "published_at": "2026-12-19T17:33:40Z",
+            "url": "https://m.economictimes.com/news/international/world-news/donald-trump-renews-bid-to-fire-feds-lisa-cook/articleshow/136882552.cms",
+            "sentiment_score": -0.08,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "After a deep freeze, the housing market may finally be cracking and is now flashing warning signs for the economy: ‘This should be a 5-alarm fire’",
+            "description": "\"Because housing typically leads the economy, that is a warning sign for macroeconomic conditions next year.\"",
+            "source": "Fortune",
+            "published_at": "2026-12-19T17:25:53Z",
+            "url": "https://fortune.com/2026/12/19/housing-market-recession-warning-signs-economy-home-sales-construction-starts-employment/",
+            "sentiment_score": -0.3092,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Trump Says He’d “Like To” Fire Lisa Cook, the Fed’s Rate-Hike Hawk",
+            "description": "Trump Says He’d “Like To” Fire Lisa Cook, the Fed’s Rate-Hike Hawk\nThis post may contain links from our sponsors and affiliates, and Flywheel Publishing may receive compensation for actions taken through them.\nAsked by reporters on Friday, Dec. 18, whether he…",
+            "source": "Biztoc.com",
+            "published_at": "2026-12-19T17:19:48Z",
+            "url": "https://biztoc.com/x/673964ce8eb84e3f",
+            "sentiment_score": -0.34,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Goldman Sachs Cuts 2027 US Growth Forecast to 2% Amid AI Investment Concerns and Higher Interest Rates",
+            "description": "Goldman Sachs has lowered its US economic growth forecast for 2027, citing uncertainty surrounding artificial intelligence investment and tighter financial conditions following recent Federal Reserve interest rate increases.\nIn a research note dated 14 Decemb…",
+            "source": "Biztoc.com",
+            "published_at": "2026-12-19T17:02:13Z",
+            "url": "https://biztoc.com/x/2ee3a437045170cf",
+            "sentiment_score": 0.5788,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Playboy's surprising embrace of marriage signals its own philosophy is 'admitting defeat,' sociologist says",
+            "description": "Sociologist Brad Wilcox says Playboy's push for marriage amounts to the Playboy philosophy admitting defeat after 70 years of selling men the single life.",
+            "source": "Fox News",
+            "published_at": "2026-12-19T16:00:25Z",
+            "url": "https://www.foxnews.com/media/playboys-surprising-embrace-marriage-signals-its-own-philosophy-admitting-defeat-sociologist-says",
+            "sentiment_score": -0.0657,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
           {
             "currency": "USD",
             "title": "Trump scores deal with 5th-largest US trade partner to stop sharp price spikes in 2027",
@@ -566,60 +616,10 @@
             "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-19-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11797563145154.html",
             "sentiment_score": 0.0,
             "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "Trump Says He Wants Fed's Cook Out, As 'Committee Of Inquiry' Prepares Report",
-            "description": "Trump first tried to fire Cook in August 2025.",
-            "source": "HuffPost",
-            "published_at": "2026-12-18T23:24:49Z",
-            "url": "https://www.huffpost.com/entry/trump-lisa-cook-report-federal-reserve_n_6b25be62e4b0b676eb4ec139",
-            "sentiment_score": -0.102,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "US stocks close higher for third day but Micron weighs on chip rally",
-            "description": "NEW YORK: US stocks closed higher to extend their rally for a third straight day on Friday (Dec 18), led in part by gains in consumer discretionary stocks, although Micron Technology's warning about demand headwinds blunted the recent surge in semiconductor s…",
-            "source": "CNA",
-            "published_at": "2026-12-18T23:11:50Z",
-            "url": "https://www.channelnewsasia.com/business/us-stocks-close-higher-third-day-micron-weighs-chip-rally-6724531",
-            "sentiment_score": 0.082,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "US stocks rise as Micron weighs on chip rally",
-            "description": "US stocks rise for a third day as Micron weighs on chip rally and all 11 S&P 500 sectors end higher. Read more at straitstimes.com.",
-            "source": "The Straits Times",
-            "published_at": "2026-12-18T22:19:03Z",
-            "url": "https://www.straitstimes.com/business/companies-markets/stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally",
-            "sentiment_score": 0.0,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "10 Popular Strategies People Are Using to Get Out of Credit Card Debt in 2026",
-            "description": "Americans are taking on more debt as they deal with persistent inflation. Balances are reaching record highs, and the Fed will continue to make borrowers’ lives more difficult as it raises rates. Understandably, we are looking for ways to bring that debt down…",
-            "source": "New York Post",
-            "published_at": "2026-12-18T21:53:49Z",
-            "url": "https://nypost.com/business/credit-card-debt-strategies/",
-            "sentiment_score": 0.0857,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "US stocks rise for third day but Micron stalls chip rally",
-            "description": "US stocks closed higher for a third consecutive session on Friday, with the Dow Jones, S&P 500 and Nasdaq extending their rally. Gains in consumer discretionary stocks lifted Wall Street, while Micron's demand concerns dragged semiconductor shares lower. Nike…",
-            "source": "Economictimes.com",
-            "published_at": "2026-12-18T21:17:41Z",
-            "url": "https://m.economictimes.com/markets/us-stocks/news/us-stocks-rise-for-third-day-but-micron-stalls-chip-rally/articleshow/136863364.cms",
-            "sentiment_score": 0.0534,
-            "sentiment_label": "บวกเล็กน้อย"
           }
         ]
       },
-      "net_score": 0.18,
+      "net_score": 0.2112,
       "bias": "เอียงบวกต่อ EUR (มีแนวโน้มหนุนราคาขึ้น)",
       "signal_risk_evaluation": {
         "confidence_level": "ปานกลาง",
@@ -650,7 +650,7 @@
       "confidence": "-",
       "reason": "ไม่มีเทรนด์ชัด (MA กับ MACD ขัดกัน) — ไม่เทรดตอนไม่มีเทรนด์"
     },
-    "generated_at": "2026-12-20T14:17:30.306111+00:00"
+    "generated_at": "2026-12-20T19:13:39.031190+00:00"
   },
   {
     "pair": "GBPUSD",
@@ -659,9 +659,9 @@
       "base_currency": "GBP",
       "quote_currency": "USD",
       "base_sentiment": {
-        "average_score": 0.1281,
+        "average_score": 0.1268,
         "label": "บวกเล็กน้อย",
-        "article_count": 26,
+        "article_count": 25,
         "scored_articles": [
           {
             "currency": "GBP",
@@ -912,24 +912,64 @@
             "url": "https://m.economictimes.com/markets/us-stocks/news/ecb-raises-interest-rates-again-under-cloud-of-uncertainty/articleshow/136837019.cms",
             "sentiment_score": 0.2533,
             "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "GBP",
-            "title": "Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023",
-            "description": "HONG KONG, Dec 18 : The yen languished near a four-month low on Friday as investors awaited the Bank of Japan's policy decision, while the dollar was on track for the longest winning streak in more than three years.  The yen last traded at 161.59 per dollar, …",
-            "source": "CNA",
-            "published_at": "2026-12-18T00:56:27Z",
-            "url": "https://www.channelnewsasia.com/business/yen-sags-markets-brace-boj-hike-dollar-eyes-best-run-2023-6724466",
-            "sentiment_score": 0.5346,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
           }
         ]
       },
       "quote_sentiment": {
-        "average_score": 0.0218,
+        "average_score": -0.0079,
         "label": "เป็นกลาง (Neutral)",
         "article_count": 30,
         "scored_articles": [
+          {
+            "currency": "USD",
+            "title": "Donald Trump renews bid to fire Fed's Lisa Cook",
+            "description": "Trump said he wanted to remove Federal Reserve Governor Lisa Cook as a White House review continued. A panel of three Trump-aligned officials heard Justice Department evidence at a Monday meeting Cook declined to attend. The officials include Kevin Hassett, K…",
+            "source": "Economictimes.com",
+            "published_at": "2026-12-19T17:33:40Z",
+            "url": "https://m.economictimes.com/news/international/world-news/donald-trump-renews-bid-to-fire-feds-lisa-cook/articleshow/136882552.cms",
+            "sentiment_score": -0.08,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "After a deep freeze, the housing market may finally be cracking and is now flashing warning signs for the economy: ‘This should be a 5-alarm fire’",
+            "description": "\"Because housing typically leads the economy, that is a warning sign for macroeconomic conditions next year.\"",
+            "source": "Fortune",
+            "published_at": "2026-12-19T17:25:53Z",
+            "url": "https://fortune.com/2026/12/19/housing-market-recession-warning-signs-economy-home-sales-construction-starts-employment/",
+            "sentiment_score": -0.3092,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Trump Says He’d “Like To” Fire Lisa Cook, the Fed’s Rate-Hike Hawk",
+            "description": "Trump Says He’d “Like To” Fire Lisa Cook, the Fed’s Rate-Hike Hawk\nThis post may contain links from our sponsors and affiliates, and Flywheel Publishing may receive compensation for actions taken through them.\nAsked by reporters on Friday, Dec. 18, whether he…",
+            "source": "Biztoc.com",
+            "published_at": "2026-12-19T17:19:48Z",
+            "url": "https://biztoc.com/x/673964ce8eb84e3f",
+            "sentiment_score": -0.34,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Goldman Sachs Cuts 2027 US Growth Forecast to 2% Amid AI Investment Concerns and Higher Interest Rates",
+            "description": "Goldman Sachs has lowered its US economic growth forecast for 2027, citing uncertainty surrounding artificial intelligence investment and tighter financial conditions following recent Federal Reserve interest rate increases.\nIn a research note dated 14 Decemb…",
+            "source": "Biztoc.com",
+            "published_at": "2026-12-19T17:02:13Z",
+            "url": "https://biztoc.com/x/2ee3a437045170cf",
+            "sentiment_score": 0.5788,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Playboy's surprising embrace of marriage signals its own philosophy is 'admitting defeat,' sociologist says",
+            "description": "Sociologist Brad Wilcox says Playboy's push for marriage amounts to the Playboy philosophy admitting defeat after 70 years of selling men the single life.",
+            "source": "Fox News",
+            "published_at": "2026-12-19T16:00:25Z",
+            "url": "https://www.foxnews.com/media/playboys-surprising-embrace-marriage-signals-its-own-philosophy-admitting-defeat-sociologist-says",
+            "sentiment_score": -0.0657,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
           {
             "currency": "USD",
             "title": "Trump scores deal with 5th-largest US trade partner to stop sharp price spikes in 2027",
@@ -1179,60 +1219,10 @@
             "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-19-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11797563145154.html",
             "sentiment_score": 0.0,
             "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "Trump Says He Wants Fed's Cook Out, As 'Committee Of Inquiry' Prepares Report",
-            "description": "Trump first tried to fire Cook in August 2025.",
-            "source": "HuffPost",
-            "published_at": "2026-12-18T23:24:49Z",
-            "url": "https://www.huffpost.com/entry/trump-lisa-cook-report-federal-reserve_n_6b25be62e4b0b676eb4ec139",
-            "sentiment_score": -0.102,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "US stocks close higher for third day but Micron weighs on chip rally",
-            "description": "NEW YORK: US stocks closed higher to extend their rally for a third straight day on Friday (Dec 18), led in part by gains in consumer discretionary stocks, although Micron Technology's warning about demand headwinds blunted the recent surge in semiconductor s…",
-            "source": "CNA",
-            "published_at": "2026-12-18T23:11:50Z",
-            "url": "https://www.channelnewsasia.com/business/us-stocks-close-higher-third-day-micron-weighs-chip-rally-6724531",
-            "sentiment_score": 0.082,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "US stocks rise as Micron weighs on chip rally",
-            "description": "US stocks rise for a third day as Micron weighs on chip rally and all 11 S&P 500 sectors end higher. Read more at straitstimes.com.",
-            "source": "The Straits Times",
-            "published_at": "2026-12-18T22:19:03Z",
-            "url": "https://www.straitstimes.com/business/companies-markets/stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally",
-            "sentiment_score": 0.0,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "10 Popular Strategies People Are Using to Get Out of Credit Card Debt in 2026",
-            "description": "Americans are taking on more debt as they deal with persistent inflation. Balances are reaching record highs, and the Fed will continue to make borrowers’ lives more difficult as it raises rates. Understandably, we are looking for ways to bring that debt down…",
-            "source": "New York Post",
-            "published_at": "2026-12-18T21:53:49Z",
-            "url": "https://nypost.com/business/credit-card-debt-strategies/",
-            "sentiment_score": 0.0857,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "US stocks rise for third day but Micron stalls chip rally",
-            "description": "US stocks closed higher for a third consecutive session on Friday, with the Dow Jones, S&P 500 and Nasdaq extending their rally. Gains in consumer discretionary stocks lifted Wall Street, while Micron's demand concerns dragged semiconductor shares lower. Nike…",
-            "source": "Economictimes.com",
-            "published_at": "2026-12-18T21:17:41Z",
-            "url": "https://m.economictimes.com/markets/us-stocks/news/us-stocks-rise-for-third-day-but-micron-stalls-chip-rally/articleshow/136863364.cms",
-            "sentiment_score": 0.0534,
-            "sentiment_label": "บวกเล็กน้อย"
           }
         ]
       },
-      "net_score": 0.1063,
+      "net_score": 0.1347,
       "bias": "ไม่มีความเอียงชัดเจนจากข่าว (สัญญาณอ่อน/เป็นกลาง)",
       "signal_risk_evaluation": {
         "confidence_level": "ต่ำ",
@@ -1263,7 +1253,7 @@
       "confidence": "-",
       "reason": "ไม่มีเทรนด์ชัด (MA กับ MACD ขัดกัน) — ไม่เทรดตอนไม่มีเทรนด์"
     },
-    "generated_at": "2026-12-20T14:17:30.306111+00:00"
+    "generated_at": "2026-12-20T19:13:39.031190+00:00"
   },
   {
     "pair": "USDJPY",
@@ -1272,10 +1262,60 @@
       "base_currency": "USD",
       "quote_currency": "JPY",
       "base_sentiment": {
-        "average_score": 0.0218,
+        "average_score": -0.0079,
         "label": "เป็นกลาง (Neutral)",
         "article_count": 30,
         "scored_articles": [
+          {
+            "currency": "USD",
+            "title": "Donald Trump renews bid to fire Fed's Lisa Cook",
+            "description": "Trump said he wanted to remove Federal Reserve Governor Lisa Cook as a White House review continued. A panel of three Trump-aligned officials heard Justice Department evidence at a Monday meeting Cook declined to attend. The officials include Kevin Hassett, K…",
+            "source": "Economictimes.com",
+            "published_at": "2026-12-19T17:33:40Z",
+            "url": "https://m.economictimes.com/news/international/world-news/donald-trump-renews-bid-to-fire-feds-lisa-cook/articleshow/136882552.cms",
+            "sentiment_score": -0.08,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "After a deep freeze, the housing market may finally be cracking and is now flashing warning signs for the economy: ‘This should be a 5-alarm fire’",
+            "description": "\"Because housing typically leads the economy, that is a warning sign for macroeconomic conditions next year.\"",
+            "source": "Fortune",
+            "published_at": "2026-12-19T17:25:53Z",
+            "url": "https://fortune.com/2026/12/19/housing-market-recession-warning-signs-economy-home-sales-construction-starts-employment/",
+            "sentiment_score": -0.3092,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Trump Says He’d “Like To” Fire Lisa Cook, the Fed’s Rate-Hike Hawk",
+            "description": "Trump Says He’d “Like To” Fire Lisa Cook, the Fed’s Rate-Hike Hawk\nThis post may contain links from our sponsors and affiliates, and Flywheel Publishing may receive compensation for actions taken through them.\nAsked by reporters on Friday, Dec. 18, whether he…",
+            "source": "Biztoc.com",
+            "published_at": "2026-12-19T17:19:48Z",
+            "url": "https://biztoc.com/x/673964ce8eb84e3f",
+            "sentiment_score": -0.34,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Goldman Sachs Cuts 2027 US Growth Forecast to 2% Amid AI Investment Concerns and Higher Interest Rates",
+            "description": "Goldman Sachs has lowered its US economic growth forecast for 2027, citing uncertainty surrounding artificial intelligence investment and tighter financial conditions following recent Federal Reserve interest rate increases.\nIn a research note dated 14 Decemb…",
+            "source": "Biztoc.com",
+            "published_at": "2026-12-19T17:02:13Z",
+            "url": "https://biztoc.com/x/2ee3a437045170cf",
+            "sentiment_score": 0.5788,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Playboy's surprising embrace of marriage signals its own philosophy is 'admitting defeat,' sociologist says",
+            "description": "Sociologist Brad Wilcox says Playboy's push for marriage amounts to the Playboy philosophy admitting defeat after 70 years of selling men the single life.",
+            "source": "Fox News",
+            "published_at": "2026-12-19T16:00:25Z",
+            "url": "https://www.foxnews.com/media/playboys-surprising-embrace-marriage-signals-its-own-philosophy-admitting-defeat-sociologist-says",
+            "sentiment_score": -0.0657,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
           {
             "currency": "USD",
             "title": "Trump scores deal with 5th-largest US trade partner to stop sharp price spikes in 2027",
@@ -1525,56 +1565,6 @@
             "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-19-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11797563145154.html",
             "sentiment_score": 0.0,
             "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "Trump Says He Wants Fed's Cook Out, As 'Committee Of Inquiry' Prepares Report",
-            "description": "Trump first tried to fire Cook in August 2025.",
-            "source": "HuffPost",
-            "published_at": "2026-12-18T23:24:49Z",
-            "url": "https://www.huffpost.com/entry/trump-lisa-cook-report-federal-reserve_n_6b25be62e4b0b676eb4ec139",
-            "sentiment_score": -0.102,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "US stocks close higher for third day but Micron weighs on chip rally",
-            "description": "NEW YORK: US stocks closed higher to extend their rally for a third straight day on Friday (Dec 18), led in part by gains in consumer discretionary stocks, although Micron Technology's warning about demand headwinds blunted the recent surge in semiconductor s…",
-            "source": "CNA",
-            "published_at": "2026-12-18T23:11:50Z",
-            "url": "https://www.channelnewsasia.com/business/us-stocks-close-higher-third-day-micron-weighs-chip-rally-6724531",
-            "sentiment_score": 0.082,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "US stocks rise as Micron weighs on chip rally",
-            "description": "US stocks rise for a third day as Micron weighs on chip rally and all 11 S&P 500 sectors end higher. Read more at straitstimes.com.",
-            "source": "The Straits Times",
-            "published_at": "2026-12-18T22:19:03Z",
-            "url": "https://www.straitstimes.com/business/companies-markets/stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally",
-            "sentiment_score": 0.0,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "10 Popular Strategies People Are Using to Get Out of Credit Card Debt in 2026",
-            "description": "Americans are taking on more debt as they deal with persistent inflation. Balances are reaching record highs, and the Fed will continue to make borrowers’ lives more difficult as it raises rates. Understandably, we are looking for ways to bring that debt down…",
-            "source": "New York Post",
-            "published_at": "2026-12-18T21:53:49Z",
-            "url": "https://nypost.com/business/credit-card-debt-strategies/",
-            "sentiment_score": 0.0857,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "US stocks rise for third day but Micron stalls chip rally",
-            "description": "US stocks closed higher for a third consecutive session on Friday, with the Dow Jones, S&P 500 and Nasdaq extending their rally. Gains in consumer discretionary stocks lifted Wall Street, while Micron's demand concerns dragged semiconductor shares lower. Nike…",
-            "source": "Economictimes.com",
-            "published_at": "2026-12-18T21:17:41Z",
-            "url": "https://m.economictimes.com/markets/us-stocks/news/us-stocks-rise-for-third-day-but-micron-stalls-chip-rally/articleshow/136863364.cms",
-            "sentiment_score": 0.0534,
-            "sentiment_label": "บวกเล็กน้อย"
           }
         ]
       },
@@ -1885,7 +1875,7 @@
           }
         ]
       },
-      "net_score": -0.179,
+      "net_score": -0.2087,
       "bias": "เอียงลบต่อ USD (มีแนวโน้มกดราคาลง)",
       "signal_risk_evaluation": {
         "confidence_level": "ปานกลาง",
@@ -1916,7 +1906,7 @@
       "confidence": "-",
       "reason": "ไม่มีเทรนด์ชัด (MA กับ MACD ขัดกัน) — ไม่เทรดตอนไม่มีเทรนด์"
     },
-    "generated_at": "2026-12-20T14:17:30.306111+00:00"
+    "generated_at": "2026-12-20T19:13:39.031190+00:00"
   },
   {
     "pair": "AUDUSD",
@@ -1962,10 +1952,60 @@
         ]
       },
       "quote_sentiment": {
-        "average_score": 0.0218,
+        "average_score": -0.0079,
         "label": "เป็นกลาง (Neutral)",
         "article_count": 30,
         "scored_articles": [
+          {
+            "currency": "USD",
+            "title": "Donald Trump renews bid to fire Fed's Lisa Cook",
+            "description": "Trump said he wanted to remove Federal Reserve Governor Lisa Cook as a White House review continued. A panel of three Trump-aligned officials heard Justice Department evidence at a Monday meeting Cook declined to attend. The officials include Kevin Hassett, K…",
+            "source": "Economictimes.com",
+            "published_at": "2026-12-19T17:33:40Z",
+            "url": "https://m.economictimes.com/news/international/world-news/donald-trump-renews-bid-to-fire-feds-lisa-cook/articleshow/136882552.cms",
+            "sentiment_score": -0.08,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "After a deep freeze, the housing market may finally be cracking and is now flashing warning signs for the economy: ‘This should be a 5-alarm fire’",
+            "description": "\"Because housing typically leads the economy, that is a warning sign for macroeconomic conditions next year.\"",
+            "source": "Fortune",
+            "published_at": "2026-12-19T17:25:53Z",
+            "url": "https://fortune.com/2026/12/19/housing-market-recession-warning-signs-economy-home-sales-construction-starts-employment/",
+            "sentiment_score": -0.3092,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Trump Says He’d “Like To” Fire Lisa Cook, the Fed’s Rate-Hike Hawk",
+            "description": "Trump Says He’d “Like To” Fire Lisa Cook, the Fed’s Rate-Hike Hawk\nThis post may contain links from our sponsors and affiliates, and Flywheel Publishing may receive compensation for actions taken through them.\nAsked by reporters on Friday, Dec. 18, whether he…",
+            "source": "Biztoc.com",
+            "published_at": "2026-12-19T17:19:48Z",
+            "url": "https://biztoc.com/x/673964ce8eb84e3f",
+            "sentiment_score": -0.34,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Goldman Sachs Cuts 2027 US Growth Forecast to 2% Amid AI Investment Concerns and Higher Interest Rates",
+            "description": "Goldman Sachs has lowered its US economic growth forecast for 2027, citing uncertainty surrounding artificial intelligence investment and tighter financial conditions following recent Federal Reserve interest rate increases.\nIn a research note dated 14 Decemb…",
+            "source": "Biztoc.com",
+            "published_at": "2026-12-19T17:02:13Z",
+            "url": "https://biztoc.com/x/2ee3a437045170cf",
+            "sentiment_score": 0.5788,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Playboy's surprising embrace of marriage signals its own philosophy is 'admitting defeat,' sociologist says",
+            "description": "Sociologist Brad Wilcox says Playboy's push for marriage amounts to the Playboy philosophy admitting defeat after 70 years of selling men the single life.",
+            "source": "Fox News",
+            "published_at": "2026-12-19T16:00:25Z",
+            "url": "https://www.foxnews.com/media/playboys-surprising-embrace-marriage-signals-its-own-philosophy-admitting-defeat-sociologist-says",
+            "sentiment_score": -0.0657,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
           {
             "currency": "USD",
             "title": "Trump scores deal with 5th-largest US trade partner to stop sharp price spikes in 2027",
@@ -2215,60 +2255,10 @@
             "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-19-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11797563145154.html",
             "sentiment_score": 0.0,
             "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "Trump Says He Wants Fed's Cook Out, As 'Committee Of Inquiry' Prepares Report",
-            "description": "Trump first tried to fire Cook in August 2025.",
-            "source": "HuffPost",
-            "published_at": "2026-12-18T23:24:49Z",
-            "url": "https://www.huffpost.com/entry/trump-lisa-cook-report-federal-reserve_n_6b25be62e4b0b676eb4ec139",
-            "sentiment_score": -0.102,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "US stocks close higher for third day but Micron weighs on chip rally",
-            "description": "NEW YORK: US stocks closed higher to extend their rally for a third straight day on Friday (Dec 18), led in part by gains in consumer discretionary stocks, although Micron Technology's warning about demand headwinds blunted the recent surge in semiconductor s…",
-            "source": "CNA",
-            "published_at": "2026-12-18T23:11:50Z",
-            "url": "https://www.channelnewsasia.com/business/us-stocks-close-higher-third-day-micron-weighs-chip-rally-6724531",
-            "sentiment_score": 0.082,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "US stocks rise as Micron weighs on chip rally",
-            "description": "US stocks rise for a third day as Micron weighs on chip rally and all 11 S&P 500 sectors end higher. Read more at straitstimes.com.",
-            "source": "The Straits Times",
-            "published_at": "2026-12-18T22:19:03Z",
-            "url": "https://www.straitstimes.com/business/companies-markets/stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally",
-            "sentiment_score": 0.0,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "10 Popular Strategies People Are Using to Get Out of Credit Card Debt in 2026",
-            "description": "Americans are taking on more debt as they deal with persistent inflation. Balances are reaching record highs, and the Fed will continue to make borrowers’ lives more difficult as it raises rates. Understandably, we are looking for ways to bring that debt down…",
-            "source": "New York Post",
-            "published_at": "2026-12-18T21:53:49Z",
-            "url": "https://nypost.com/business/credit-card-debt-strategies/",
-            "sentiment_score": 0.0857,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "US stocks rise for third day but Micron stalls chip rally",
-            "description": "US stocks closed higher for a third consecutive session on Friday, with the Dow Jones, S&P 500 and Nasdaq extending their rally. Gains in consumer discretionary stocks lifted Wall Street, while Micron's demand concerns dragged semiconductor shares lower. Nike…",
-            "source": "Economictimes.com",
-            "published_at": "2026-12-18T21:17:41Z",
-            "url": "https://m.economictimes.com/markets/us-stocks/news/us-stocks-rise-for-third-day-but-micron-stalls-chip-rally/articleshow/136863364.cms",
-            "sentiment_score": 0.0534,
-            "sentiment_label": "บวกเล็กน้อย"
           }
         ]
       },
-      "net_score": -0.1381,
+      "net_score": -0.1084,
       "bias": "ไม่มีความเอียงชัดเจนจากข่าว (สัญญาณอ่อน/เป็นกลาง)",
       "signal_risk_evaluation": {
         "confidence_level": "ต่ำ",
@@ -2299,7 +2289,7 @@
       "confidence": "-",
       "reason": "ไม่มีเทรนด์ชัด (MA กับ MACD ขัดกัน) — ไม่เทรดตอนไม่มีเทรนด์"
     },
-    "generated_at": "2026-12-20T14:17:30.306111+00:00"
+    "generated_at": "2026-12-20T19:13:39.031190+00:00"
   },
   {
     "pair": "XAUUSD",
@@ -2445,10 +2435,60 @@
         ]
       },
       "quote_sentiment": {
-        "average_score": 0.0218,
+        "average_score": -0.0079,
         "label": "เป็นกลาง (Neutral)",
         "article_count": 30,
         "scored_articles": [
+          {
+            "currency": "USD",
+            "title": "Donald Trump renews bid to fire Fed's Lisa Cook",
+            "description": "Trump said he wanted to remove Federal Reserve Governor Lisa Cook as a White House review continued. A panel of three Trump-aligned officials heard Justice Department evidence at a Monday meeting Cook declined to attend. The officials include Kevin Hassett, K…",
+            "source": "Economictimes.com",
+            "published_at": "2026-12-19T17:33:40Z",
+            "url": "https://m.economictimes.com/news/international/world-news/donald-trump-renews-bid-to-fire-feds-lisa-cook/articleshow/136882552.cms",
+            "sentiment_score": -0.08,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "After a deep freeze, the housing market may finally be cracking and is now flashing warning signs for the economy: ‘This should be a 5-alarm fire’",
+            "description": "\"Because housing typically leads the economy, that is a warning sign for macroeconomic conditions next year.\"",
+            "source": "Fortune",
+            "published_at": "2026-12-19T17:25:53Z",
+            "url": "https://fortune.com/2026/12/19/housing-market-recession-warning-signs-economy-home-sales-construction-starts-employment/",
+            "sentiment_score": -0.3092,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Trump Says He’d “Like To” Fire Lisa Cook, the Fed’s Rate-Hike Hawk",
+            "description": "Trump Says He’d “Like To” Fire Lisa Cook, the Fed’s Rate-Hike Hawk\nThis post may contain links from our sponsors and affiliates, and Flywheel Publishing may receive compensation for actions taken through them.\nAsked by reporters on Friday, Dec. 18, whether he…",
+            "source": "Biztoc.com",
+            "published_at": "2026-12-19T17:19:48Z",
+            "url": "https://biztoc.com/x/673964ce8eb84e3f",
+            "sentiment_score": -0.34,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Goldman Sachs Cuts 2027 US Growth Forecast to 2% Amid AI Investment Concerns and Higher Interest Rates",
+            "description": "Goldman Sachs has lowered its US economic growth forecast for 2027, citing uncertainty surrounding artificial intelligence investment and tighter financial conditions following recent Federal Reserve interest rate increases.\nIn a research note dated 14 Decemb…",
+            "source": "Biztoc.com",
+            "published_at": "2026-12-19T17:02:13Z",
+            "url": "https://biztoc.com/x/2ee3a437045170cf",
+            "sentiment_score": 0.5788,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Playboy's surprising embrace of marriage signals its own philosophy is 'admitting defeat,' sociologist says",
+            "description": "Sociologist Brad Wilcox says Playboy's push for marriage amounts to the Playboy philosophy admitting defeat after 70 years of selling men the single life.",
+            "source": "Fox News",
+            "published_at": "2026-12-19T16:00:25Z",
+            "url": "https://www.foxnews.com/media/playboys-surprising-embrace-marriage-signals-its-own-philosophy-admitting-defeat-sociologist-says",
+            "sentiment_score": -0.0657,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
           {
             "currency": "USD",
             "title": "Trump scores deal with 5th-largest US trade partner to stop sharp price spikes in 2027",
@@ -2698,60 +2738,10 @@
             "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-19-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11797563145154.html",
             "sentiment_score": 0.0,
             "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "Trump Says He Wants Fed's Cook Out, As 'Committee Of Inquiry' Prepares Report",
-            "description": "Trump first tried to fire Cook in August 2025.",
-            "source": "HuffPost",
-            "published_at": "2026-12-18T23:24:49Z",
-            "url": "https://www.huffpost.com/entry/trump-lisa-cook-report-federal-reserve_n_6b25be62e4b0b676eb4ec139",
-            "sentiment_score": -0.102,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "US stocks close higher for third day but Micron weighs on chip rally",
-            "description": "NEW YORK: US stocks closed higher to extend their rally for a third straight day on Friday (Dec 18), led in part by gains in consumer discretionary stocks, although Micron Technology's warning about demand headwinds blunted the recent surge in semiconductor s…",
-            "source": "CNA",
-            "published_at": "2026-12-18T23:11:50Z",
-            "url": "https://www.channelnewsasia.com/business/us-stocks-close-higher-third-day-micron-weighs-chip-rally-6724531",
-            "sentiment_score": 0.082,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "US stocks rise as Micron weighs on chip rally",
-            "description": "US stocks rise for a third day as Micron weighs on chip rally and all 11 S&P 500 sectors end higher. Read more at straitstimes.com.",
-            "source": "The Straits Times",
-            "published_at": "2026-12-18T22:19:03Z",
-            "url": "https://www.straitstimes.com/business/companies-markets/stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally",
-            "sentiment_score": 0.0,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "10 Popular Strategies People Are Using to Get Out of Credit Card Debt in 2026",
-            "description": "Americans are taking on more debt as they deal with persistent inflation. Balances are reaching record highs, and the Fed will continue to make borrowers’ lives more difficult as it raises rates. Understandably, we are looking for ways to bring that debt down…",
-            "source": "New York Post",
-            "published_at": "2026-12-18T21:53:49Z",
-            "url": "https://nypost.com/business/credit-card-debt-strategies/",
-            "sentiment_score": 0.0857,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "US stocks rise for third day but Micron stalls chip rally",
-            "description": "US stocks closed higher for a third consecutive session on Friday, with the Dow Jones, S&P 500 and Nasdaq extending their rally. Gains in consumer discretionary stocks lifted Wall Street, while Micron's demand concerns dragged semiconductor shares lower. Nike…",
-            "source": "Economictimes.com",
-            "published_at": "2026-12-18T21:17:41Z",
-            "url": "https://m.economictimes.com/markets/us-stocks/news/us-stocks-rise-for-third-day-but-micron-stalls-chip-rally/articleshow/136863364.cms",
-            "sentiment_score": 0.0534,
-            "sentiment_label": "บวกเล็กน้อย"
           }
         ]
       },
-      "net_score": -0.059,
+      "net_score": -0.0293,
       "bias": "ไม่มีความเอียงชัดเจนจากข่าว (สัญญาณอ่อน/เป็นกลาง)",
       "signal_risk_evaluation": {
         "confidence_level": "ต่ำ",
@@ -2782,6 +2772,6 @@
       "confidence": "-",
       "reason": "ไม่มีเทรนด์ชัด (MA กับ MACD ขัดกัน) — ไม่เทรดตอนไม่มีเทรนด์"
     },
-    "generated_at": "2026-12-20T14:17:30.306111+00:00"
+    "generated_at": "2026-12-20T19:13:39.031190+00:00"
   }
 ]
