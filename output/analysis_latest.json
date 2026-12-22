@@ -6,10 +6,20 @@
       "base_currency": "EUR",
       "quote_currency": "USD",
       "base_sentiment": {
-        "average_score": 0.0821,
-        "label": "บวกเล็กน้อย",
-        "article_count": 12,
+        "average_score": 0.0242,
+        "label": "เป็นกลาง (Neutral)",
+        "article_count": 13,
         "scored_articles": [
+          {
+            "currency": "EUR",
+            "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+            "description": "ECB supervisor Anneli Tuominen raises concerns over AI-driven cyberattacks and crypto laundering as blockchain investigators challenge claims that stolen funds become untraceable.",
+            "source": "Cointelegraph",
+            "published_at": "2026-12-21T23:08:15Z",
+            "url": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks",
+            "sentiment_score": -0.3234,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
           {
             "currency": "EUR",
             "title": "Mark Carney named The Canadian Press Newsmaker of the Year for 2nd year running",
@@ -133,10 +143,140 @@
         ]
       },
       "quote_sentiment": {
-        "average_score": 0.004,
-        "label": "เป็นกลาง (Neutral)",
+        "average_score": -0.0694,
+        "label": "ลบเล็กน้อย",
         "article_count": 30,
         "scored_articles": [
+          {
+            "currency": "USD",
+            "title": "2027 Market Outlook: Why Stocks Could Keep Climbing",
+            "description": "In this episode of ETF Spotlight, I speak with Jay Hatfield, CIO of Infrastructure Capital, about the market outlook and investment opportunities for 2027.\nJay is bullish on stocks, with an S&P 500 target of 9,000 for next year but views the \"irrationally haw…",
+            "source": "Biztoc.com",
+            "published_at": "2026-12-21T23:06:41Z",
+            "url": "https://biztoc.com/x/60769c05e8e996be",
+            "sentiment_score": -0.1145,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "U.S. 10-Year Treasury Yield Crosses 5% Ahead of Inflation Data",
+            "description": "U.S. Treasury yields moved higher on Monday, with the 10-year note climbing back above 5% as markets awaited upcoming inflation data.",
+            "source": "Earthdailyrecord.com",
+            "published_at": "2026-12-21T22:34:27Z",
+            "url": "https://www.earthdailyrecord.com/business/us-10-year-treasury-yield-crosses-5-ahead-of-inflation-data-1790c8",
+            "sentiment_score": 0.195,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "New York Fed Says Workers Demand Record $90,016 Wages as Inflation Persists",
+            "description": "The lowest wage respondents would be willing to accept for a new job reached $90,016 in November, the highest level in the 12 years the Federal Reserve Bank of New York has been gathering this data. The New York Fed reported the data about this wage, dubbed t…",
+            "source": "Biztoc.com",
+            "published_at": "2026-12-21T22:20:12Z",
+            "url": "https://biztoc.com/x/7dbcb98bc17070d0",
+            "sentiment_score": -0.0588,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Bank of Japan's rate-hike push faces political test in 2027",
+            "description": "TOKYO, Dec 21 : Bank of Japan Governor Kazuo Ueda has vowed to keep raising interest rates, but a weakening economy and a looming board reshuffle could make it difficult to push through further hikes beyond next summer before political resistance mounts.Ueda …",
+            "source": "CNA",
+            "published_at": "2026-12-21T22:02:19Z",
+            "url": "https://www.channelnewsasia.com/business/bank-japans-rate-hike-push-faces-political-test-in-2027-6730751",
+            "sentiment_score": -0.2142,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Meet The Jekyll Island Insider Who Ran The Fed And Inflated America Into The Crash",
+            "description": "Meet The Jekyll Island Insider Who Ran The Fed And Inflated America Into The Crash\n\n Authored by George F. Smith via LewRockwell.com,\r\nWilson's Christmas Grift Of 1913\r\nWe think of thieves as conducting their work when no one is looking, such as breaking into…",
+            "source": "Zerohedge.com",
+            "published_at": "2026-12-21T22:00:00Z",
+            "url": "https://www.zerohedge.com/political/meet-jekyll-island-insider-who-ran-fed-and-inflated-america-crash",
+            "sentiment_score": -0.5219,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "What More Grads Are Doing Instead of Waiting for a Job Offer",
+            "description": "More new graduates are starting businesses, and testing an idea in six months doesn't mean giving up the job search.",
+            "source": "Entrepreneur",
+            "published_at": "2026-12-21T22:00:00Z",
+            "url": "https://www.entrepreneur.com/business-news/what-more-grads-are-doing-instead-of-waiting-for-a-job-offer",
+            "sentiment_score": -0.0775,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Australian Stock Market Today: ASX Futures Edge Up On Hawkish Fed Rate Expectations",
+            "description": "The Morning Bull - Australian Market Morning Update Tuesday, 22 Dec 2026\nAustralian shares are set for a mildly positive open, with sentiment anchored to the global rates story rather than local headlines. The key driver is a firm US equity session alongside …",
+            "source": "Biztoc.com",
+            "published_at": "2026-12-21T21:49:12Z",
+            "url": "https://biztoc.com/x/c0dc45c0d63bbb6c",
+            "sentiment_score": 0.2101,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
+            "description": "By Howard Schneider\nWASHINGTON, Dec 21 (Reuters) - With years of insight and massive technical expertise at their disposal, Federal Reserve officials' year-ahead interest rate projections are often close to the mark, with each December's outlook more often th…",
+            "source": "Biztoc.com",
+            "published_at": "2026-12-21T21:33:24Z",
+            "url": "https://biztoc.com/x/730cceb8ad556b1d",
+            "sentiment_score": -0.0696,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "New York Fed Says Workers Demand Record $90,016 Wages as Inflation Persists",
+            "description": "The lowest wage respondents would be willing to accept for a new job reached $90,016 in November, the highest level in the 12 years the Federal Reserve Bank of New York has been gathering this data. The New York Fed reported the data about this wage, dubbed t…",
+            "source": "pymnts.com",
+            "published_at": "2026-12-21T21:23:19Z",
+            "url": "https://www.pymnts.com/economy/2026/new-york-fed-says-workers-demand-record-90016-wages-as-inflation-persists/",
+            "sentiment_score": -0.0588,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+            "description": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+            "source": "Federalreserve.gov",
+            "published_at": "2026-12-21T21:00:00Z",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "Assassinations Are Back: Iranians Among Several Killed In US Strike On Iraq",
+            "description": "Assassinations Are Back: Iranians Among Several Killed In US Strike On Iraq\n\n The Iran war is stalled, stalemated, drifting, enduring, prolonging - or whatever label one might want to slap on it - but one thing is becoming clear: the US and Israel are increas…",
+            "source": "Zerohedge.com",
+            "published_at": "2026-12-21T20:20:00Z",
+            "url": "https://www.zerohedge.com/geopolitical/assassinations-are-back-iranians-among-several-killed-us-strike-iraq",
+            "sentiment_score": -0.7617,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Stripe-Owned Bridge Gets OCC Clearance to Launch Bank",
+            "description": "Stripe’s Bridge National Trust Bank received permission to begin operations, according to a Monday (Dec. 21) press release. Bridge is now a federally chartered national trust bank under the supervision of the Office of the Comptroller of the Currency, per the…",
+            "source": "pymnts.com",
+            "published_at": "2026-12-21T20:14:42Z",
+            "url": "https://www.pymnts.com/news/banking/2026/stripe-owned-bridge-gets-occ-clearance-launch-bank/",
+            "sentiment_score": 0.2295,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Democrats Want Banks to Give Customers Instant Funds Access",
+            "description": "Democratic lawmakers have reintroduced a bill designed to make consumer funds deposited in their bank accounts available for immediate withdrawal. Rep. Ayanna Pressley (D-Mass.) and Sen. Chris Van Hollen (D-Md.) on Friday (Dec. 18) resurrected the Payments Mo…",
+            "source": "pymnts.com",
+            "published_at": "2026-12-21T20:07:36Z",
+            "url": "https://www.pymnts.com/news/2026/democrats-want-banks-to-give-customers-instant-funds-access/",
+            "sentiment_score": 0.0618,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
           {
             "currency": "USD",
             "title": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
@@ -306,140 +446,10 @@
             "url": "https://www.cbsnews.com/news/savings-account-types-to-consider-2027/",
             "sentiment_score": 0.1321,
             "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Stock Market Today: Trump Demands Rate Cuts, but Fed Isn’t In the Mood",
-            "description": "Stock Market Today: Trump Demands Rate Cuts, but Fed Isn’t In the Mood\nS&P 500 futures pointed higher before Monday’s opening bell after President Donald Trump called for the Federal Reserve to cut interest rates by three percentage points. He made that deman…",
-            "source": "Biztoc.com",
-            "published_at": "2026-12-21T14:19:52Z",
-            "url": "https://biztoc.com/x/6fd42782e976171c",
-            "sentiment_score": -0.0501,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "2 Signals That Will Determine Whether PFF’s Income Holds Up in 2027",
-            "description": "2 Signals That Will Determine Whether PFF’s Income Holds Up in 2027\niShares Preferred and Income Securities ETF (NASDAQ:PFF) heads into 2027 down 6% year to date, even after a 2% gain last week.\nPFF had a difficult 2026 for one main reason. The Federal Reserv…",
-            "source": "Biztoc.com",
-            "published_at": "2026-12-21T14:19:50Z",
-            "url": "https://biztoc.com/x/4837c8d306d31d89",
-            "sentiment_score": 0.143,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "3 reasons debt relief is worth pursuing in 2027",
-            "description": "Not sure if a debt relief program is worth pursuing in 2027? Here are three reasons why it may be to consider now.",
-            "source": "CBS News",
-            "published_at": "2026-12-21T14:18:41Z",
-            "url": "https://www.cbsnews.com/news/reasons-debt-relief-worth-pursuing-2027/",
-            "sentiment_score": 0.2941,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Bitcoin Buy or Sell Now? Prices Slide Toward 2026 Lows as ETF Outflows Deepen and Investor Fear Grips Market",
-            "description": "Bitcoin has fallen nearly 49% in 2026 and is on track for a second consecutive losing year, as ETF outflows and extreme fear divide analysts over its next move.",
-            "source": "Ibtimes.com.au",
-            "published_at": "2026-12-21T14:13:24Z",
-            "url": "https://www.ibtimes.com.au/bitcoin-second-straight-year-losses-1881337",
-            "sentiment_score": -0.6753,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Show HN: I Am Alive, hacking the memory layer frontier models hold on you",
-            "description": "Article URL: https://i-am-alive.pages.dev/prologue\nComments URL: https://news.ycombinator.com/item?id=50990209\nPoints: 1\n# Comments: 0",
-            "source": "Pages.dev",
-            "published_at": "2026-12-21T13:20:19Z",
-            "url": "https://i-am-alive.pages.dev/prologue.html",
-            "sentiment_score": 0.2673,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Federal Reserve completes review of bank exposure to private credit",
-            "description": "The Federal Reserve of New York has wrapped up a months-long review of major banks’ exposure to private credit firms, according to people familiar with the investigation.\nIt’s unclear exactly what the Fed uncovered through visits with roughly 20 banks, includ…",
-            "source": "Biztoc.com",
-            "published_at": "2026-12-21T13:02:39Z",
-            "url": "https://biztoc.com/x/e3dab9a5c6c66c52",
-            "sentiment_score": 0.3132,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Futures Extend AI Rebound As Google's Gemini Helium Wows, Anthropic Stumbles Into Nasdaq 100",
-            "description": "Futures Extend AI Rebound As Google's Gemini Helium Wows, Anthropic Stumbles Into Nasdaq 100\n\n US futures are higher as last week's violent AI rebound rolls into the holiday-shortened week, led by Alphabet after rave early reviews of Google's new Gemini Heliu…",
-            "source": "Zerohedge.com",
-            "published_at": "2026-12-21T13:00:21Z",
-            "url": "https://www.zerohedge.com/markets/futures-extend-ai-rebound-googles-gemini-helium-wows-anthropic-stumbles-nasdaq-100",
-            "sentiment_score": 0.3848,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "What Cotton’s Transitional Period Means for Pricing and Supply Next Year",
-            "description": "Jon Devine, chief economist at Cotton Incorporated, shares insights on what will influence cotton pricing and production heading into 2027.",
-            "source": "WWD",
-            "published_at": "2026-12-21T13:00:00Z",
-            "url": "https://wwd.com/sourcing-journal/industry-news/cotton-prices-supply-outlook-2027-jon-devine-cotton-incorporated-1239502853/",
-            "sentiment_score": 0.0888,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "PSU banks sink 4% as markets fall",
-            "description": "PSU bank shares tumble 4% as Bank of Maharashtra fraud, loan stress weigh on markets amid declining Sensex and Nifty ahead of major events.",
-            "source": "BusinessLine",
-            "published_at": "2026-12-21T12:58:31Z",
-            "url": "https://www.thehindubusinessline.com/markets/psu-banks-sink-4-as-markets-fall/article71841038.ece",
-            "sentiment_score": -0.1206,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Dollar falls as market awaits inflation data, minutes later this week",
-            "description": "Dec 21 : The dollar nudged down on Monday, as gains in equity markets reduced its safe-haven appeal and traders prepared for the release of inflation data and central bank minutes later in the week ahead of the Christmas holiday break.The euro was up 0.4 per …",
-            "source": "CNA",
-            "published_at": "2026-12-21T12:53:31Z",
-            "url": "https://www.channelnewsasia.com/business/dollar-falls-market-awaits-inflation-data-minutes-later-week-6728596",
-            "sentiment_score": 0.2696,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Five Market Events to Watch This Week: Nasdaq-100 Rebalancing, US Inflation and Asian Monetary Policy",
-            "description": "Technology stocks advanced at the start of a shortened trading week, reflecting renewed investor interest in artificial intelligence-related companies ahead of the Christmas holiday on Friday.\nTrading volumes may decline as the holiday approaches, with invest…",
-            "source": "Biztoc.com",
-            "published_at": "2026-12-21T12:31:55Z",
-            "url": "https://biztoc.com/x/47578020653af704",
-            "sentiment_score": 0.2566,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Gold, silver price outlook: US inflation data and Fed signals to drive bullion prices next week; key factors to watch",
-            "description": "Gold and silver prices may remain volatile next week as US inflation data, Federal Reserve signals, dollar movements and geopolitical tensions influence bullion markets. Thin holiday trading could amplify price swings ahead of Christmas.",
-            "source": "Livemint",
-            "published_at": "2026-12-21T11:36:50Z",
-            "url": "https://www.livemint.com/money/personal-finance/gold-silver-price-outlook-us-inflation-data-and-fed-signals-to-drive-bullion-prices-next-week-key-factors-to-watch-11797852134641.html",
-            "sentiment_score": 0.0,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "The three hurdles holding back stocks are gone, says Morgan Stanley. Here’s where to put your money next",
-            "description": "The bond market has worked out before the Federal Reserve that it’s probably tightened enough already. The lag between yields topping and stocks bottoming is exactly the same as 2018, Morgan Stanley says.",
-            "source": "Biztoc.com",
-            "published_at": "2026-12-21T11:29:56Z",
-            "url": "https://biztoc.com/x/113abcf34434285c",
-            "sentiment_score": -0.102,
-            "sentiment_label": "ลบเล็กน้อย"
           }
         ]
       },
-      "net_score": 0.0781,
+      "net_score": 0.0936,
       "bias": "ไม่มีความเอียงชัดเจนจากข่าว (สัญญาณอ่อน/เป็นกลาง)",
       "signal_risk_evaluation": {
         "confidence_level": "ต่ำ",
@@ -452,11 +462,11 @@
       "price_now": 1.07055,
       "ma_signal": "ขาขึ้น (เส้นเร็วอยู่เหนือเส้นช้า)",
       "ma_crossed_this_bar": false,
-      "rsi_value": 52.9,
-      "rsi_signal": "โซนกลาง (RSI=52.9)",
+      "rsi_value": 52.6,
+      "rsi_signal": "โซนกลาง (RSI=52.6)",
       "macd_signal": "โมเมนตัมขาขึ้น (MACD เหนือ signal)",
-      "atr_value": 0.001,
-      "suggested_sl_distance": 0.0015,
+      "atr_value": 0.00087,
+      "suggested_sl_distance": 0.00131,
       "bb_signal": "ราคาอยู่ในกรอบปกติ",
       "technical_vote": 2,
       "technical_bias": "แนวโน้มขาขึ้น (BULLISH)",
@@ -468,9 +478,9 @@
       "pair": "EURUSD",
       "action": "WAIT",
       "confidence": "-",
-      "reason": "เทรนด์ขาขึ้น (MA และ MACD เห็นตรงกัน) แต่ราคายังไม่ย่อ (RSI=52.9) — รอจังหวะเข้าที่ดีกว่า"
+      "reason": "เทรนด์ขาขึ้น (MA และ MACD เห็นตรงกัน) แต่ราคายังไม่ย่อ (RSI=52.6) — รอจังหวะเข้าที่ดีกว่า"
     },
-    "generated_at": "2026-12-22T19:05:09.056155+00:00"
+    "generated_at": "2026-12-22T23:46:46.292074+00:00"
   },
   {
     "pair": "GBPUSD",
@@ -576,10 +586,140 @@
         ]
       },
       "quote_sentiment": {
-        "average_score": 0.004,
-        "label": "เป็นกลาง (Neutral)",
+        "average_score": -0.0694,
+        "label": "ลบเล็กน้อย",
         "article_count": 30,
         "scored_articles": [
+          {
+            "currency": "USD",
+            "title": "2027 Market Outlook: Why Stocks Could Keep Climbing",
+            "description": "In this episode of ETF Spotlight, I speak with Jay Hatfield, CIO of Infrastructure Capital, about the market outlook and investment opportunities for 2027.\nJay is bullish on stocks, with an S&P 500 target of 9,000 for next year but views the \"irrationally haw…",
+            "source": "Biztoc.com",
+            "published_at": "2026-12-21T23:06:41Z",
+            "url": "https://biztoc.com/x/60769c05e8e996be",
+            "sentiment_score": -0.1145,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "U.S. 10-Year Treasury Yield Crosses 5% Ahead of Inflation Data",
+            "description": "U.S. Treasury yields moved higher on Monday, with the 10-year note climbing back above 5% as markets awaited upcoming inflation data.",
+            "source": "Earthdailyrecord.com",
+            "published_at": "2026-12-21T22:34:27Z",
+            "url": "https://www.earthdailyrecord.com/business/us-10-year-treasury-yield-crosses-5-ahead-of-inflation-data-1790c8",
+            "sentiment_score": 0.195,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "New York Fed Says Workers Demand Record $90,016 Wages as Inflation Persists",
+            "description": "The lowest wage respondents would be willing to accept for a new job reached $90,016 in November, the highest level in the 12 years the Federal Reserve Bank of New York has been gathering this data. The New York Fed reported the data about this wage, dubbed t…",
+            "source": "Biztoc.com",
+            "published_at": "2026-12-21T22:20:12Z",
+            "url": "https://biztoc.com/x/7dbcb98bc17070d0",
+            "sentiment_score": -0.0588,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Bank of Japan's rate-hike push faces political test in 2027",
+            "description": "TOKYO, Dec 21 : Bank of Japan Governor Kazuo Ueda has vowed to keep raising interest rates, but a weakening economy and a looming board reshuffle could make it difficult to push through further hikes beyond next summer before political resistance mounts.Ueda …",
+            "source": "CNA",
+            "published_at": "2026-12-21T22:02:19Z",
+            "url": "https://www.channelnewsasia.com/business/bank-japans-rate-hike-push-faces-political-test-in-2027-6730751",
+            "sentiment_score": -0.2142,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Meet The Jekyll Island Insider Who Ran The Fed And Inflated America Into The Crash",
+            "description": "Meet The Jekyll Island Insider Who Ran The Fed And Inflated America Into The Crash\n\n Authored by George F. Smith via LewRockwell.com,\r\nWilson's Christmas Grift Of 1913\r\nWe think of thieves as conducting their work when no one is looking, such as breaking into…",
+            "source": "Zerohedge.com",
+            "published_at": "2026-12-21T22:00:00Z",
+            "url": "https://www.zerohedge.com/political/meet-jekyll-island-insider-who-ran-fed-and-inflated-america-crash",
+            "sentiment_score": -0.5219,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "What More Grads Are Doing Instead of Waiting for a Job Offer",
+            "description": "More new graduates are starting businesses, and testing an idea in six months doesn't mean giving up the job search.",
+            "source": "Entrepreneur",
+            "published_at": "2026-12-21T22:00:00Z",
+            "url": "https://www.entrepreneur.com/business-news/what-more-grads-are-doing-instead-of-waiting-for-a-job-offer",
+            "sentiment_score": -0.0775,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Australian Stock Market Today: ASX Futures Edge Up On Hawkish Fed Rate Expectations",
+            "description": "The Morning Bull - Australian Market Morning Update Tuesday, 22 Dec 2026\nAustralian shares are set for a mildly positive open, with sentiment anchored to the global rates story rather than local headlines. The key driver is a firm US equity session alongside …",
+            "source": "Biztoc.com",
+            "published_at": "2026-12-21T21:49:12Z",
+            "url": "https://biztoc.com/x/c0dc45c0d63bbb6c",
+            "sentiment_score": 0.2101,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
+            "description": "By Howard Schneider\nWASHINGTON, Dec 21 (Reuters) - With years of insight and massive technical expertise at their disposal, Federal Reserve officials' year-ahead interest rate projections are often close to the mark, with each December's outlook more often th…",
+            "source": "Biztoc.com",
+            "published_at": "2026-12-21T21:33:24Z",
+            "url": "https://biztoc.com/x/730cceb8ad556b1d",
+            "sentiment_score": -0.0696,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "New York Fed Says Workers Demand Record $90,016 Wages as Inflation Persists",
+            "description": "The lowest wage respondents would be willing to accept for a new job reached $90,016 in November, the highest level in the 12 years the Federal Reserve Bank of New York has been gathering this data. The New York Fed reported the data about this wage, dubbed t…",
+            "source": "pymnts.com",
+            "published_at": "2026-12-21T21:23:19Z",
+            "url": "https://www.pymnts.com/economy/2026/new-york-fed-says-workers-demand-record-90016-wages-as-inflation-persists/",
+            "sentiment_score": -0.0588,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+            "description": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+            "source": "Federalreserve.gov",
+            "published_at": "2026-12-21T21:00:00Z",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "Assassinations Are Back: Iranians Among Several Killed In US Strike On Iraq",
+            "description": "Assassinations Are Back: Iranians Among Several Killed In US Strike On Iraq\n\n The Iran war is stalled, stalemated, drifting, enduring, prolonging - or whatever label one might want to slap on it - but one thing is becoming clear: the US and Israel are increas…",
+            "source": "Zerohedge.com",
+            "published_at": "2026-12-21T20:20:00Z",
+            "url": "https://www.zerohedge.com/geopolitical/assassinations-are-back-iranians-among-several-killed-us-strike-iraq",
+            "sentiment_score": -0.7617,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Stripe-Owned Bridge Gets OCC Clearance to Launch Bank",
+            "description": "Stripe’s Bridge National Trust Bank received permission to begin operations, according to a Monday (Dec. 21) press release. Bridge is now a federally chartered national trust bank under the supervision of the Office of the Comptroller of the Currency, per the…",
+            "source": "pymnts.com",
+            "published_at": "2026-12-21T20:14:42Z",
+            "url": "https://www.pymnts.com/news/banking/2026/stripe-owned-bridge-gets-occ-clearance-launch-bank/",
+            "sentiment_score": 0.2295,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Democrats Want Banks to Give Customers Instant Funds Access",
+            "description": "Democratic lawmakers have reintroduced a bill designed to make consumer funds deposited in their bank accounts available for immediate withdrawal. Rep. Ayanna Pressley (D-Mass.) and Sen. Chris Van Hollen (D-Md.) on Friday (Dec. 18) resurrected the Payments Mo…",
+            "source": "pymnts.com",
+            "published_at": "2026-12-21T20:07:36Z",
+            "url": "https://www.pymnts.com/news/2026/democrats-want-banks-to-give-customers-instant-funds-access/",
+            "sentiment_score": 0.0618,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
           {
             "currency": "USD",
             "title": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
@@ -749,171 +889,41 @@
             "url": "https://www.cbsnews.com/news/savings-account-types-to-consider-2027/",
             "sentiment_score": 0.1321,
             "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Stock Market Today: Trump Demands Rate Cuts, but Fed Isn’t In the Mood",
-            "description": "Stock Market Today: Trump Demands Rate Cuts, but Fed Isn’t In the Mood\nS&P 500 futures pointed higher before Monday’s opening bell after President Donald Trump called for the Federal Reserve to cut interest rates by three percentage points. He made that deman…",
-            "source": "Biztoc.com",
-            "published_at": "2026-12-21T14:19:52Z",
-            "url": "https://biztoc.com/x/6fd42782e976171c",
-            "sentiment_score": -0.0501,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "2 Signals That Will Determine Whether PFF’s Income Holds Up in 2027",
-            "description": "2 Signals That Will Determine Whether PFF’s Income Holds Up in 2027\niShares Preferred and Income Securities ETF (NASDAQ:PFF) heads into 2027 down 6% year to date, even after a 2% gain last week.\nPFF had a difficult 2026 for one main reason. The Federal Reserv…",
-            "source": "Biztoc.com",
-            "published_at": "2026-12-21T14:19:50Z",
-            "url": "https://biztoc.com/x/4837c8d306d31d89",
-            "sentiment_score": 0.143,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "3 reasons debt relief is worth pursuing in 2027",
-            "description": "Not sure if a debt relief program is worth pursuing in 2027? Here are three reasons why it may be to consider now.",
-            "source": "CBS News",
-            "published_at": "2026-12-21T14:18:41Z",
-            "url": "https://www.cbsnews.com/news/reasons-debt-relief-worth-pursuing-2027/",
-            "sentiment_score": 0.2941,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Bitcoin Buy or Sell Now? Prices Slide Toward 2026 Lows as ETF Outflows Deepen and Investor Fear Grips Market",
-            "description": "Bitcoin has fallen nearly 49% in 2026 and is on track for a second consecutive losing year, as ETF outflows and extreme fear divide analysts over its next move.",
-            "source": "Ibtimes.com.au",
-            "published_at": "2026-12-21T14:13:24Z",
-            "url": "https://www.ibtimes.com.au/bitcoin-second-straight-year-losses-1881337",
-            "sentiment_score": -0.6753,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Show HN: I Am Alive, hacking the memory layer frontier models hold on you",
-            "description": "Article URL: https://i-am-alive.pages.dev/prologue\nComments URL: https://news.ycombinator.com/item?id=50990209\nPoints: 1\n# Comments: 0",
-            "source": "Pages.dev",
-            "published_at": "2026-12-21T13:20:19Z",
-            "url": "https://i-am-alive.pages.dev/prologue.html",
-            "sentiment_score": 0.2673,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Federal Reserve completes review of bank exposure to private credit",
-            "description": "The Federal Reserve of New York has wrapped up a months-long review of major banks’ exposure to private credit firms, according to people familiar with the investigation.\nIt’s unclear exactly what the Fed uncovered through visits with roughly 20 banks, includ…",
-            "source": "Biztoc.com",
-            "published_at": "2026-12-21T13:02:39Z",
-            "url": "https://biztoc.com/x/e3dab9a5c6c66c52",
-            "sentiment_score": 0.3132,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Futures Extend AI Rebound As Google's Gemini Helium Wows, Anthropic Stumbles Into Nasdaq 100",
-            "description": "Futures Extend AI Rebound As Google's Gemini Helium Wows, Anthropic Stumbles Into Nasdaq 100\n\n US futures are higher as last week's violent AI rebound rolls into the holiday-shortened week, led by Alphabet after rave early reviews of Google's new Gemini Heliu…",
-            "source": "Zerohedge.com",
-            "published_at": "2026-12-21T13:00:21Z",
-            "url": "https://www.zerohedge.com/markets/futures-extend-ai-rebound-googles-gemini-helium-wows-anthropic-stumbles-nasdaq-100",
-            "sentiment_score": 0.3848,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "What Cotton’s Transitional Period Means for Pricing and Supply Next Year",
-            "description": "Jon Devine, chief economist at Cotton Incorporated, shares insights on what will influence cotton pricing and production heading into 2027.",
-            "source": "WWD",
-            "published_at": "2026-12-21T13:00:00Z",
-            "url": "https://wwd.com/sourcing-journal/industry-news/cotton-prices-supply-outlook-2027-jon-devine-cotton-incorporated-1239502853/",
-            "sentiment_score": 0.0888,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "PSU banks sink 4% as markets fall",
-            "description": "PSU bank shares tumble 4% as Bank of Maharashtra fraud, loan stress weigh on markets amid declining Sensex and Nifty ahead of major events.",
-            "source": "BusinessLine",
-            "published_at": "2026-12-21T12:58:31Z",
-            "url": "https://www.thehindubusinessline.com/markets/psu-banks-sink-4-as-markets-fall/article71841038.ece",
-            "sentiment_score": -0.1206,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Dollar falls as market awaits inflation data, minutes later this week",
-            "description": "Dec 21 : The dollar nudged down on Monday, as gains in equity markets reduced its safe-haven appeal and traders prepared for the release of inflation data and central bank minutes later in the week ahead of the Christmas holiday break.The euro was up 0.4 per …",
-            "source": "CNA",
-            "published_at": "2026-12-21T12:53:31Z",
-            "url": "https://www.channelnewsasia.com/business/dollar-falls-market-awaits-inflation-data-minutes-later-week-6728596",
-            "sentiment_score": 0.2696,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Five Market Events to Watch This Week: Nasdaq-100 Rebalancing, US Inflation and Asian Monetary Policy",
-            "description": "Technology stocks advanced at the start of a shortened trading week, reflecting renewed investor interest in artificial intelligence-related companies ahead of the Christmas holiday on Friday.\nTrading volumes may decline as the holiday approaches, with invest…",
-            "source": "Biztoc.com",
-            "published_at": "2026-12-21T12:31:55Z",
-            "url": "https://biztoc.com/x/47578020653af704",
-            "sentiment_score": 0.2566,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Gold, silver price outlook: US inflation data and Fed signals to drive bullion prices next week; key factors to watch",
-            "description": "Gold and silver prices may remain volatile next week as US inflation data, Federal Reserve signals, dollar movements and geopolitical tensions influence bullion markets. Thin holiday trading could amplify price swings ahead of Christmas.",
-            "source": "Livemint",
-            "published_at": "2026-12-21T11:36:50Z",
-            "url": "https://www.livemint.com/money/personal-finance/gold-silver-price-outlook-us-inflation-data-and-fed-signals-to-drive-bullion-prices-next-week-key-factors-to-watch-11797852134641.html",
-            "sentiment_score": 0.0,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "The three hurdles holding back stocks are gone, says Morgan Stanley. Here’s where to put your money next",
-            "description": "The bond market has worked out before the Federal Reserve that it’s probably tightened enough already. The lag between yields topping and stocks bottoming is exactly the same as 2018, Morgan Stanley says.",
-            "source": "Biztoc.com",
-            "published_at": "2026-12-21T11:29:56Z",
-            "url": "https://biztoc.com/x/113abcf34434285c",
-            "sentiment_score": -0.102,
-            "sentiment_label": "ลบเล็กน้อย"
           }
         ]
       },
-      "net_score": 0.1158,
-      "bias": "ไม่มีความเอียงชัดเจนจากข่าว (สัญญาณอ่อน/เป็นกลาง)",
+      "net_score": 0.1892,
+      "bias": "เอียงบวกต่อ GBP (มีแนวโน้มหนุนราคาขึ้น)",
       "signal_risk_evaluation": {
-        "confidence_level": "ต่ำ",
-        "reason": "คะแนน sentiment อ่อน ไม่ชัดเจนพอ",
+        "confidence_level": "ปานกลาง",
+        "reason": "มีความเอียงพอสมควร แต่ควรยืนยันด้วย technical analysis ร่วมด้วย",
         "warning": "คำเตือน: สัญญาณจากข่าวเพียงอย่างเดียวไม่ควรใช้ตัดสินใจเข้าเทรด ควรใช้ร่วมกับ technical analysis, risk management ที่เข้มงวด และไม่ควรถือเป็นคำแนะนำการลงทุน"
       }
     },
     "technical": {
       "pair": "GBPUSD",
-      "price_now": 1.27944,
-      "ma_signal": "ขาลง (เส้นเร็วอยู่ใต้เส้นช้า)",
+      "price_now": 1.27959,
+      "ma_signal": "ขาขึ้น (เส้นเร็วอยู่เหนือเส้นช้า)",
       "ma_crossed_this_bar": false,
-      "rsi_value": 57.3,
-      "rsi_signal": "โซนกลาง (RSI=57.3)",
+      "rsi_value": 57.4,
+      "rsi_signal": "โซนกลาง (RSI=57.4)",
       "macd_signal": "โมเมนตัมขาขึ้น (MACD เหนือ signal)",
-      "atr_value": 0.00123,
-      "suggested_sl_distance": 0.00184,
+      "atr_value": 0.00113,
+      "suggested_sl_distance": 0.00169,
       "bb_signal": "ราคาอยู่ในกรอบปกติ",
-      "technical_vote": 0,
-      "technical_bias": "ไม่ชัดเจน (NEUTRAL)",
-      "trend_direction": "none",
-      "trend_label": "ไม่มีเทรนด์ชัด (MA กับ MACD ขัดกัน)",
+      "technical_vote": 2,
+      "technical_bias": "แนวโน้มขาขึ้น (BULLISH)",
+      "trend_direction": "up",
+      "trend_label": "ขาขึ้น (MA และ MACD เห็นตรงกัน)",
       "entry_signal": 0
     },
     "combined_signal": {
       "pair": "GBPUSD",
       "action": "WAIT",
       "confidence": "-",
-      "reason": "ไม่มีเทรนด์ชัด (MA กับ MACD ขัดกัน) — ไม่เทรดตอนไม่มีเทรนด์"
+      "reason": "เทรนด์ขาขึ้น (MA และ MACD เห็นตรงกัน) แต่ราคายังไม่ย่อ (RSI=57.4) — รอจังหวะเข้าที่ดีกว่า"
     },
-    "generated_at": "2026-12-22T19:05:09.056155+00:00"
+    "generated_at": "2026-12-22T23:46:46.292074+00:00"
   },
   {
     "pair": "USDJPY",
@@ -922,10 +932,140 @@
       "base_currency": "USD",
       "quote_currency": "JPY",
       "base_sentiment": {
-        "average_score": 0.004,
-        "label": "เป็นกลาง (Neutral)",
+        "average_score": -0.0694,
+        "label": "ลบเล็กน้อย",
         "article_count": 30,
         "scored_articles": [
+          {
+            "currency": "USD",
+            "title": "2027 Market Outlook: Why Stocks Could Keep Climbing",
+            "description": "In this episode of ETF Spotlight, I speak with Jay Hatfield, CIO of Infrastructure Capital, about the market outlook and investment opportunities for 2027.\nJay is bullish on stocks, with an S&P 500 target of 9,000 for next year but views the \"irrationally haw…",
+            "source": "Biztoc.com",
+            "published_at": "2026-12-21T23:06:41Z",
+            "url": "https://biztoc.com/x/60769c05e8e996be",
+            "sentiment_score": -0.1145,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "U.S. 10-Year Treasury Yield Crosses 5% Ahead of Inflation Data",
+            "description": "U.S. Treasury yields moved higher on Monday, with the 10-year note climbing back above 5% as markets awaited upcoming inflation data.",
+            "source": "Earthdailyrecord.com",
+            "published_at": "2026-12-21T22:34:27Z",
+            "url": "https://www.earthdailyrecord.com/business/us-10-year-treasury-yield-crosses-5-ahead-of-inflation-data-1790c8",
+            "sentiment_score": 0.195,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "New York Fed Says Workers Demand Record $90,016 Wages as Inflation Persists",
+            "description": "The lowest wage respondents would be willing to accept for a new job reached $90,016 in November, the highest level in the 12 years the Federal Reserve Bank of New York has been gathering this data. The New York Fed reported the data about this wage, dubbed t…",
+            "source": "Biztoc.com",
+            "published_at": "2026-12-21T22:20:12Z",
+            "url": "https://biztoc.com/x/7dbcb98bc17070d0",
+            "sentiment_score": -0.0588,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Bank of Japan's rate-hike push faces political test in 2027",
+            "description": "TOKYO, Dec 21 : Bank of Japan Governor Kazuo Ueda has vowed to keep raising interest rates, but a weakening economy and a looming board reshuffle could make it difficult to push through further hikes beyond next summer before political resistance mounts.Ueda …",
+            "source": "CNA",
+            "published_at": "2026-12-21T22:02:19Z",
+            "url": "https://www.channelnewsasia.com/business/bank-japans-rate-hike-push-faces-political-test-in-2027-6730751",
+            "sentiment_score": -0.2142,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Meet The Jekyll Island Insider Who Ran The Fed And Inflated America Into The Crash",
+            "description": "Meet The Jekyll Island Insider Who Ran The Fed And Inflated America Into The Crash\n\n Authored by George F. Smith via LewRockwell.com,\r\nWilson's Christmas Grift Of 1913\r\nWe think of thieves as conducting their work when no one is looking, such as breaking into…",
+            "source": "Zerohedge.com",
+            "published_at": "2026-12-21T22:00:00Z",
+            "url": "https://www.zerohedge.com/political/meet-jekyll-island-insider-who-ran-fed-and-inflated-america-crash",
+            "sentiment_score": -0.5219,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "What More Grads Are Doing Instead of Waiting for a Job Offer",
+            "description": "More new graduates are starting businesses, and testing an idea in six months doesn't mean giving up the job search.",
+            "source": "Entrepreneur",
+            "published_at": "2026-12-21T22:00:00Z",
+            "url": "https://www.entrepreneur.com/business-news/what-more-grads-are-doing-instead-of-waiting-for-a-job-offer",
+            "sentiment_score": -0.0775,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Australian Stock Market Today: ASX Futures Edge Up On Hawkish Fed Rate Expectations",
+            "description": "The Morning Bull - Australian Market Morning Update Tuesday, 22 Dec 2026\nAustralian shares are set for a mildly positive open, with sentiment anchored to the global rates story rather than local headlines. The key driver is a firm US equity session alongside …",
+            "source": "Biztoc.com",
+            "published_at": "2026-12-21T21:49:12Z",
+            "url": "https://biztoc.com/x/c0dc45c0d63bbb6c",
+            "sentiment_score": 0.2101,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
+            "description": "By Howard Schneider\nWASHINGTON, Dec 21 (Reuters) - With years of insight and massive technical expertise at their disposal, Federal Reserve officials' year-ahead interest rate projections are often close to the mark, with each December's outlook more often th…",
+            "source": "Biztoc.com",
+            "published_at": "2026-12-21T21:33:24Z",
+            "url": "https://biztoc.com/x/730cceb8ad556b1d",
+            "sentiment_score": -0.0696,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "New York Fed Says Workers Demand Record $90,016 Wages as Inflation Persists",
+            "description": "The lowest wage respondents would be willing to accept for a new job reached $90,016 in November, the highest level in the 12 years the Federal Reserve Bank of New York has been gathering this data. The New York Fed reported the data about this wage, dubbed t…",
+            "source": "pymnts.com",
+            "published_at": "2026-12-21T21:23:19Z",
+            "url": "https://www.pymnts.com/economy/2026/new-york-fed-says-workers-demand-record-90016-wages-as-inflation-persists/",
+            "sentiment_score": -0.0588,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+            "description": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+            "source": "Federalreserve.gov",
+            "published_at": "2026-12-21T21:00:00Z",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "Assassinations Are Back: Iranians Among Several Killed In US Strike On Iraq",
+            "description": "Assassinations Are Back: Iranians Among Several Killed In US Strike On Iraq\n\n The Iran war is stalled, stalemated, drifting, enduring, prolonging - or whatever label one might want to slap on it - but one thing is becoming clear: the US and Israel are increas…",
+            "source": "Zerohedge.com",
+            "published_at": "2026-12-21T20:20:00Z",
+            "url": "https://www.zerohedge.com/geopolitical/assassinations-are-back-iranians-among-several-killed-us-strike-iraq",
+            "sentiment_score": -0.7617,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Stripe-Owned Bridge Gets OCC Clearance to Launch Bank",
+            "description": "Stripe’s Bridge National Trust Bank received permission to begin operations, according to a Monday (Dec. 21) press release. Bridge is now a federally chartered national trust bank under the supervision of the Office of the Comptroller of the Currency, per the…",
+            "source": "pymnts.com",
+            "published_at": "2026-12-21T20:14:42Z",
+            "url": "https://www.pymnts.com/news/banking/2026/stripe-owned-bridge-gets-occ-clearance-launch-bank/",
+            "sentiment_score": 0.2295,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Democrats Want Banks to Give Customers Instant Funds Access",
+            "description": "Democratic lawmakers have reintroduced a bill designed to make consumer funds deposited in their bank accounts available for immediate withdrawal. Rep. Ayanna Pressley (D-Mass.) and Sen. Chris Van Hollen (D-Md.) on Friday (Dec. 18) resurrected the Payments Mo…",
+            "source": "pymnts.com",
+            "published_at": "2026-12-21T20:07:36Z",
+            "url": "https://www.pymnts.com/news/2026/democrats-want-banks-to-give-customers-instant-funds-access/",
+            "sentiment_score": 0.0618,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
           {
             "currency": "USD",
             "title": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
@@ -1095,144 +1235,24 @@
             "url": "https://www.cbsnews.com/news/savings-account-types-to-consider-2027/",
             "sentiment_score": 0.1321,
             "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Stock Market Today: Trump Demands Rate Cuts, but Fed Isn’t In the Mood",
-            "description": "Stock Market Today: Trump Demands Rate Cuts, but Fed Isn’t In the Mood\nS&P 500 futures pointed higher before Monday’s opening bell after President Donald Trump called for the Federal Reserve to cut interest rates by three percentage points. He made that deman…",
-            "source": "Biztoc.com",
-            "published_at": "2026-12-21T14:19:52Z",
-            "url": "https://biztoc.com/x/6fd42782e976171c",
-            "sentiment_score": -0.0501,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "2 Signals That Will Determine Whether PFF’s Income Holds Up in 2027",
-            "description": "2 Signals That Will Determine Whether PFF’s Income Holds Up in 2027\niShares Preferred and Income Securities ETF (NASDAQ:PFF) heads into 2027 down 6% year to date, even after a 2% gain last week.\nPFF had a difficult 2026 for one main reason. The Federal Reserv…",
-            "source": "Biztoc.com",
-            "published_at": "2026-12-21T14:19:50Z",
-            "url": "https://biztoc.com/x/4837c8d306d31d89",
-            "sentiment_score": 0.143,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "3 reasons debt relief is worth pursuing in 2027",
-            "description": "Not sure if a debt relief program is worth pursuing in 2027? Here are three reasons why it may be to consider now.",
-            "source": "CBS News",
-            "published_at": "2026-12-21T14:18:41Z",
-            "url": "https://www.cbsnews.com/news/reasons-debt-relief-worth-pursuing-2027/",
-            "sentiment_score": 0.2941,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Bitcoin Buy or Sell Now? Prices Slide Toward 2026 Lows as ETF Outflows Deepen and Investor Fear Grips Market",
-            "description": "Bitcoin has fallen nearly 49% in 2026 and is on track for a second consecutive losing year, as ETF outflows and extreme fear divide analysts over its next move.",
-            "source": "Ibtimes.com.au",
-            "published_at": "2026-12-21T14:13:24Z",
-            "url": "https://www.ibtimes.com.au/bitcoin-second-straight-year-losses-1881337",
-            "sentiment_score": -0.6753,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Show HN: I Am Alive, hacking the memory layer frontier models hold on you",
-            "description": "Article URL: https://i-am-alive.pages.dev/prologue\nComments URL: https://news.ycombinator.com/item?id=50990209\nPoints: 1\n# Comments: 0",
-            "source": "Pages.dev",
-            "published_at": "2026-12-21T13:20:19Z",
-            "url": "https://i-am-alive.pages.dev/prologue.html",
-            "sentiment_score": 0.2673,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Federal Reserve completes review of bank exposure to private credit",
-            "description": "The Federal Reserve of New York has wrapped up a months-long review of major banks’ exposure to private credit firms, according to people familiar with the investigation.\nIt’s unclear exactly what the Fed uncovered through visits with roughly 20 banks, includ…",
-            "source": "Biztoc.com",
-            "published_at": "2026-12-21T13:02:39Z",
-            "url": "https://biztoc.com/x/e3dab9a5c6c66c52",
-            "sentiment_score": 0.3132,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Futures Extend AI Rebound As Google's Gemini Helium Wows, Anthropic Stumbles Into Nasdaq 100",
-            "description": "Futures Extend AI Rebound As Google's Gemini Helium Wows, Anthropic Stumbles Into Nasdaq 100\n\n US futures are higher as last week's violent AI rebound rolls into the holiday-shortened week, led by Alphabet after rave early reviews of Google's new Gemini Heliu…",
-            "source": "Zerohedge.com",
-            "published_at": "2026-12-21T13:00:21Z",
-            "url": "https://www.zerohedge.com/markets/futures-extend-ai-rebound-googles-gemini-helium-wows-anthropic-stumbles-nasdaq-100",
-            "sentiment_score": 0.3848,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "What Cotton’s Transitional Period Means for Pricing and Supply Next Year",
-            "description": "Jon Devine, chief economist at Cotton Incorporated, shares insights on what will influence cotton pricing and production heading into 2027.",
-            "source": "WWD",
-            "published_at": "2026-12-21T13:00:00Z",
-            "url": "https://wwd.com/sourcing-journal/industry-news/cotton-prices-supply-outlook-2027-jon-devine-cotton-incorporated-1239502853/",
-            "sentiment_score": 0.0888,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "PSU banks sink 4% as markets fall",
-            "description": "PSU bank shares tumble 4% as Bank of Maharashtra fraud, loan stress weigh on markets amid declining Sensex and Nifty ahead of major events.",
-            "source": "BusinessLine",
-            "published_at": "2026-12-21T12:58:31Z",
-            "url": "https://www.thehindubusinessline.com/markets/psu-banks-sink-4-as-markets-fall/article71841038.ece",
-            "sentiment_score": -0.1206,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Dollar falls as market awaits inflation data, minutes later this week",
-            "description": "Dec 21 : The dollar nudged down on Monday, as gains in equity markets reduced its safe-haven appeal and traders prepared for the release of inflation data and central bank minutes later in the week ahead of the Christmas holiday break.The euro was up 0.4 per …",
-            "source": "CNA",
-            "published_at": "2026-12-21T12:53:31Z",
-            "url": "https://www.channelnewsasia.com/business/dollar-falls-market-awaits-inflation-data-minutes-later-week-6728596",
-            "sentiment_score": 0.2696,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Five Market Events to Watch This Week: Nasdaq-100 Rebalancing, US Inflation and Asian Monetary Policy",
-            "description": "Technology stocks advanced at the start of a shortened trading week, reflecting renewed investor interest in artificial intelligence-related companies ahead of the Christmas holiday on Friday.\nTrading volumes may decline as the holiday approaches, with invest…",
-            "source": "Biztoc.com",
-            "published_at": "2026-12-21T12:31:55Z",
-            "url": "https://biztoc.com/x/47578020653af704",
-            "sentiment_score": 0.2566,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Gold, silver price outlook: US inflation data and Fed signals to drive bullion prices next week; key factors to watch",
-            "description": "Gold and silver prices may remain volatile next week as US inflation data, Federal Reserve signals, dollar movements and geopolitical tensions influence bullion markets. Thin holiday trading could amplify price swings ahead of Christmas.",
-            "source": "Livemint",
-            "published_at": "2026-12-21T11:36:50Z",
-            "url": "https://www.livemint.com/money/personal-finance/gold-silver-price-outlook-us-inflation-data-and-fed-signals-to-drive-bullion-prices-next-week-key-factors-to-watch-11797852134641.html",
-            "sentiment_score": 0.0,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "The three hurdles holding back stocks are gone, says Morgan Stanley. Here’s where to put your money next",
-            "description": "The bond market has worked out before the Federal Reserve that it’s probably tightened enough already. The lag between yields topping and stocks bottoming is exactly the same as 2018, Morgan Stanley says.",
-            "source": "Biztoc.com",
-            "published_at": "2026-12-21T11:29:56Z",
-            "url": "https://biztoc.com/x/113abcf34434285c",
-            "sentiment_score": -0.102,
-            "sentiment_label": "ลบเล็กน้อย"
           }
         ]
       },
       "quote_sentiment": {
-        "average_score": 0.2457,
+        "average_score": 0.2019,
         "label": "บวกเล็กน้อย",
-        "article_count": 19,
+        "article_count": 20,
         "scored_articles": [
+          {
+            "currency": "JPY",
+            "title": "Bank of Japan's rate-hike push faces political test in 2027",
+            "description": "TOKYO, Dec 21 : Bank of Japan Governor Kazuo Ueda has vowed to keep raising interest rates, but a weakening economy and a looming board reshuffle could make it difficult to push through further hikes beyond next summer before political resistance mounts.Ueda …",
+            "source": "CNA",
+            "published_at": "2026-12-21T22:02:19Z",
+            "url": "https://www.channelnewsasia.com/business/bank-japans-rate-hike-push-faces-political-test-in-2027-6730751",
+            "sentiment_score": -0.2142,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
           {
             "currency": "JPY",
             "title": "Gold ETFs register positive inflows for the second week in a row",
@@ -1425,7 +1445,7 @@
           }
         ]
       },
-      "net_score": -0.2417,
+      "net_score": -0.2713,
       "bias": "เอียงลบต่อ USD (มีแนวโน้มกดราคาลง)",
       "signal_risk_evaluation": {
         "confidence_level": "ปานกลาง",
@@ -1435,14 +1455,14 @@
     },
     "technical": {
       "pair": "USDJPY",
-      "price_now": 161.681,
+      "price_now": 161.62601,
       "ma_signal": "ขาลง (เส้นเร็วอยู่ใต้เส้นช้า)",
       "ma_crossed_this_bar": false,
-      "rsi_value": 54.3,
-      "rsi_signal": "โซนกลาง (RSI=54.3)",
+      "rsi_value": 49.2,
+      "rsi_signal": "โซนกลาง (RSI=49.2)",
       "macd_signal": "โมเมนตัมขาขึ้น (MACD เหนือ signal)",
-      "atr_value": 0.11464,
-      "suggested_sl_distance": 0.17197,
+      "atr_value": 0.10384,
+      "suggested_sl_distance": 0.15576,
       "bb_signal": "ราคาอยู่ในกรอบปกติ",
       "technical_vote": 0,
       "technical_bias": "ไม่ชัดเจน (NEUTRAL)",
@@ -1456,7 +1476,7 @@
       "confidence": "-",
       "reason": "ไม่มีเทรนด์ชัด (MA กับ MACD ขัดกัน) — ไม่เทรดตอนไม่มีเทรนด์"
     },
-    "generated_at": "2026-12-22T19:05:09.056155+00:00"
+    "generated_at": "2026-12-22T23:46:46.292074+00:00"
   },
   {
     "pair": "AUDUSD",
@@ -1492,10 +1512,140 @@
         ]
       },
       "quote_sentiment": {
-        "average_score": 0.004,
-        "label": "เป็นกลาง (Neutral)",
+        "average_score": -0.0694,
+        "label": "ลบเล็กน้อย",
         "article_count": 30,
         "scored_articles": [
+          {
+            "currency": "USD",
+            "title": "2027 Market Outlook: Why Stocks Could Keep Climbing",
+            "description": "In this episode of ETF Spotlight, I speak with Jay Hatfield, CIO of Infrastructure Capital, about the market outlook and investment opportunities for 2027.\nJay is bullish on stocks, with an S&P 500 target of 9,000 for next year but views the \"irrationally haw…",
+            "source": "Biztoc.com",
+            "published_at": "2026-12-21T23:06:41Z",
+            "url": "https://biztoc.com/x/60769c05e8e996be",
+            "sentiment_score": -0.1145,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "U.S. 10-Year Treasury Yield Crosses 5% Ahead of Inflation Data",
+            "description": "U.S. Treasury yields moved higher on Monday, with the 10-year note climbing back above 5% as markets awaited upcoming inflation data.",
+            "source": "Earthdailyrecord.com",
+            "published_at": "2026-12-21T22:34:27Z",
+            "url": "https://www.earthdailyrecord.com/business/us-10-year-treasury-yield-crosses-5-ahead-of-inflation-data-1790c8",
+            "sentiment_score": 0.195,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "New York Fed Says Workers Demand Record $90,016 Wages as Inflation Persists",
+            "description": "The lowest wage respondents would be willing to accept for a new job reached $90,016 in November, the highest level in the 12 years the Federal Reserve Bank of New York has been gathering this data. The New York Fed reported the data about this wage, dubbed t…",
+            "source": "Biztoc.com",
+            "published_at": "2026-12-21T22:20:12Z",
+            "url": "https://biztoc.com/x/7dbcb98bc17070d0",
+            "sentiment_score": -0.0588,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Bank of Japan's rate-hike push faces political test in 2027",
+            "description": "TOKYO, Dec 21 : Bank of Japan Governor Kazuo Ueda has vowed to keep raising interest rates, but a weakening economy and a looming board reshuffle could make it difficult to push through further hikes beyond next summer before political resistance mounts.Ueda …",
+            "source": "CNA",
+            "published_at": "2026-12-21T22:02:19Z",
+            "url": "https://www.channelnewsasia.com/business/bank-japans-rate-hike-push-faces-political-test-in-2027-6730751",
+            "sentiment_score": -0.2142,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Meet The Jekyll Island Insider Who Ran The Fed And Inflated America Into The Crash",
+            "description": "Meet The Jekyll Island Insider Who Ran The Fed And Inflated America Into The Crash\n\n Authored by George F. Smith via LewRockwell.com,\r\nWilson's Christmas Grift Of 1913\r\nWe think of thieves as conducting their work when no one is looking, such as breaking into…",
+            "source": "Zerohedge.com",
+            "published_at": "2026-12-21T22:00:00Z",
+            "url": "https://www.zerohedge.com/political/meet-jekyll-island-insider-who-ran-fed-and-inflated-america-crash",
+            "sentiment_score": -0.5219,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "What More Grads Are Doing Instead of Waiting for a Job Offer",
+            "description": "More new graduates are starting businesses, and testing an idea in six months doesn't mean giving up the job search.",
+            "source": "Entrepreneur",
+            "published_at": "2026-12-21T22:00:00Z",
+            "url": "https://www.entrepreneur.com/business-news/what-more-grads-are-doing-instead-of-waiting-for-a-job-offer",
+            "sentiment_score": -0.0775,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Australian Stock Market Today: ASX Futures Edge Up On Hawkish Fed Rate Expectations",
+            "description": "The Morning Bull - Australian Market Morning Update Tuesday, 22 Dec 2026\nAustralian shares are set for a mildly positive open, with sentiment anchored to the global rates story rather than local headlines. The key driver is a firm US equity session alongside …",
+            "source": "Biztoc.com",
+            "published_at": "2026-12-21T21:49:12Z",
+            "url": "https://biztoc.com/x/c0dc45c0d63bbb6c",
+            "sentiment_score": 0.2101,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
+            "description": "By Howard Schneider\nWASHINGTON, Dec 21 (Reuters) - With years of insight and massive technical expertise at their disposal, Federal Reserve officials' year-ahead interest rate projections are often close to the mark, with each December's outlook more often th…",
+            "source": "Biztoc.com",
+            "published_at": "2026-12-21T21:33:24Z",
+            "url": "https://biztoc.com/x/730cceb8ad556b1d",
+            "sentiment_score": -0.0696,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "New York Fed Says Workers Demand Record $90,016 Wages as Inflation Persists",
+            "description": "The lowest wage respondents would be willing to accept for a new job reached $90,016 in November, the highest level in the 12 years the Federal Reserve Bank of New York has been gathering this data. The New York Fed reported the data about this wage, dubbed t…",
+            "source": "pymnts.com",
+            "published_at": "2026-12-21T21:23:19Z",
+            "url": "https://www.pymnts.com/economy/2026/new-york-fed-says-workers-demand-record-90016-wages-as-inflation-persists/",
+            "sentiment_score": -0.0588,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+            "description": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+            "source": "Federalreserve.gov",
+            "published_at": "2026-12-21T21:00:00Z",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "Assassinations Are Back: Iranians Among Several Killed In US Strike On Iraq",
+            "description": "Assassinations Are Back: Iranians Among Several Killed In US Strike On Iraq\n\n The Iran war is stalled, stalemated, drifting, enduring, prolonging - or whatever label one might want to slap on it - but one thing is becoming clear: the US and Israel are increas…",
+            "source": "Zerohedge.com",
+            "published_at": "2026-12-21T20:20:00Z",
+            "url": "https://www.zerohedge.com/geopolitical/assassinations-are-back-iranians-among-several-killed-us-strike-iraq",
+            "sentiment_score": -0.7617,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Stripe-Owned Bridge Gets OCC Clearance to Launch Bank",
+            "description": "Stripe’s Bridge National Trust Bank received permission to begin operations, according to a Monday (Dec. 21) press release. Bridge is now a federally chartered national trust bank under the supervision of the Office of the Comptroller of the Currency, per the…",
+            "source": "pymnts.com",
+            "published_at": "2026-12-21T20:14:42Z",
+            "url": "https://www.pymnts.com/news/banking/2026/stripe-owned-bridge-gets-occ-clearance-launch-bank/",
+            "sentiment_score": 0.2295,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Democrats Want Banks to Give Customers Instant Funds Access",
+            "description": "Democratic lawmakers have reintroduced a bill designed to make consumer funds deposited in their bank accounts available for immediate withdrawal. Rep. Ayanna Pressley (D-Mass.) and Sen. Chris Van Hollen (D-Md.) on Friday (Dec. 18) resurrected the Payments Mo…",
+            "source": "pymnts.com",
+            "published_at": "2026-12-21T20:07:36Z",
+            "url": "https://www.pymnts.com/news/2026/democrats-want-banks-to-give-customers-instant-funds-access/",
+            "sentiment_score": 0.0618,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
           {
             "currency": "USD",
             "title": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
@@ -1665,140 +1815,10 @@
             "url": "https://www.cbsnews.com/news/savings-account-types-to-consider-2027/",
             "sentiment_score": 0.1321,
             "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Stock Market Today: Trump Demands Rate Cuts, but Fed Isn’t In the Mood",
-            "description": "Stock Market Today: Trump Demands Rate Cuts, but Fed Isn’t In the Mood\nS&P 500 futures pointed higher before Monday’s opening bell after President Donald Trump called for the Federal Reserve to cut interest rates by three percentage points. He made that deman…",
-            "source": "Biztoc.com",
-            "published_at": "2026-12-21T14:19:52Z",
-            "url": "https://biztoc.com/x/6fd42782e976171c",
-            "sentiment_score": -0.0501,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "2 Signals That Will Determine Whether PFF’s Income Holds Up in 2027",
-            "description": "2 Signals That Will Determine Whether PFF’s Income Holds Up in 2027\niShares Preferred and Income Securities ETF (NASDAQ:PFF) heads into 2027 down 6% year to date, even after a 2% gain last week.\nPFF had a difficult 2026 for one main reason. The Federal Reserv…",
-            "source": "Biztoc.com",
-            "published_at": "2026-12-21T14:19:50Z",
-            "url": "https://biztoc.com/x/4837c8d306d31d89",
-            "sentiment_score": 0.143,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "3 reasons debt relief is worth pursuing in 2027",
-            "description": "Not sure if a debt relief program is worth pursuing in 2027? Here are three reasons why it may be to consider now.",
-            "source": "CBS News",
-            "published_at": "2026-12-21T14:18:41Z",
-            "url": "https://www.cbsnews.com/news/reasons-debt-relief-worth-pursuing-2027/",
-            "sentiment_score": 0.2941,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Bitcoin Buy or Sell Now? Prices Slide Toward 2026 Lows as ETF Outflows Deepen and Investor Fear Grips Market",
-            "description": "Bitcoin has fallen nearly 49% in 2026 and is on track for a second consecutive losing year, as ETF outflows and extreme fear divide analysts over its next move.",
-            "source": "Ibtimes.com.au",
-            "published_at": "2026-12-21T14:13:24Z",
-            "url": "https://www.ibtimes.com.au/bitcoin-second-straight-year-losses-1881337",
-            "sentiment_score": -0.6753,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Show HN: I Am Alive, hacking the memory layer frontier models hold on you",
-            "description": "Article URL: https://i-am-alive.pages.dev/prologue\nComments URL: https://news.ycombinator.com/item?id=50990209\nPoints: 1\n# Comments: 0",
-            "source": "Pages.dev",
-            "published_at": "2026-12-21T13:20:19Z",
-            "url": "https://i-am-alive.pages.dev/prologue.html",
-            "sentiment_score": 0.2673,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Federal Reserve completes review of bank exposure to private credit",
-            "description": "The Federal Reserve of New York has wrapped up a months-long review of major banks’ exposure to private credit firms, according to people familiar with the investigation.\nIt’s unclear exactly what the Fed uncovered through visits with roughly 20 banks, includ…",
-            "source": "Biztoc.com",
-            "published_at": "2026-12-21T13:02:39Z",
-            "url": "https://biztoc.com/x/e3dab9a5c6c66c52",
-            "sentiment_score": 0.3132,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Futures Extend AI Rebound As Google's Gemini Helium Wows, Anthropic Stumbles Into Nasdaq 100",
-            "description": "Futures Extend AI Rebound As Google's Gemini Helium Wows, Anthropic Stumbles Into Nasdaq 100\n\n US futures are higher as last week's violent AI rebound rolls into the holiday-shortened week, led by Alphabet after rave early reviews of Google's new Gemini Heliu…",
-            "source": "Zerohedge.com",
-            "published_at": "2026-12-21T13:00:21Z",
-            "url": "https://www.zerohedge.com/markets/futures-extend-ai-rebound-googles-gemini-helium-wows-anthropic-stumbles-nasdaq-100",
-            "sentiment_score": 0.3848,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "What Cotton’s Transitional Period Means for Pricing and Supply Next Year",
-            "description": "Jon Devine, chief economist at Cotton Incorporated, shares insights on what will influence cotton pricing and production heading into 2027.",
-            "source": "WWD",
-            "published_at": "2026-12-21T13:00:00Z",
-            "url": "https://wwd.com/sourcing-journal/industry-news/cotton-prices-supply-outlook-2027-jon-devine-cotton-incorporated-1239502853/",
-            "sentiment_score": 0.0888,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "PSU banks sink 4% as markets fall",
-            "description": "PSU bank shares tumble 4% as Bank of Maharashtra fraud, loan stress weigh on markets amid declining Sensex and Nifty ahead of major events.",
-            "source": "BusinessLine",
-            "published_at": "2026-12-21T12:58:31Z",
-            "url": "https://www.thehindubusinessline.com/markets/psu-banks-sink-4-as-markets-fall/article71841038.ece",
-            "sentiment_score": -0.1206,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Dollar falls as market awaits inflation data, minutes later this week",
-            "description": "Dec 21 : The dollar nudged down on Monday, as gains in equity markets reduced its safe-haven appeal and traders prepared for the release of inflation data and central bank minutes later in the week ahead of the Christmas holiday break.The euro was up 0.4 per …",
-            "source": "CNA",
-            "published_at": "2026-12-21T12:53:31Z",
-            "url": "https://www.channelnewsasia.com/business/dollar-falls-market-awaits-inflation-data-minutes-later-week-6728596",
-            "sentiment_score": 0.2696,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Five Market Events to Watch This Week: Nasdaq-100 Rebalancing, US Inflation and Asian Monetary Policy",
-            "description": "Technology stocks advanced at the start of a shortened trading week, reflecting renewed investor interest in artificial intelligence-related companies ahead of the Christmas holiday on Friday.\nTrading volumes may decline as the holiday approaches, with invest…",
-            "source": "Biztoc.com",
-            "published_at": "2026-12-21T12:31:55Z",
-            "url": "https://biztoc.com/x/47578020653af704",
-            "sentiment_score": 0.2566,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Gold, silver price outlook: US inflation data and Fed signals to drive bullion prices next week; key factors to watch",
-            "description": "Gold and silver prices may remain volatile next week as US inflation data, Federal Reserve signals, dollar movements and geopolitical tensions influence bullion markets. Thin holiday trading could amplify price swings ahead of Christmas.",
-            "source": "Livemint",
-            "published_at": "2026-12-21T11:36:50Z",
-            "url": "https://www.livemint.com/money/personal-finance/gold-silver-price-outlook-us-inflation-data-and-fed-signals-to-drive-bullion-prices-next-week-key-factors-to-watch-11797852134641.html",
-            "sentiment_score": 0.0,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "The three hurdles holding back stocks are gone, says Morgan Stanley. Here’s where to put your money next",
-            "description": "The bond market has worked out before the Federal Reserve that it’s probably tightened enough already. The lag between yields topping and stocks bottoming is exactly the same as 2018, Morgan Stanley says.",
-            "source": "Biztoc.com",
-            "published_at": "2026-12-21T11:29:56Z",
-            "url": "https://biztoc.com/x/113abcf34434285c",
-            "sentiment_score": -0.102,
-            "sentiment_label": "ลบเล็กน้อย"
           }
         ]
       },
-      "net_score": -0.5932,
+      "net_score": -0.5198,
       "bias": "เอียงลบต่อ AUD (มีแนวโน้มกดราคาลง)",
       "signal_risk_evaluation": {
         "confidence_level": "สูง (เทียบกับสัญญาณข่าวอย่างเดียว)",
@@ -1808,28 +1828,28 @@
     },
     "technical": {
       "pair": "AUDUSD",
-      "price_now": 0.65049,
+      "price_now": 0.65075,
       "ma_signal": "ขาขึ้น (เส้นเร็วอยู่เหนือเส้นช้า)",
       "ma_crossed_this_bar": false,
-      "rsi_value": 63.1,
-      "rsi_signal": "โซนกลาง (RSI=63.1)",
-      "macd_signal": "โมเมนตัมขาขึ้น (MACD เหนือ signal)",
-      "atr_value": 0.00061,
-      "suggested_sl_distance": 0.00091,
+      "rsi_value": 62.9,
+      "rsi_signal": "โซนกลาง (RSI=62.9)",
+      "macd_signal": "โมเมนตัมขาลง (MACD ใต้ signal)",
+      "atr_value": 0.00056,
+      "suggested_sl_distance": 0.00084,
       "bb_signal": "ราคาอยู่ในกรอบปกติ",
-      "technical_vote": 2,
-      "technical_bias": "แนวโน้มขาขึ้น (BULLISH)",
-      "trend_direction": "up",
-      "trend_label": "ขาขึ้น (MA และ MACD เห็นตรงกัน)",
+      "technical_vote": 0,
+      "technical_bias": "ไม่ชัดเจน (NEUTRAL)",
+      "trend_direction": "none",
+      "trend_label": "ไม่มีเทรนด์ชัด (MA กับ MACD ขัดกัน)",
       "entry_signal": 0
     },
     "combined_signal": {
       "pair": "AUDUSD",
       "action": "WAIT",
       "confidence": "-",
-      "reason": "เทรนด์ขาขึ้น (MA และ MACD เห็นตรงกัน) แต่ราคายังไม่ย่อ (RSI=63.1) — รอจังหวะเข้าที่ดีกว่า"
+      "reason": "ไม่มีเทรนด์ชัด (MA กับ MACD ขัดกัน) — ไม่เทรดตอนไม่มีเทรนด์"
     },
-    "generated_at": "2026-12-22T19:05:09.056155+00:00"
+    "generated_at": "2026-12-22T23:46:46.292074+00:00"
   },
   {
     "pair": "XAUUSD",
@@ -1838,10 +1858,20 @@
       "base_currency": "XAU",
       "quote_currency": "USD",
       "base_sentiment": {
-        "average_score": -0.0005,
+        "average_score": 0.0055,
         "label": "เป็นกลาง (Neutral)",
-        "article_count": 16,
+        "article_count": 17,
         "scored_articles": [
+          {
+            "currency": "XAU",
+            "title": "5 things to watch on the ASX 200 on Tuesday",
+            "description": "Another positive session for Aussie investors is expected today.\nThe post 5 things to watch on the ASX 200 on Tuesday appeared first on The Motley Fool Australia.",
+            "source": "Motley Fool Australia",
+            "published_at": "2026-12-21T20:43:32Z",
+            "url": "https://www.fool.com.au/2026/12/22/5-things-to-watch-on-the-asx-200-on-tuesday-22-december-2026/",
+            "sentiment_score": 0.0534,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
           {
             "currency": "XAU",
             "title": "Today’s News in a Nutshell",
@@ -2005,10 +2035,140 @@
         ]
       },
       "quote_sentiment": {
-        "average_score": 0.004,
-        "label": "เป็นกลาง (Neutral)",
+        "average_score": -0.0694,
+        "label": "ลบเล็กน้อย",
         "article_count": 30,
         "scored_articles": [
+          {
+            "currency": "USD",
+            "title": "2027 Market Outlook: Why Stocks Could Keep Climbing",
+            "description": "In this episode of ETF Spotlight, I speak with Jay Hatfield, CIO of Infrastructure Capital, about the market outlook and investment opportunities for 2027.\nJay is bullish on stocks, with an S&P 500 target of 9,000 for next year but views the \"irrationally haw…",
+            "source": "Biztoc.com",
+            "published_at": "2026-12-21T23:06:41Z",
+            "url": "https://biztoc.com/x/60769c05e8e996be",
+            "sentiment_score": -0.1145,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "U.S. 10-Year Treasury Yield Crosses 5% Ahead of Inflation Data",
+            "description": "U.S. Treasury yields moved higher on Monday, with the 10-year note climbing back above 5% as markets awaited upcoming inflation data.",
+            "source": "Earthdailyrecord.com",
+            "published_at": "2026-12-21T22:34:27Z",
+            "url": "https://www.earthdailyrecord.com/business/us-10-year-treasury-yield-crosses-5-ahead-of-inflation-data-1790c8",
+            "sentiment_score": 0.195,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "New York Fed Says Workers Demand Record $90,016 Wages as Inflation Persists",
+            "description": "The lowest wage respondents would be willing to accept for a new job reached $90,016 in November, the highest level in the 12 years the Federal Reserve Bank of New York has been gathering this data. The New York Fed reported the data about this wage, dubbed t…",
+            "source": "Biztoc.com",
+            "published_at": "2026-12-21T22:20:12Z",
+            "url": "https://biztoc.com/x/7dbcb98bc17070d0",
+            "sentiment_score": -0.0588,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Bank of Japan's rate-hike push faces political test in 2027",
+            "description": "TOKYO, Dec 21 : Bank of Japan Governor Kazuo Ueda has vowed to keep raising interest rates, but a weakening economy and a looming board reshuffle could make it difficult to push through further hikes beyond next summer before political resistance mounts.Ueda …",
+            "source": "CNA",
+            "published_at": "2026-12-21T22:02:19Z",
+            "url": "https://www.channelnewsasia.com/business/bank-japans-rate-hike-push-faces-political-test-in-2027-6730751",
+            "sentiment_score": -0.2142,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Meet The Jekyll Island Insider Who Ran The Fed And Inflated America Into The Crash",
+            "description": "Meet The Jekyll Island Insider Who Ran The Fed And Inflated America Into The Crash\n\n Authored by George F. Smith via LewRockwell.com,\r\nWilson's Christmas Grift Of 1913\r\nWe think of thieves as conducting their work when no one is looking, such as breaking into…",
+            "source": "Zerohedge.com",
+            "published_at": "2026-12-21T22:00:00Z",
+            "url": "https://www.zerohedge.com/political/meet-jekyll-island-insider-who-ran-fed-and-inflated-america-crash",
+            "sentiment_score": -0.5219,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "What More Grads Are Doing Instead of Waiting for a Job Offer",
+            "description": "More new graduates are starting businesses, and testing an idea in six months doesn't mean giving up the job search.",
+            "source": "Entrepreneur",
+            "published_at": "2026-12-21T22:00:00Z",
+            "url": "https://www.entrepreneur.com/business-news/what-more-grads-are-doing-instead-of-waiting-for-a-job-offer",
+            "sentiment_score": -0.0775,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Australian Stock Market Today: ASX Futures Edge Up On Hawkish Fed Rate Expectations",
+            "description": "The Morning Bull - Australian Market Morning Update Tuesday, 22 Dec 2026\nAustralian shares are set for a mildly positive open, with sentiment anchored to the global rates story rather than local headlines. The key driver is a firm US equity session alongside …",
+            "source": "Biztoc.com",
+            "published_at": "2026-12-21T21:49:12Z",
+            "url": "https://biztoc.com/x/c0dc45c0d63bbb6c",
+            "sentiment_score": 0.2101,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
+            "description": "By Howard Schneider\nWASHINGTON, Dec 21 (Reuters) - With years of insight and massive technical expertise at their disposal, Federal Reserve officials' year-ahead interest rate projections are often close to the mark, with each December's outlook more often th…",
+            "source": "Biztoc.com",
+            "published_at": "2026-12-21T21:33:24Z",
+            "url": "https://biztoc.com/x/730cceb8ad556b1d",
+            "sentiment_score": -0.0696,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "New York Fed Says Workers Demand Record $90,016 Wages as Inflation Persists",
+            "description": "The lowest wage respondents would be willing to accept for a new job reached $90,016 in November, the highest level in the 12 years the Federal Reserve Bank of New York has been gathering this data. The New York Fed reported the data about this wage, dubbed t…",
+            "source": "pymnts.com",
+            "published_at": "2026-12-21T21:23:19Z",
+            "url": "https://www.pymnts.com/economy/2026/new-york-fed-says-workers-demand-record-90016-wages-as-inflation-persists/",
+            "sentiment_score": -0.0588,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+            "description": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+            "source": "Federalreserve.gov",
+            "published_at": "2026-12-21T21:00:00Z",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "Assassinations Are Back: Iranians Among Several Killed In US Strike On Iraq",
+            "description": "Assassinations Are Back: Iranians Among Several Killed In US Strike On Iraq\n\n The Iran war is stalled, stalemated, drifting, enduring, prolonging - or whatever label one might want to slap on it - but one thing is becoming clear: the US and Israel are increas…",
+            "source": "Zerohedge.com",
+            "published_at": "2026-12-21T20:20:00Z",
+            "url": "https://www.zerohedge.com/geopolitical/assassinations-are-back-iranians-among-several-killed-us-strike-iraq",
+            "sentiment_score": -0.7617,
+            "sentiment_label": "ลบชัดเจน (Bearish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Stripe-Owned Bridge Gets OCC Clearance to Launch Bank",
+            "description": "Stripe’s Bridge National Trust Bank received permission to begin operations, according to a Monday (Dec. 21) press release. Bridge is now a federally chartered national trust bank under the supervision of the Office of the Comptroller of the Currency, per the…",
+            "source": "pymnts.com",
+            "published_at": "2026-12-21T20:14:42Z",
+            "url": "https://www.pymnts.com/news/banking/2026/stripe-owned-bridge-gets-occ-clearance-launch-bank/",
+            "sentiment_score": 0.2295,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Democrats Want Banks to Give Customers Instant Funds Access",
+            "description": "Democratic lawmakers have reintroduced a bill designed to make consumer funds deposited in their bank accounts available for immediate withdrawal. Rep. Ayanna Pressley (D-Mass.) and Sen. Chris Van Hollen (D-Md.) on Friday (Dec. 18) resurrected the Payments Mo…",
+            "source": "pymnts.com",
+            "published_at": "2026-12-21T20:07:36Z",
+            "url": "https://www.pymnts.com/news/2026/democrats-want-banks-to-give-customers-instant-funds-access/",
+            "sentiment_score": 0.0618,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
           {
             "currency": "USD",
             "title": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
@@ -2178,140 +2338,10 @@
             "url": "https://www.cbsnews.com/news/savings-account-types-to-consider-2027/",
             "sentiment_score": 0.1321,
             "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Stock Market Today: Trump Demands Rate Cuts, but Fed Isn’t In the Mood",
-            "description": "Stock Market Today: Trump Demands Rate Cuts, but Fed Isn’t In the Mood\nS&P 500 futures pointed higher before Monday’s opening bell after President Donald Trump called for the Federal Reserve to cut interest rates by three percentage points. He made that deman…",
-            "source": "Biztoc.com",
-            "published_at": "2026-12-21T14:19:52Z",
-            "url": "https://biztoc.com/x/6fd42782e976171c",
-            "sentiment_score": -0.0501,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "2 Signals That Will Determine Whether PFF’s Income Holds Up in 2027",
-            "description": "2 Signals That Will Determine Whether PFF’s Income Holds Up in 2027\niShares Preferred and Income Securities ETF (NASDAQ:PFF) heads into 2027 down 6% year to date, even after a 2% gain last week.\nPFF had a difficult 2026 for one main reason. The Federal Reserv…",
-            "source": "Biztoc.com",
-            "published_at": "2026-12-21T14:19:50Z",
-            "url": "https://biztoc.com/x/4837c8d306d31d89",
-            "sentiment_score": 0.143,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "3 reasons debt relief is worth pursuing in 2027",
-            "description": "Not sure if a debt relief program is worth pursuing in 2027? Here are three reasons why it may be to consider now.",
-            "source": "CBS News",
-            "published_at": "2026-12-21T14:18:41Z",
-            "url": "https://www.cbsnews.com/news/reasons-debt-relief-worth-pursuing-2027/",
-            "sentiment_score": 0.2941,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Bitcoin Buy or Sell Now? Prices Slide Toward 2026 Lows as ETF Outflows Deepen and Investor Fear Grips Market",
-            "description": "Bitcoin has fallen nearly 49% in 2026 and is on track for a second consecutive losing year, as ETF outflows and extreme fear divide analysts over its next move.",
-            "source": "Ibtimes.com.au",
-            "published_at": "2026-12-21T14:13:24Z",
-            "url": "https://www.ibtimes.com.au/bitcoin-second-straight-year-losses-1881337",
-            "sentiment_score": -0.6753,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Show HN: I Am Alive, hacking the memory layer frontier models hold on you",
-            "description": "Article URL: https://i-am-alive.pages.dev/prologue\nComments URL: https://news.ycombinator.com/item?id=50990209\nPoints: 1\n# Comments: 0",
-            "source": "Pages.dev",
-            "published_at": "2026-12-21T13:20:19Z",
-            "url": "https://i-am-alive.pages.dev/prologue.html",
-            "sentiment_score": 0.2673,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Federal Reserve completes review of bank exposure to private credit",
-            "description": "The Federal Reserve of New York has wrapped up a months-long review of major banks’ exposure to private credit firms, according to people familiar with the investigation.\nIt’s unclear exactly what the Fed uncovered through visits with roughly 20 banks, includ…",
-            "source": "Biztoc.com",
-            "published_at": "2026-12-21T13:02:39Z",
-            "url": "https://biztoc.com/x/e3dab9a5c6c66c52",
-            "sentiment_score": 0.3132,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Futures Extend AI Rebound As Google's Gemini Helium Wows, Anthropic Stumbles Into Nasdaq 100",
-            "description": "Futures Extend AI Rebound As Google's Gemini Helium Wows, Anthropic Stumbles Into Nasdaq 100\n\n US futures are higher as last week's violent AI rebound rolls into the holiday-shortened week, led by Alphabet after rave early reviews of Google's new Gemini Heliu…",
-            "source": "Zerohedge.com",
-            "published_at": "2026-12-21T13:00:21Z",
-            "url": "https://www.zerohedge.com/markets/futures-extend-ai-rebound-googles-gemini-helium-wows-anthropic-stumbles-nasdaq-100",
-            "sentiment_score": 0.3848,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "What Cotton’s Transitional Period Means for Pricing and Supply Next Year",
-            "description": "Jon Devine, chief economist at Cotton Incorporated, shares insights on what will influence cotton pricing and production heading into 2027.",
-            "source": "WWD",
-            "published_at": "2026-12-21T13:00:00Z",
-            "url": "https://wwd.com/sourcing-journal/industry-news/cotton-prices-supply-outlook-2027-jon-devine-cotton-incorporated-1239502853/",
-            "sentiment_score": 0.0888,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "PSU banks sink 4% as markets fall",
-            "description": "PSU bank shares tumble 4% as Bank of Maharashtra fraud, loan stress weigh on markets amid declining Sensex and Nifty ahead of major events.",
-            "source": "BusinessLine",
-            "published_at": "2026-12-21T12:58:31Z",
-            "url": "https://www.thehindubusinessline.com/markets/psu-banks-sink-4-as-markets-fall/article71841038.ece",
-            "sentiment_score": -0.1206,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Dollar falls as market awaits inflation data, minutes later this week",
-            "description": "Dec 21 : The dollar nudged down on Monday, as gains in equity markets reduced its safe-haven appeal and traders prepared for the release of inflation data and central bank minutes later in the week ahead of the Christmas holiday break.The euro was up 0.4 per …",
-            "source": "CNA",
-            "published_at": "2026-12-21T12:53:31Z",
-            "url": "https://www.channelnewsasia.com/business/dollar-falls-market-awaits-inflation-data-minutes-later-week-6728596",
-            "sentiment_score": 0.2696,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Five Market Events to Watch This Week: Nasdaq-100 Rebalancing, US Inflation and Asian Monetary Policy",
-            "description": "Technology stocks advanced at the start of a shortened trading week, reflecting renewed investor interest in artificial intelligence-related companies ahead of the Christmas holiday on Friday.\nTrading volumes may decline as the holiday approaches, with invest…",
-            "source": "Biztoc.com",
-            "published_at": "2026-12-21T12:31:55Z",
-            "url": "https://biztoc.com/x/47578020653af704",
-            "sentiment_score": 0.2566,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Gold, silver price outlook: US inflation data and Fed signals to drive bullion prices next week; key factors to watch",
-            "description": "Gold and silver prices may remain volatile next week as US inflation data, Federal Reserve signals, dollar movements and geopolitical tensions influence bullion markets. Thin holiday trading could amplify price swings ahead of Christmas.",
-            "source": "Livemint",
-            "published_at": "2026-12-21T11:36:50Z",
-            "url": "https://www.livemint.com/money/personal-finance/gold-silver-price-outlook-us-inflation-data-and-fed-signals-to-drive-bullion-prices-next-week-key-factors-to-watch-11797852134641.html",
-            "sentiment_score": 0.0,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "The three hurdles holding back stocks are gone, says Morgan Stanley. Here’s where to put your money next",
-            "description": "The bond market has worked out before the Federal Reserve that it’s probably tightened enough already. The lag between yields topping and stocks bottoming is exactly the same as 2018, Morgan Stanley says.",
-            "source": "Biztoc.com",
-            "published_at": "2026-12-21T11:29:56Z",
-            "url": "https://biztoc.com/x/113abcf34434285c",
-            "sentiment_score": -0.102,
-            "sentiment_label": "ลบเล็กน้อย"
           }
         ]
       },
-      "net_score": -0.0045,
+      "net_score": 0.0749,
       "bias": "ไม่มีความเอียงชัดเจนจากข่าว (สัญญาณอ่อน/เป็นกลาง)",
       "signal_risk_evaluation": {
         "confidence_level": "ต่ำ",
@@ -2321,14 +2351,14 @@
     },
     "technical": {
       "pair": "XAUUSD",
-      "price_now": 3605.1001,
+      "price_now": 3618.1001,
       "ma_signal": "ขาลง (เส้นเร็วอยู่ใต้เส้นช้า)",
       "ma_crossed_this_bar": false,
-      "rsi_value": 41.2,
-      "rsi_signal": "โซนกลาง (RSI=41.2)",
+      "rsi_value": 48.5,
+      "rsi_signal": "โซนกลาง (RSI=48.5)",
       "macd_signal": "โมเมนตัมขาขึ้น (MACD เหนือ signal)",
-      "atr_value": 15.12296,
-      "suggested_sl_distance": 22.68445,
+      "atr_value": 13.24333,
+      "suggested_sl_distance": 19.865,
       "bb_signal": "ราคาอยู่ในกรอบปกติ",
       "technical_vote": 0,
       "technical_bias": "ไม่ชัดเจน (NEUTRAL)",
@@ -2342,6 +2372,6 @@
       "confidence": "-",
       "reason": "ไม่มีเทรนด์ชัด (MA กับ MACD ขัดกัน) — ไม่เทรดตอนไม่มีเทรนด์"
     },
-    "generated_at": "2026-12-22T19:05:09.056155+00:00"
+    "generated_at": "2026-12-22T23:46:46.292074+00:00"
   }
 ]
