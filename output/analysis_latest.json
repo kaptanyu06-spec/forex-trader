@@ -6,10 +6,20 @@
       "base_currency": "EUR",
       "quote_currency": "USD",
       "base_sentiment": {
-        "average_score": -0.1943,
+        "average_score": -0.1388,
         "label": "ลบเล็กน้อย",
-        "article_count": 5,
+        "article_count": 6,
         "scored_articles": [
+          {
+            "currency": "EUR",
+            "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+            "description": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+            "source": "Europa.eu",
+            "published_at": "2026-12-24T07:00:00Z",
+            "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
           {
             "currency": "EUR",
             "title": "Schnabel: ECB recognized inflation pressure too late",
@@ -63,10 +73,190 @@
         ]
       },
       "quote_sentiment": {
-        "average_score": 0.048,
-        "label": "เป็นกลาง (Neutral)",
+        "average_score": 0.1296,
+        "label": "บวกเล็กน้อย",
         "article_count": 30,
         "scored_articles": [
+          {
+            "currency": "USD",
+            "title": "U.S. inflation sticky, Washington-Beijing truce extended",
+            "description": "Investing.com - U.S. inflation remained stubbornly elevated in November, reinforcing expectations that the Federal Reserve will need to keep monetary policy restrictive even as consumer spending picked up ahead of the holiday shopping season.\nMeanwhile, OpenA…",
+            "source": "Biztoc.com",
+            "published_at": "2026-12-24T10:05:51Z",
+            "url": "https://biztoc.com/x/5ffc52128bfad37b",
+            "sentiment_score": 0.0232,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "A wave of homeowners are about to see their mortgage payments jump. Here’s why | CNN Business",
+            "description": "When Joshua Peng bought his home in 2020, he secured a mortgage rate below 3% — the kind of rate today’s homebuyers can only dream of.",
+            "source": "CNN",
+            "published_at": "2026-12-24T10:00:21Z",
+            "url": "https://www.cnn.com/2026/12/24/business/mortgage-rates-adjustable-risk",
+            "sentiment_score": 0.1716,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Fed may have less room for further rate hikes in 2027 as tighter financial conditions cool inflation: Morgan Stanley",
+            "description": "Morgan Stanley argues tighter financial conditions could limit Fed rate hikes in 2027, with balanced markets and potential double-digit stock returns.",
+            "source": "BusinessLine",
+            "published_at": "2026-12-24T09:54:10Z",
+            "url": "https://www.thehindubusinessline.com/money-and-banking/fed-may-have-less-room-for-further-rate-hikes-in-2027-as-tighter-financial-conditions-cool-inflation-morgan-stanley/article71852077.ece",
+            "sentiment_score": 0.1082,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Infosys shares fall over 2%, down for second consecutive session. What are analysts saying ahead of Q3?",
+            "description": "Infosys shares fell 2% on Thursday, extending losses to a second session amid concerns over weak IT spending and rising US rate hike expectations. Ahead of Q3 results, ICICI Securities and Motilal Oswal expect subdued revenue growth and margin pressure, while…",
+            "source": "Economictimes.com",
+            "published_at": "2026-12-24T09:23:29Z",
+            "url": "https://m.economictimes.com/markets/stocks/news/infosys-shares-fall-over-2-down-for-second-consecutive-session-what-are-analysts-saying-ahead-of-q3/articleshow/137009891.cms",
+            "sentiment_score": 0.1465,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+            "description": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
+            "source": "Cointelegraph",
+            "published_at": "2026-12-24T09:08:08Z",
+            "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce",
+            "sentiment_score": 0.2967,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Some retailers cut costs to avoid holiday price hikes that might turn off US shoppers",
+            "description": "U.S. retailers have had to more seriously weigh the risks of alienating shoppers with price increases this holiday shopping season",
+            "source": "Abcnews.com",
+            "published_at": "2026-12-24T08:38:59Z",
+            "url": "https://abcnews.com/Business/wireStory/retailers-cut-costs-avoid-holiday-price-hikes-turn-139162424",
+            "sentiment_score": -0.1047,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Ionic Wealth sees profits powering markets in 2027",
+            "description": "The firm’s bear and bull cases place the index at about 25,600 and 35,400, respectively and estimates the probability of a flat-to-negative year at about 22%",
+            "source": "BusinessLine",
+            "published_at": "2026-12-24T07:46:01Z",
+            "url": "https://www.thehindubusinessline.com/markets/ionic-wealth-sees-profits-powering-markets-in-2027/article71852004.ece",
+            "sentiment_score": 0.6108,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Stocks up on Christmas Eve on US-China trade deal",
+            "description": "Stocks climbed on Christmas Eve jumped on the extension of a US-China trade truce, while sticky US inflation and bets on interest rate hikes held the dollar on track for its sharpest annual rise in four years.",
+            "source": "RTE",
+            "published_at": "2026-12-24T07:17:01Z",
+            "url": "https://www.rte.ie/news/business/2026/1224/1603982-shares-christmas-eve/",
+            "sentiment_score": 0.1376,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Sensex crashes 745 pts intraday: What's withholding Santa rally on D-St?",
+            "description": "Sensex Crash: Hemang Gor, senior research analyst at Axis Direct, said the market bias is neutral-to-range-bound and \"sticky US inflation\" has capped conviction.",
+            "source": "Business Standard",
+            "published_at": "2026-12-24T07:13:46Z",
+            "url": "https://www.business-standard.com/markets/news/sensex-crashes-745-pts-intraday-nifty-below-25-300-what-s-withholding-santa-rally-on-d-st-126122400397_1.html",
+            "sentiment_score": -0.143,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Gold rate prediction on Christmas Eve: Yellow metal recovers; will prices rise further as year-end holidays approach?",
+            "description": "Gold recovered on Christmas Eve, with buyers near $3,600 as a weaker US dollar supported prices. Indian gold rates also rose, though bullion remained cheaper than the previous week.",
+            "source": "Livemint",
+            "published_at": "2026-12-24T05:40:18Z",
+            "url": "https://www.livemint.com/money/gold-rate-prediction-on-christmas-eve-yellow-metal-recovers-will-prices-rise-further-as-year-end-holidays-approach-11798090043750.html",
+            "sentiment_score": 0.2213,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Sensex slides over 650 pts, Nifty below 25,350. 5 factors weighing on D-St ahead of Christmas",
+            "description": "Indian stock indices dropped more than 0.8% on Thursday, as Sensex and Nifty fell below 82,300 and 25,350. Midcap and smallcap shares declined more modestly, though Airtel, Hindustan Unilever and technology stocks weakened. Auto, FMCG and IT shares slid, whil…",
+            "source": "Economictimes.com",
+            "published_at": "2026-12-24T05:25:11Z",
+            "url": "https://m.economictimes.com/markets/stocks/news/why-is-market-falling-today-sensex-slides-over-650-pts-nifty-below-25350-5-factors-weighing-on-d-st-ahead-of-christmas/articleshow/137003720.cms",
+            "sentiment_score": 0.4571,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "atlas-risk-guard added to PyPI",
+            "description": "Strategy-agnostic Fail-Closed local Pre-Trade Risk Gate, Freqtrade Mixin, and @atlas_guard decorator (zero dependencies)",
+            "source": "Pypi.org",
+            "published_at": "2026-12-24T05:14:10Z",
+            "url": "https://pypi.org/project/atlas-risk-guard/",
+            "sentiment_score": -0.082,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "State Stablecoin Regulation Gets a 12-Month Bridge in Treasury’s GENIUS Act Rule",
+            "description": "The U.S. Department of the Treasury published a final rule on stablecoin regulation on December 23, 2026, settling how states can keep supervising their own payment stablecoin issuers under the GENIUS Act. The rule sets out the principles for deciding whether…",
+            "source": "Dcforecasts.com",
+            "published_at": "2026-12-24T04:44:57Z",
+            "url": "https://www.dcforecasts.com/regulation/state-stablecoin-regulation-genius-act-12-month-safe-harbor/",
+            "sentiment_score": 0.0607,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "omni-search-mcp added to PyPI",
+            "description": "FastMCP-based server that provides comprehensive web search functionality for LLM clients through the Model Context Protocol",
+            "source": "Pypi.org",
+            "published_at": "2026-12-24T04:18:03Z",
+            "url": "https://pypi.org/project/omni-search-mcp/",
+            "sentiment_score": 0.075,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Sensex falls 248 points, Nifty slips below 25,450 ahead of Christmas",
+            "description": "Sensex was at 82,717.77, down 247.56 points, or 0.30%; Nifty was at 25,421.20, down 104.80 points, or 0.41%",
+            "source": "BusinessLine",
+            "published_at": "2026-12-24T04:14:22Z",
+            "url": "https://www.thehindubusinessline.com/markets/sensex-falls-248-points-nifty-slips-below-25450-ahead-of-christmas/article71851460.ece",
+            "sentiment_score": 0.4019,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Sensex falls over 200 pts; Nifty slips below 25,500 as Christmas cheer fails to lift D-St. What lies ahead?",
+            "description": "Indian markets fell Thursday as subdued holiday trading pushed the Sensex down over 400 points and the Nifty lower by 137. Small-cap shares advanced, while mid-caps declined. IndiGo and UltraTech Cement gained, but Tech Mahindra Bank and HDFC Bank slipped. Fo…",
+            "source": "Economictimes.com",
+            "published_at": "2026-12-24T04:06:47Z",
+            "url": "https://m.economictimes.com/markets/stocks/news/sensex-falls-over-200-pts-nifty-slips-below-25500-as-christmas-cheer-fails-to-lift-d-st-what-lies-ahead/articleshow/137002288.cms",
+            "sentiment_score": 0.2556,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Gold, silver prices today, 24 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
+            "description": "Gold and silver prices today, 24 December: Check the latest 24K, 22K gold and 999 silver retail rates across Delhi, Mumbai, Kolkata and other major Indian cities, along with MCX market updates.",
+            "source": "Livemint",
+            "published_at": "2026-12-24T03:52:31Z",
+            "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-24-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11797944524817.html",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "Inflation Remains Well Above Fed Target",
+            "description": "“The U.S. economy is entering 2027 with the same problem that haunted it in 2026,” Politico reports. “Consumers are still getting squeezed by rising prices, and the Federal Reserve will convene for its January meeting under pressure to raise interest rates ag…",
+            "source": "Politicalwire.com",
+            "published_at": "2026-12-24T03:33:41Z",
+            "url": "https://politicalwire.com/2026/12/23/inflation-remains-well-above-fed-target/",
+            "sentiment_score": 0.0075,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
           {
             "currency": "USD",
             "title": "Gold subdued as US inflation data fuels Fed rate hike bets",
@@ -186,190 +376,10 @@
             "url": "https://biztoc.com/x/7e8f015ca2209db3",
             "sentiment_score": 0.1946,
             "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Price increases kept pressure on US consumers in November - The Boston Globe",
-            "description": "U.S. inflation stayed stubbornly high in November even with a drop in energy prices that had put pressure on costs all year, keeping pressure on consumers and on the Federal Reserve to consider further interest rate increases next year.",
-            "source": "The Boston Globe",
-            "published_at": "2026-12-23T22:31:54Z",
-            "url": "https://www.bostonglobe.com/2026/12/23/business/price-increases-kept-pressure-us-consumers-november/",
-            "sentiment_score": -0.3336,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Wall Street rises as Nvidia gains and inflation bites",
-            "description": "Wall Street ends higher as Nvidia gains and inflation data keeps rate-hike bets in focus. Read more at straitstimes.com.",
-            "source": "The Straits Times",
-            "published_at": "2026-12-23T21:29:15Z",
-            "url": "https://www.straitstimes.com/business/companies-markets/wall-st-ends-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution",
-            "sentiment_score": 0.34,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "US stocks end higher on Nvidia but trade choppy as inflation data spurs caution",
-            "description": "Wall Street's main indexes ended higher on Wednesday, led by Nvidia and chipmakers, as technology stocks recovered from the previous session's selloff. However, persistent underlying inflation and resilient economic growth strengthened expectations of further…",
-            "source": "Economictimes.com",
-            "published_at": "2026-12-23T21:06:28Z",
-            "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/us-stocks-end-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution/articleshow/136996086.cms",
-            "sentiment_score": 0.1979,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "A Wave of Evidence Now Suggests That AI Is Indeed Hollowing Out the Job Market",
-            "description": "\"It's starting to be, if not conclusive, then certainly a lot closer to conclusive.\"\nThe post A Wave of Evidence Now Suggests That AI Is Indeed Hollowing Out the Job Market appeared first on Futurism.",
-            "source": "Futurism",
-            "published_at": "2026-12-23T20:50:47Z",
-            "url": "https://futurism.com/future-society/evidence-shows-ai-hollowing-job-market",
-            "sentiment_score": -0.0775,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "FEDS Note: Cushion, Not Spree? Stock Market Wealth and Household Spending",
-            "description": "Sinem Hacıoğlu HokeThe recent resilience of US consumers' spending has received a lot of attention, and some discussions have focused on whether the strong stock market is supporting it. In this note, I ask whether families with more stock wealth spend more t…",
-            "source": "Federalreserve.gov",
-            "published_at": "2026-12-23T20:35:00Z",
-            "url": "https://www.federalreserve.gov/econres/notes/feds-notes/cushion-not-spree-stock-market-wealth-and-household-spending-20261223.html",
-            "sentiment_score": 0.6175,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "House Ways and Means Chair: Trump Economy Firing on All Cylinders",
-            "description": "House Ways and Means Committee chairman Rep. Jason Smith (R-MO) said the Trump economy is firing on all cylinders.\nThe post House Ways and Means Chair: Trump Economy Firing on All Cylinders appeared first on Breitbart.",
-            "source": "Breitbart News",
-            "published_at": "2026-12-23T20:03:51Z",
-            "url": "https://www.breitbart.com/politics/2026/12/23/house-ways-and-means-chair-trump-economy-firing-on-all-cylinders/",
-            "sentiment_score": -0.4138,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
-            "description": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors.",
-            "source": "Decrypt",
-            "published_at": "2026-12-23T20:01:02Z",
-            "url": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
-            "sentiment_score": -0.8419,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Caring for Loved Ones in a Thankless World",
-            "description": "Recently, Saturday Night Live aired a sketch about family caregivers. In a rare instance of true social conscience on a show that jumped the shark decades ago, the “Sisters” sketch proceeded to go viral. Yes, by portraying it as an issue that impacts primaril…",
-            "source": "Activistpost.com",
-            "published_at": "2026-12-23T20:00:00Z",
-            "url": "https://activistpost.com/caring-for-loved-ones-in-a-thankless-world/",
-            "sentiment_score": 0.7586,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Can’t make a dent in what you owe? How National Debt Relief service works",
-            "description": "It's time to get debt under control.",
-            "source": "New York Post",
-            "published_at": "2026-12-23T18:39:47Z",
-            "url": "https://nypost.com/business/how-national-debt-relief-works/",
-            "sentiment_score": -0.0012,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-            "description": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
-            "source": "CNBC",
-            "published_at": "2026-12-23T17:48:13Z",
-            "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-            "sentiment_score": -0.0361,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-            "description": "Bitcoin trades near $47,000 as US inflation exceeds expectations, December ETF outflows reach $2 billion and traders brace for a Christmas Day options expiry.",
-            "source": "Cointelegraph",
-            "published_at": "2026-12-23T17:40:18Z",
-            "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises",
-            "sentiment_score": 0.0077,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "Seven months in, economists grade Kevin Warsh's start as Fed chairman",
-            "description": "Seven months into his tenure as Federal Reserve chairman, Kevin Warsh has lived up to expectations for reforms to the central bank: He has established task forces to scrutinize long-standing practices and sought a broad range of input.\nBeyond that, his record…",
-            "source": "Biztoc.com",
-            "published_at": "2026-12-23T17:38:20Z",
-            "url": "https://biztoc.com/x/b6bca8ff1b0853c4",
-            "sentiment_score": 0.0,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "Kevin Warsh's Fed report card is in and there's one grade he can't fix alone",
-            "description": "Seven months into his tenure as Federal Reserve chairman, Kevin Warsh has lived up to expectations for reforms to the central bank: He has established task forces to scrutinize long-standing practices and sought a broad range of input. Beyond that, his record…",
-            "source": "Yahoo Entertainment",
-            "published_at": "2026-12-23T17:21:35Z",
-            "url": "https://finance.yahoo.com/economy/policy/article/seven-months-in-economists-grade-kevin-warshs-start-as-fed-chairman-172135925.html",
-            "sentiment_score": 0.1314,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
-            "description": "The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act’s January implementation.",
-            "source": "Cointelegraph",
-            "published_at": "2026-12-23T17:14:51Z",
-            "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout",
-            "sentiment_score": 0.175,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "New home sales plunge 11% to 4-year low as high mortgage rates keep market in slump",
-            "description": "With the Fed poised to raise interest rates again in early 2027, economists only expect a recovery in 2028.",
-            "source": "New York Post",
-            "published_at": "2026-12-23T16:58:57Z",
-            "url": "https://nypost.com/2026/12/23/business/new-home-sales-plunge-11-to-4-year-low-as-high-mortgage-rates-keep-market-in-slump/",
-            "sentiment_score": -0.0075,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "When to switch savings accounts for a higher rate",
-            "description": "You could be earning more interest in a higher-yielding savings account, but sometimes switching banks or opening a new account may not be worth the hassle.",
-            "source": "CNBC",
-            "published_at": "2026-12-23T16:41:12Z",
-            "url": "https://www.cnbc.com/make-it/2026/12/23/when-to-switch-savings-accounts.html",
-            "sentiment_score": 0.0114,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "XRP Price Is Just One Bad Day Away From Losing $0.75",
-            "description": "XRP has traded above 80 cents on three of the past four completed days. It finished below that level every time, including twice below 78 cents.",
-            "source": "newsBTC",
-            "published_at": "2026-12-23T16:37:20Z",
-            "url": "https://www.newsbtc.com/analysis/xrp/xrp-price-80-cent-rejections/",
-            "sentiment_score": -0.5088,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Smaller Banks Find a $500 Billion Way to Compete for Business Deposits",
-            "description": "A community bank that wants to handle a company’s $10 million payroll has traditionally faced a disadvantage when competing against the country’s largest financial institutions. It has to convince the company that its money is safe. Smaller banks have a $500 …",
-            "source": "pymnts.com",
-            "published_at": "2026-12-23T16:27:39Z",
-            "url": "https://www.pymnts.com/news/banking/2026/smaller-banks-find-a-500-billion-way-to-compete-for-business-deposits/",
-            "sentiment_score": 0.082,
-            "sentiment_label": "บวกเล็กน้อย"
           }
         ]
       },
-      "net_score": -0.2423,
+      "net_score": -0.2684,
       "bias": "เอียงลบต่อ EUR (มีแนวโน้มกดราคาลง)",
       "signal_risk_evaluation": {
         "confidence_level": "ปานกลาง",
@@ -379,28 +389,28 @@
     },
     "technical": {
       "pair": "EURUSD",
-      "price_now": 1.07032,
+      "price_now": 1.07158,
       "ma_signal": "ขาขึ้น (เส้นเร็วอยู่เหนือเส้นช้า)",
       "ma_crossed_this_bar": false,
-      "rsi_value": 54.3,
-      "rsi_signal": "โซนกลาง (RSI=54.3)",
-      "macd_signal": "โมเมนตัมขาลง (MACD ใต้ signal)",
-      "atr_value": 0.00073,
-      "suggested_sl_distance": 0.00109,
+      "rsi_value": 64.6,
+      "rsi_signal": "โซนกลาง (RSI=64.6)",
+      "macd_signal": "โมเมนตัมขาขึ้น (MACD เหนือ signal)",
+      "atr_value": 0.00068,
+      "suggested_sl_distance": 0.00102,
       "bb_signal": "ราคาอยู่ในกรอบปกติ",
-      "technical_vote": 0,
-      "technical_bias": "ไม่ชัดเจน (NEUTRAL)",
-      "trend_direction": "none",
-      "trend_label": "ไม่มีเทรนด์ชัด (MA กับ MACD ขัดกัน)",
+      "technical_vote": 2,
+      "technical_bias": "แนวโน้มขาขึ้น (BULLISH)",
+      "trend_direction": "up",
+      "trend_label": "ขาขึ้น (MA และ MACD เห็นตรงกัน)",
       "entry_signal": 0
     },
     "combined_signal": {
       "pair": "EURUSD",
       "action": "WAIT",
       "confidence": "-",
-      "reason": "ไม่มีเทรนด์ชัด (MA กับ MACD ขัดกัน) — ไม่เทรดตอนไม่มีเทรนด์"
+      "reason": "เทรนด์ขาขึ้น (MA และ MACD เห็นตรงกัน) แต่ราคายังไม่ย่อ (RSI=64.6) — รอจังหวะเข้าที่ดีกว่า"
     },
-    "generated_at": "2026-12-25T02:21:05.714497+00:00"
+    "generated_at": "2026-12-25T10:09:20.193976+00:00"
   },
   {
     "pair": "GBPUSD",
@@ -409,10 +419,20 @@
       "base_currency": "GBP",
       "quote_currency": "USD",
       "base_sentiment": {
-        "average_score": -0.0565,
-        "label": "ลบเล็กน้อย",
-        "article_count": 2,
+        "average_score": -0.0244,
+        "label": "เป็นกลาง (Neutral)",
+        "article_count": 3,
         "scored_articles": [
+          {
+            "currency": "GBP",
+            "title": "Where is AI heading in 2027? The trends that may shape the year ahead",
+            "description": "AI could further change how scientific research is conducted, producing results that would take human researchers much longer to reach.",
+            "source": "Business Standard",
+            "published_at": "2026-12-24T06:54:50Z",
+            "url": "https://www.business-standard.com/technology/tech-news/where-is-ai-heading-in-2027-the-trends-that-may-shape-the-year-ahead-126122400361_1.html",
+            "sentiment_score": 0.0077,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
           {
             "currency": "GBP",
             "title": "UK Stock Market Today: FTSE 100 Futures Lift On Softer GDP And US Data Focus",
@@ -436,10 +456,190 @@
         ]
       },
       "quote_sentiment": {
-        "average_score": 0.048,
-        "label": "เป็นกลาง (Neutral)",
+        "average_score": 0.1296,
+        "label": "บวกเล็กน้อย",
         "article_count": 30,
         "scored_articles": [
+          {
+            "currency": "USD",
+            "title": "U.S. inflation sticky, Washington-Beijing truce extended",
+            "description": "Investing.com - U.S. inflation remained stubbornly elevated in November, reinforcing expectations that the Federal Reserve will need to keep monetary policy restrictive even as consumer spending picked up ahead of the holiday shopping season.\nMeanwhile, OpenA…",
+            "source": "Biztoc.com",
+            "published_at": "2026-12-24T10:05:51Z",
+            "url": "https://biztoc.com/x/5ffc52128bfad37b",
+            "sentiment_score": 0.0232,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "A wave of homeowners are about to see their mortgage payments jump. Here’s why | CNN Business",
+            "description": "When Joshua Peng bought his home in 2020, he secured a mortgage rate below 3% — the kind of rate today’s homebuyers can only dream of.",
+            "source": "CNN",
+            "published_at": "2026-12-24T10:00:21Z",
+            "url": "https://www.cnn.com/2026/12/24/business/mortgage-rates-adjustable-risk",
+            "sentiment_score": 0.1716,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Fed may have less room for further rate hikes in 2027 as tighter financial conditions cool inflation: Morgan Stanley",
+            "description": "Morgan Stanley argues tighter financial conditions could limit Fed rate hikes in 2027, with balanced markets and potential double-digit stock returns.",
+            "source": "BusinessLine",
+            "published_at": "2026-12-24T09:54:10Z",
+            "url": "https://www.thehindubusinessline.com/money-and-banking/fed-may-have-less-room-for-further-rate-hikes-in-2027-as-tighter-financial-conditions-cool-inflation-morgan-stanley/article71852077.ece",
+            "sentiment_score": 0.1082,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Infosys shares fall over 2%, down for second consecutive session. What are analysts saying ahead of Q3?",
+            "description": "Infosys shares fell 2% on Thursday, extending losses to a second session amid concerns over weak IT spending and rising US rate hike expectations. Ahead of Q3 results, ICICI Securities and Motilal Oswal expect subdued revenue growth and margin pressure, while…",
+            "source": "Economictimes.com",
+            "published_at": "2026-12-24T09:23:29Z",
+            "url": "https://m.economictimes.com/markets/stocks/news/infosys-shares-fall-over-2-down-for-second-consecutive-session-what-are-analysts-saying-ahead-of-q3/articleshow/137009891.cms",
+            "sentiment_score": 0.1465,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+            "description": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
+            "source": "Cointelegraph",
+            "published_at": "2026-12-24T09:08:08Z",
+            "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce",
+            "sentiment_score": 0.2967,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Some retailers cut costs to avoid holiday price hikes that might turn off US shoppers",
+            "description": "U.S. retailers have had to more seriously weigh the risks of alienating shoppers with price increases this holiday shopping season",
+            "source": "Abcnews.com",
+            "published_at": "2026-12-24T08:38:59Z",
+            "url": "https://abcnews.com/Business/wireStory/retailers-cut-costs-avoid-holiday-price-hikes-turn-139162424",
+            "sentiment_score": -0.1047,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Ionic Wealth sees profits powering markets in 2027",
+            "description": "The firm’s bear and bull cases place the index at about 25,600 and 35,400, respectively and estimates the probability of a flat-to-negative year at about 22%",
+            "source": "BusinessLine",
+            "published_at": "2026-12-24T07:46:01Z",
+            "url": "https://www.thehindubusinessline.com/markets/ionic-wealth-sees-profits-powering-markets-in-2027/article71852004.ece",
+            "sentiment_score": 0.6108,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Stocks up on Christmas Eve on US-China trade deal",
+            "description": "Stocks climbed on Christmas Eve jumped on the extension of a US-China trade truce, while sticky US inflation and bets on interest rate hikes held the dollar on track for its sharpest annual rise in four years.",
+            "source": "RTE",
+            "published_at": "2026-12-24T07:17:01Z",
+            "url": "https://www.rte.ie/news/business/2026/1224/1603982-shares-christmas-eve/",
+            "sentiment_score": 0.1376,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Sensex crashes 745 pts intraday: What's withholding Santa rally on D-St?",
+            "description": "Sensex Crash: Hemang Gor, senior research analyst at Axis Direct, said the market bias is neutral-to-range-bound and \"sticky US inflation\" has capped conviction.",
+            "source": "Business Standard",
+            "published_at": "2026-12-24T07:13:46Z",
+            "url": "https://www.business-standard.com/markets/news/sensex-crashes-745-pts-intraday-nifty-below-25-300-what-s-withholding-santa-rally-on-d-st-126122400397_1.html",
+            "sentiment_score": -0.143,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Gold rate prediction on Christmas Eve: Yellow metal recovers; will prices rise further as year-end holidays approach?",
+            "description": "Gold recovered on Christmas Eve, with buyers near $3,600 as a weaker US dollar supported prices. Indian gold rates also rose, though bullion remained cheaper than the previous week.",
+            "source": "Livemint",
+            "published_at": "2026-12-24T05:40:18Z",
+            "url": "https://www.livemint.com/money/gold-rate-prediction-on-christmas-eve-yellow-metal-recovers-will-prices-rise-further-as-year-end-holidays-approach-11798090043750.html",
+            "sentiment_score": 0.2213,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Sensex slides over 650 pts, Nifty below 25,350. 5 factors weighing on D-St ahead of Christmas",
+            "description": "Indian stock indices dropped more than 0.8% on Thursday, as Sensex and Nifty fell below 82,300 and 25,350. Midcap and smallcap shares declined more modestly, though Airtel, Hindustan Unilever and technology stocks weakened. Auto, FMCG and IT shares slid, whil…",
+            "source": "Economictimes.com",
+            "published_at": "2026-12-24T05:25:11Z",
+            "url": "https://m.economictimes.com/markets/stocks/news/why-is-market-falling-today-sensex-slides-over-650-pts-nifty-below-25350-5-factors-weighing-on-d-st-ahead-of-christmas/articleshow/137003720.cms",
+            "sentiment_score": 0.4571,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "atlas-risk-guard added to PyPI",
+            "description": "Strategy-agnostic Fail-Closed local Pre-Trade Risk Gate, Freqtrade Mixin, and @atlas_guard decorator (zero dependencies)",
+            "source": "Pypi.org",
+            "published_at": "2026-12-24T05:14:10Z",
+            "url": "https://pypi.org/project/atlas-risk-guard/",
+            "sentiment_score": -0.082,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "State Stablecoin Regulation Gets a 12-Month Bridge in Treasury’s GENIUS Act Rule",
+            "description": "The U.S. Department of the Treasury published a final rule on stablecoin regulation on December 23, 2026, settling how states can keep supervising their own payment stablecoin issuers under the GENIUS Act. The rule sets out the principles for deciding whether…",
+            "source": "Dcforecasts.com",
+            "published_at": "2026-12-24T04:44:57Z",
+            "url": "https://www.dcforecasts.com/regulation/state-stablecoin-regulation-genius-act-12-month-safe-harbor/",
+            "sentiment_score": 0.0607,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "omni-search-mcp added to PyPI",
+            "description": "FastMCP-based server that provides comprehensive web search functionality for LLM clients through the Model Context Protocol",
+            "source": "Pypi.org",
+            "published_at": "2026-12-24T04:18:03Z",
+            "url": "https://pypi.org/project/omni-search-mcp/",
+            "sentiment_score": 0.075,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Sensex falls 248 points, Nifty slips below 25,450 ahead of Christmas",
+            "description": "Sensex was at 82,717.77, down 247.56 points, or 0.30%; Nifty was at 25,421.20, down 104.80 points, or 0.41%",
+            "source": "BusinessLine",
+            "published_at": "2026-12-24T04:14:22Z",
+            "url": "https://www.thehindubusinessline.com/markets/sensex-falls-248-points-nifty-slips-below-25450-ahead-of-christmas/article71851460.ece",
+            "sentiment_score": 0.4019,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Sensex falls over 200 pts; Nifty slips below 25,500 as Christmas cheer fails to lift D-St. What lies ahead?",
+            "description": "Indian markets fell Thursday as subdued holiday trading pushed the Sensex down over 400 points and the Nifty lower by 137. Small-cap shares advanced, while mid-caps declined. IndiGo and UltraTech Cement gained, but Tech Mahindra Bank and HDFC Bank slipped. Fo…",
+            "source": "Economictimes.com",
+            "published_at": "2026-12-24T04:06:47Z",
+            "url": "https://m.economictimes.com/markets/stocks/news/sensex-falls-over-200-pts-nifty-slips-below-25500-as-christmas-cheer-fails-to-lift-d-st-what-lies-ahead/articleshow/137002288.cms",
+            "sentiment_score": 0.2556,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Gold, silver prices today, 24 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
+            "description": "Gold and silver prices today, 24 December: Check the latest 24K, 22K gold and 999 silver retail rates across Delhi, Mumbai, Kolkata and other major Indian cities, along with MCX market updates.",
+            "source": "Livemint",
+            "published_at": "2026-12-24T03:52:31Z",
+            "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-24-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11797944524817.html",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "Inflation Remains Well Above Fed Target",
+            "description": "“The U.S. economy is entering 2027 with the same problem that haunted it in 2026,” Politico reports. “Consumers are still getting squeezed by rising prices, and the Federal Reserve will convene for its January meeting under pressure to raise interest rates ag…",
+            "source": "Politicalwire.com",
+            "published_at": "2026-12-24T03:33:41Z",
+            "url": "https://politicalwire.com/2026/12/23/inflation-remains-well-above-fed-target/",
+            "sentiment_score": 0.0075,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
           {
             "currency": "USD",
             "title": "Gold subdued as US inflation data fuels Fed rate hike bets",
@@ -559,207 +759,27 @@
             "url": "https://biztoc.com/x/7e8f015ca2209db3",
             "sentiment_score": 0.1946,
             "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Price increases kept pressure on US consumers in November - The Boston Globe",
-            "description": "U.S. inflation stayed stubbornly high in November even with a drop in energy prices that had put pressure on costs all year, keeping pressure on consumers and on the Federal Reserve to consider further interest rate increases next year.",
-            "source": "The Boston Globe",
-            "published_at": "2026-12-23T22:31:54Z",
-            "url": "https://www.bostonglobe.com/2026/12/23/business/price-increases-kept-pressure-us-consumers-november/",
-            "sentiment_score": -0.3336,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Wall Street rises as Nvidia gains and inflation bites",
-            "description": "Wall Street ends higher as Nvidia gains and inflation data keeps rate-hike bets in focus. Read more at straitstimes.com.",
-            "source": "The Straits Times",
-            "published_at": "2026-12-23T21:29:15Z",
-            "url": "https://www.straitstimes.com/business/companies-markets/wall-st-ends-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution",
-            "sentiment_score": 0.34,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "US stocks end higher on Nvidia but trade choppy as inflation data spurs caution",
-            "description": "Wall Street's main indexes ended higher on Wednesday, led by Nvidia and chipmakers, as technology stocks recovered from the previous session's selloff. However, persistent underlying inflation and resilient economic growth strengthened expectations of further…",
-            "source": "Economictimes.com",
-            "published_at": "2026-12-23T21:06:28Z",
-            "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/us-stocks-end-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution/articleshow/136996086.cms",
-            "sentiment_score": 0.1979,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "A Wave of Evidence Now Suggests That AI Is Indeed Hollowing Out the Job Market",
-            "description": "\"It's starting to be, if not conclusive, then certainly a lot closer to conclusive.\"\nThe post A Wave of Evidence Now Suggests That AI Is Indeed Hollowing Out the Job Market appeared first on Futurism.",
-            "source": "Futurism",
-            "published_at": "2026-12-23T20:50:47Z",
-            "url": "https://futurism.com/future-society/evidence-shows-ai-hollowing-job-market",
-            "sentiment_score": -0.0775,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "FEDS Note: Cushion, Not Spree? Stock Market Wealth and Household Spending",
-            "description": "Sinem Hacıoğlu HokeThe recent resilience of US consumers' spending has received a lot of attention, and some discussions have focused on whether the strong stock market is supporting it. In this note, I ask whether families with more stock wealth spend more t…",
-            "source": "Federalreserve.gov",
-            "published_at": "2026-12-23T20:35:00Z",
-            "url": "https://www.federalreserve.gov/econres/notes/feds-notes/cushion-not-spree-stock-market-wealth-and-household-spending-20261223.html",
-            "sentiment_score": 0.6175,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "House Ways and Means Chair: Trump Economy Firing on All Cylinders",
-            "description": "House Ways and Means Committee chairman Rep. Jason Smith (R-MO) said the Trump economy is firing on all cylinders.\nThe post House Ways and Means Chair: Trump Economy Firing on All Cylinders appeared first on Breitbart.",
-            "source": "Breitbart News",
-            "published_at": "2026-12-23T20:03:51Z",
-            "url": "https://www.breitbart.com/politics/2026/12/23/house-ways-and-means-chair-trump-economy-firing-on-all-cylinders/",
-            "sentiment_score": -0.4138,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
-            "description": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors.",
-            "source": "Decrypt",
-            "published_at": "2026-12-23T20:01:02Z",
-            "url": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
-            "sentiment_score": -0.8419,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Caring for Loved Ones in a Thankless World",
-            "description": "Recently, Saturday Night Live aired a sketch about family caregivers. In a rare instance of true social conscience on a show that jumped the shark decades ago, the “Sisters” sketch proceeded to go viral. Yes, by portraying it as an issue that impacts primaril…",
-            "source": "Activistpost.com",
-            "published_at": "2026-12-23T20:00:00Z",
-            "url": "https://activistpost.com/caring-for-loved-ones-in-a-thankless-world/",
-            "sentiment_score": 0.7586,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Can’t make a dent in what you owe? How National Debt Relief service works",
-            "description": "It's time to get debt under control.",
-            "source": "New York Post",
-            "published_at": "2026-12-23T18:39:47Z",
-            "url": "https://nypost.com/business/how-national-debt-relief-works/",
-            "sentiment_score": -0.0012,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-            "description": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
-            "source": "CNBC",
-            "published_at": "2026-12-23T17:48:13Z",
-            "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-            "sentiment_score": -0.0361,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-            "description": "Bitcoin trades near $47,000 as US inflation exceeds expectations, December ETF outflows reach $2 billion and traders brace for a Christmas Day options expiry.",
-            "source": "Cointelegraph",
-            "published_at": "2026-12-23T17:40:18Z",
-            "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises",
-            "sentiment_score": 0.0077,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "Seven months in, economists grade Kevin Warsh's start as Fed chairman",
-            "description": "Seven months into his tenure as Federal Reserve chairman, Kevin Warsh has lived up to expectations for reforms to the central bank: He has established task forces to scrutinize long-standing practices and sought a broad range of input.\nBeyond that, his record…",
-            "source": "Biztoc.com",
-            "published_at": "2026-12-23T17:38:20Z",
-            "url": "https://biztoc.com/x/b6bca8ff1b0853c4",
-            "sentiment_score": 0.0,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "Kevin Warsh's Fed report card is in and there's one grade he can't fix alone",
-            "description": "Seven months into his tenure as Federal Reserve chairman, Kevin Warsh has lived up to expectations for reforms to the central bank: He has established task forces to scrutinize long-standing practices and sought a broad range of input. Beyond that, his record…",
-            "source": "Yahoo Entertainment",
-            "published_at": "2026-12-23T17:21:35Z",
-            "url": "https://finance.yahoo.com/economy/policy/article/seven-months-in-economists-grade-kevin-warshs-start-as-fed-chairman-172135925.html",
-            "sentiment_score": 0.1314,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
-            "description": "The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act’s January implementation.",
-            "source": "Cointelegraph",
-            "published_at": "2026-12-23T17:14:51Z",
-            "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout",
-            "sentiment_score": 0.175,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "New home sales plunge 11% to 4-year low as high mortgage rates keep market in slump",
-            "description": "With the Fed poised to raise interest rates again in early 2027, economists only expect a recovery in 2028.",
-            "source": "New York Post",
-            "published_at": "2026-12-23T16:58:57Z",
-            "url": "https://nypost.com/2026/12/23/business/new-home-sales-plunge-11-to-4-year-low-as-high-mortgage-rates-keep-market-in-slump/",
-            "sentiment_score": -0.0075,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "When to switch savings accounts for a higher rate",
-            "description": "You could be earning more interest in a higher-yielding savings account, but sometimes switching banks or opening a new account may not be worth the hassle.",
-            "source": "CNBC",
-            "published_at": "2026-12-23T16:41:12Z",
-            "url": "https://www.cnbc.com/make-it/2026/12/23/when-to-switch-savings-accounts.html",
-            "sentiment_score": 0.0114,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "XRP Price Is Just One Bad Day Away From Losing $0.75",
-            "description": "XRP has traded above 80 cents on three of the past four completed days. It finished below that level every time, including twice below 78 cents.",
-            "source": "newsBTC",
-            "published_at": "2026-12-23T16:37:20Z",
-            "url": "https://www.newsbtc.com/analysis/xrp/xrp-price-80-cent-rejections/",
-            "sentiment_score": -0.5088,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Smaller Banks Find a $500 Billion Way to Compete for Business Deposits",
-            "description": "A community bank that wants to handle a company’s $10 million payroll has traditionally faced a disadvantage when competing against the country’s largest financial institutions. It has to convince the company that its money is safe. Smaller banks have a $500 …",
-            "source": "pymnts.com",
-            "published_at": "2026-12-23T16:27:39Z",
-            "url": "https://www.pymnts.com/news/banking/2026/smaller-banks-find-a-500-billion-way-to-compete-for-business-deposits/",
-            "sentiment_score": 0.082,
-            "sentiment_label": "บวกเล็กน้อย"
           }
         ]
       },
-      "net_score": -0.1045,
-      "bias": "ไม่มีความเอียงชัดเจนจากข่าว (สัญญาณอ่อน/เป็นกลาง)",
+      "net_score": -0.154,
+      "bias": "เอียงลบต่อ GBP (มีแนวโน้มกดราคาลง)",
       "signal_risk_evaluation": {
-        "confidence_level": "ต่ำ",
-        "reason": "คะแนน sentiment อ่อน ไม่ชัดเจนพอ",
+        "confidence_level": "ปานกลาง",
+        "reason": "มีความเอียงพอสมควร แต่ควรยืนยันด้วย technical analysis ร่วมด้วย",
         "warning": "คำเตือน: สัญญาณจากข่าวเพียงอย่างเดียวไม่ควรใช้ตัดสินใจเข้าเทรด ควรใช้ร่วมกับ technical analysis, risk management ที่เข้มงวด และไม่ควรถือเป็นคำแนะนำการลงทุน"
       }
     },
     "technical": {
       "pair": "GBPUSD",
-      "price_now": 1.27813,
+      "price_now": 1.27917,
       "ma_signal": "ขาขึ้น (เส้นเร็วอยู่เหนือเส้นช้า)",
       "ma_crossed_this_bar": false,
-      "rsi_value": 49.6,
-      "rsi_signal": "โซนกลาง (RSI=49.6)",
+      "rsi_value": 55.4,
+      "rsi_signal": "โซนกลาง (RSI=55.4)",
       "macd_signal": "โมเมนตัมขาลง (MACD ใต้ signal)",
-      "atr_value": 0.00121,
-      "suggested_sl_distance": 0.00181,
+      "atr_value": 0.00125,
+      "suggested_sl_distance": 0.00188,
       "bb_signal": "ราคาอยู่ในกรอบปกติ",
       "technical_vote": 0,
       "technical_bias": "ไม่ชัดเจน (NEUTRAL)",
@@ -773,7 +793,7 @@
       "confidence": "-",
       "reason": "ไม่มีเทรนด์ชัด (MA กับ MACD ขัดกัน) — ไม่เทรดตอนไม่มีเทรนด์"
     },
-    "generated_at": "2026-12-25T02:21:05.714497+00:00"
+    "generated_at": "2026-12-25T10:09:20.193976+00:00"
   },
   {
     "pair": "USDJPY",
@@ -782,10 +802,190 @@
       "base_currency": "USD",
       "quote_currency": "JPY",
       "base_sentiment": {
-        "average_score": 0.048,
-        "label": "เป็นกลาง (Neutral)",
+        "average_score": 0.1296,
+        "label": "บวกเล็กน้อย",
         "article_count": 30,
         "scored_articles": [
+          {
+            "currency": "USD",
+            "title": "U.S. inflation sticky, Washington-Beijing truce extended",
+            "description": "Investing.com - U.S. inflation remained stubbornly elevated in November, reinforcing expectations that the Federal Reserve will need to keep monetary policy restrictive even as consumer spending picked up ahead of the holiday shopping season.\nMeanwhile, OpenA…",
+            "source": "Biztoc.com",
+            "published_at": "2026-12-24T10:05:51Z",
+            "url": "https://biztoc.com/x/5ffc52128bfad37b",
+            "sentiment_score": 0.0232,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "A wave of homeowners are about to see their mortgage payments jump. Here’s why | CNN Business",
+            "description": "When Joshua Peng bought his home in 2020, he secured a mortgage rate below 3% — the kind of rate today’s homebuyers can only dream of.",
+            "source": "CNN",
+            "published_at": "2026-12-24T10:00:21Z",
+            "url": "https://www.cnn.com/2026/12/24/business/mortgage-rates-adjustable-risk",
+            "sentiment_score": 0.1716,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Fed may have less room for further rate hikes in 2027 as tighter financial conditions cool inflation: Morgan Stanley",
+            "description": "Morgan Stanley argues tighter financial conditions could limit Fed rate hikes in 2027, with balanced markets and potential double-digit stock returns.",
+            "source": "BusinessLine",
+            "published_at": "2026-12-24T09:54:10Z",
+            "url": "https://www.thehindubusinessline.com/money-and-banking/fed-may-have-less-room-for-further-rate-hikes-in-2027-as-tighter-financial-conditions-cool-inflation-morgan-stanley/article71852077.ece",
+            "sentiment_score": 0.1082,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Infosys shares fall over 2%, down for second consecutive session. What are analysts saying ahead of Q3?",
+            "description": "Infosys shares fell 2% on Thursday, extending losses to a second session amid concerns over weak IT spending and rising US rate hike expectations. Ahead of Q3 results, ICICI Securities and Motilal Oswal expect subdued revenue growth and margin pressure, while…",
+            "source": "Economictimes.com",
+            "published_at": "2026-12-24T09:23:29Z",
+            "url": "https://m.economictimes.com/markets/stocks/news/infosys-shares-fall-over-2-down-for-second-consecutive-session-what-are-analysts-saying-ahead-of-q3/articleshow/137009891.cms",
+            "sentiment_score": 0.1465,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+            "description": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
+            "source": "Cointelegraph",
+            "published_at": "2026-12-24T09:08:08Z",
+            "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce",
+            "sentiment_score": 0.2967,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Some retailers cut costs to avoid holiday price hikes that might turn off US shoppers",
+            "description": "U.S. retailers have had to more seriously weigh the risks of alienating shoppers with price increases this holiday shopping season",
+            "source": "Abcnews.com",
+            "published_at": "2026-12-24T08:38:59Z",
+            "url": "https://abcnews.com/Business/wireStory/retailers-cut-costs-avoid-holiday-price-hikes-turn-139162424",
+            "sentiment_score": -0.1047,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Ionic Wealth sees profits powering markets in 2027",
+            "description": "The firm’s bear and bull cases place the index at about 25,600 and 35,400, respectively and estimates the probability of a flat-to-negative year at about 22%",
+            "source": "BusinessLine",
+            "published_at": "2026-12-24T07:46:01Z",
+            "url": "https://www.thehindubusinessline.com/markets/ionic-wealth-sees-profits-powering-markets-in-2027/article71852004.ece",
+            "sentiment_score": 0.6108,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Stocks up on Christmas Eve on US-China trade deal",
+            "description": "Stocks climbed on Christmas Eve jumped on the extension of a US-China trade truce, while sticky US inflation and bets on interest rate hikes held the dollar on track for its sharpest annual rise in four years.",
+            "source": "RTE",
+            "published_at": "2026-12-24T07:17:01Z",
+            "url": "https://www.rte.ie/news/business/2026/1224/1603982-shares-christmas-eve/",
+            "sentiment_score": 0.1376,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Sensex crashes 745 pts intraday: What's withholding Santa rally on D-St?",
+            "description": "Sensex Crash: Hemang Gor, senior research analyst at Axis Direct, said the market bias is neutral-to-range-bound and \"sticky US inflation\" has capped conviction.",
+            "source": "Business Standard",
+            "published_at": "2026-12-24T07:13:46Z",
+            "url": "https://www.business-standard.com/markets/news/sensex-crashes-745-pts-intraday-nifty-below-25-300-what-s-withholding-santa-rally-on-d-st-126122400397_1.html",
+            "sentiment_score": -0.143,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Gold rate prediction on Christmas Eve: Yellow metal recovers; will prices rise further as year-end holidays approach?",
+            "description": "Gold recovered on Christmas Eve, with buyers near $3,600 as a weaker US dollar supported prices. Indian gold rates also rose, though bullion remained cheaper than the previous week.",
+            "source": "Livemint",
+            "published_at": "2026-12-24T05:40:18Z",
+            "url": "https://www.livemint.com/money/gold-rate-prediction-on-christmas-eve-yellow-metal-recovers-will-prices-rise-further-as-year-end-holidays-approach-11798090043750.html",
+            "sentiment_score": 0.2213,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Sensex slides over 650 pts, Nifty below 25,350. 5 factors weighing on D-St ahead of Christmas",
+            "description": "Indian stock indices dropped more than 0.8% on Thursday, as Sensex and Nifty fell below 82,300 and 25,350. Midcap and smallcap shares declined more modestly, though Airtel, Hindustan Unilever and technology stocks weakened. Auto, FMCG and IT shares slid, whil…",
+            "source": "Economictimes.com",
+            "published_at": "2026-12-24T05:25:11Z",
+            "url": "https://m.economictimes.com/markets/stocks/news/why-is-market-falling-today-sensex-slides-over-650-pts-nifty-below-25350-5-factors-weighing-on-d-st-ahead-of-christmas/articleshow/137003720.cms",
+            "sentiment_score": 0.4571,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "atlas-risk-guard added to PyPI",
+            "description": "Strategy-agnostic Fail-Closed local Pre-Trade Risk Gate, Freqtrade Mixin, and @atlas_guard decorator (zero dependencies)",
+            "source": "Pypi.org",
+            "published_at": "2026-12-24T05:14:10Z",
+            "url": "https://pypi.org/project/atlas-risk-guard/",
+            "sentiment_score": -0.082,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "State Stablecoin Regulation Gets a 12-Month Bridge in Treasury’s GENIUS Act Rule",
+            "description": "The U.S. Department of the Treasury published a final rule on stablecoin regulation on December 23, 2026, settling how states can keep supervising their own payment stablecoin issuers under the GENIUS Act. The rule sets out the principles for deciding whether…",
+            "source": "Dcforecasts.com",
+            "published_at": "2026-12-24T04:44:57Z",
+            "url": "https://www.dcforecasts.com/regulation/state-stablecoin-regulation-genius-act-12-month-safe-harbor/",
+            "sentiment_score": 0.0607,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "omni-search-mcp added to PyPI",
+            "description": "FastMCP-based server that provides comprehensive web search functionality for LLM clients through the Model Context Protocol",
+            "source": "Pypi.org",
+            "published_at": "2026-12-24T04:18:03Z",
+            "url": "https://pypi.org/project/omni-search-mcp/",
+            "sentiment_score": 0.075,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Sensex falls 248 points, Nifty slips below 25,450 ahead of Christmas",
+            "description": "Sensex was at 82,717.77, down 247.56 points, or 0.30%; Nifty was at 25,421.20, down 104.80 points, or 0.41%",
+            "source": "BusinessLine",
+            "published_at": "2026-12-24T04:14:22Z",
+            "url": "https://www.thehindubusinessline.com/markets/sensex-falls-248-points-nifty-slips-below-25450-ahead-of-christmas/article71851460.ece",
+            "sentiment_score": 0.4019,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Sensex falls over 200 pts; Nifty slips below 25,500 as Christmas cheer fails to lift D-St. What lies ahead?",
+            "description": "Indian markets fell Thursday as subdued holiday trading pushed the Sensex down over 400 points and the Nifty lower by 137. Small-cap shares advanced, while mid-caps declined. IndiGo and UltraTech Cement gained, but Tech Mahindra Bank and HDFC Bank slipped. Fo…",
+            "source": "Economictimes.com",
+            "published_at": "2026-12-24T04:06:47Z",
+            "url": "https://m.economictimes.com/markets/stocks/news/sensex-falls-over-200-pts-nifty-slips-below-25500-as-christmas-cheer-fails-to-lift-d-st-what-lies-ahead/articleshow/137002288.cms",
+            "sentiment_score": 0.2556,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Gold, silver prices today, 24 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
+            "description": "Gold and silver prices today, 24 December: Check the latest 24K, 22K gold and 999 silver retail rates across Delhi, Mumbai, Kolkata and other major Indian cities, along with MCX market updates.",
+            "source": "Livemint",
+            "published_at": "2026-12-24T03:52:31Z",
+            "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-24-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11797944524817.html",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "Inflation Remains Well Above Fed Target",
+            "description": "“The U.S. economy is entering 2027 with the same problem that haunted it in 2026,” Politico reports. “Consumers are still getting squeezed by rising prices, and the Federal Reserve will convene for its January meeting under pressure to raise interest rates ag…",
+            "source": "Politicalwire.com",
+            "published_at": "2026-12-24T03:33:41Z",
+            "url": "https://politicalwire.com/2026/12/23/inflation-remains-well-above-fed-target/",
+            "sentiment_score": 0.0075,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
           {
             "currency": "USD",
             "title": "Gold subdued as US inflation data fuels Fed rate hike bets",
@@ -905,194 +1105,54 @@
             "url": "https://biztoc.com/x/7e8f015ca2209db3",
             "sentiment_score": 0.1946,
             "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Price increases kept pressure on US consumers in November - The Boston Globe",
-            "description": "U.S. inflation stayed stubbornly high in November even with a drop in energy prices that had put pressure on costs all year, keeping pressure on consumers and on the Federal Reserve to consider further interest rate increases next year.",
-            "source": "The Boston Globe",
-            "published_at": "2026-12-23T22:31:54Z",
-            "url": "https://www.bostonglobe.com/2026/12/23/business/price-increases-kept-pressure-us-consumers-november/",
-            "sentiment_score": -0.3336,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Wall Street rises as Nvidia gains and inflation bites",
-            "description": "Wall Street ends higher as Nvidia gains and inflation data keeps rate-hike bets in focus. Read more at straitstimes.com.",
-            "source": "The Straits Times",
-            "published_at": "2026-12-23T21:29:15Z",
-            "url": "https://www.straitstimes.com/business/companies-markets/wall-st-ends-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution",
-            "sentiment_score": 0.34,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "US stocks end higher on Nvidia but trade choppy as inflation data spurs caution",
-            "description": "Wall Street's main indexes ended higher on Wednesday, led by Nvidia and chipmakers, as technology stocks recovered from the previous session's selloff. However, persistent underlying inflation and resilient economic growth strengthened expectations of further…",
-            "source": "Economictimes.com",
-            "published_at": "2026-12-23T21:06:28Z",
-            "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/us-stocks-end-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution/articleshow/136996086.cms",
-            "sentiment_score": 0.1979,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "A Wave of Evidence Now Suggests That AI Is Indeed Hollowing Out the Job Market",
-            "description": "\"It's starting to be, if not conclusive, then certainly a lot closer to conclusive.\"\nThe post A Wave of Evidence Now Suggests That AI Is Indeed Hollowing Out the Job Market appeared first on Futurism.",
-            "source": "Futurism",
-            "published_at": "2026-12-23T20:50:47Z",
-            "url": "https://futurism.com/future-society/evidence-shows-ai-hollowing-job-market",
-            "sentiment_score": -0.0775,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "FEDS Note: Cushion, Not Spree? Stock Market Wealth and Household Spending",
-            "description": "Sinem Hacıoğlu HokeThe recent resilience of US consumers' spending has received a lot of attention, and some discussions have focused on whether the strong stock market is supporting it. In this note, I ask whether families with more stock wealth spend more t…",
-            "source": "Federalreserve.gov",
-            "published_at": "2026-12-23T20:35:00Z",
-            "url": "https://www.federalreserve.gov/econres/notes/feds-notes/cushion-not-spree-stock-market-wealth-and-household-spending-20261223.html",
-            "sentiment_score": 0.6175,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "House Ways and Means Chair: Trump Economy Firing on All Cylinders",
-            "description": "House Ways and Means Committee chairman Rep. Jason Smith (R-MO) said the Trump economy is firing on all cylinders.\nThe post House Ways and Means Chair: Trump Economy Firing on All Cylinders appeared first on Breitbart.",
-            "source": "Breitbart News",
-            "published_at": "2026-12-23T20:03:51Z",
-            "url": "https://www.breitbart.com/politics/2026/12/23/house-ways-and-means-chair-trump-economy-firing-on-all-cylinders/",
-            "sentiment_score": -0.4138,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
-            "description": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors.",
-            "source": "Decrypt",
-            "published_at": "2026-12-23T20:01:02Z",
-            "url": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
-            "sentiment_score": -0.8419,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Caring for Loved Ones in a Thankless World",
-            "description": "Recently, Saturday Night Live aired a sketch about family caregivers. In a rare instance of true social conscience on a show that jumped the shark decades ago, the “Sisters” sketch proceeded to go viral. Yes, by portraying it as an issue that impacts primaril…",
-            "source": "Activistpost.com",
-            "published_at": "2026-12-23T20:00:00Z",
-            "url": "https://activistpost.com/caring-for-loved-ones-in-a-thankless-world/",
-            "sentiment_score": 0.7586,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Can’t make a dent in what you owe? How National Debt Relief service works",
-            "description": "It's time to get debt under control.",
-            "source": "New York Post",
-            "published_at": "2026-12-23T18:39:47Z",
-            "url": "https://nypost.com/business/how-national-debt-relief-works/",
-            "sentiment_score": -0.0012,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-            "description": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
-            "source": "CNBC",
-            "published_at": "2026-12-23T17:48:13Z",
-            "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-            "sentiment_score": -0.0361,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-            "description": "Bitcoin trades near $47,000 as US inflation exceeds expectations, December ETF outflows reach $2 billion and traders brace for a Christmas Day options expiry.",
-            "source": "Cointelegraph",
-            "published_at": "2026-12-23T17:40:18Z",
-            "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises",
-            "sentiment_score": 0.0077,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "Seven months in, economists grade Kevin Warsh's start as Fed chairman",
-            "description": "Seven months into his tenure as Federal Reserve chairman, Kevin Warsh has lived up to expectations for reforms to the central bank: He has established task forces to scrutinize long-standing practices and sought a broad range of input.\nBeyond that, his record…",
-            "source": "Biztoc.com",
-            "published_at": "2026-12-23T17:38:20Z",
-            "url": "https://biztoc.com/x/b6bca8ff1b0853c4",
-            "sentiment_score": 0.0,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "Kevin Warsh's Fed report card is in and there's one grade he can't fix alone",
-            "description": "Seven months into his tenure as Federal Reserve chairman, Kevin Warsh has lived up to expectations for reforms to the central bank: He has established task forces to scrutinize long-standing practices and sought a broad range of input. Beyond that, his record…",
-            "source": "Yahoo Entertainment",
-            "published_at": "2026-12-23T17:21:35Z",
-            "url": "https://finance.yahoo.com/economy/policy/article/seven-months-in-economists-grade-kevin-warshs-start-as-fed-chairman-172135925.html",
-            "sentiment_score": 0.1314,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
-            "description": "The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act’s January implementation.",
-            "source": "Cointelegraph",
-            "published_at": "2026-12-23T17:14:51Z",
-            "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout",
-            "sentiment_score": 0.175,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "New home sales plunge 11% to 4-year low as high mortgage rates keep market in slump",
-            "description": "With the Fed poised to raise interest rates again in early 2027, economists only expect a recovery in 2028.",
-            "source": "New York Post",
-            "published_at": "2026-12-23T16:58:57Z",
-            "url": "https://nypost.com/2026/12/23/business/new-home-sales-plunge-11-to-4-year-low-as-high-mortgage-rates-keep-market-in-slump/",
-            "sentiment_score": -0.0075,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "When to switch savings accounts for a higher rate",
-            "description": "You could be earning more interest in a higher-yielding savings account, but sometimes switching banks or opening a new account may not be worth the hassle.",
-            "source": "CNBC",
-            "published_at": "2026-12-23T16:41:12Z",
-            "url": "https://www.cnbc.com/make-it/2026/12/23/when-to-switch-savings-accounts.html",
-            "sentiment_score": 0.0114,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "XRP Price Is Just One Bad Day Away From Losing $0.75",
-            "description": "XRP has traded above 80 cents on three of the past four completed days. It finished below that level every time, including twice below 78 cents.",
-            "source": "newsBTC",
-            "published_at": "2026-12-23T16:37:20Z",
-            "url": "https://www.newsbtc.com/analysis/xrp/xrp-price-80-cent-rejections/",
-            "sentiment_score": -0.5088,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Smaller Banks Find a $500 Billion Way to Compete for Business Deposits",
-            "description": "A community bank that wants to handle a company’s $10 million payroll has traditionally faced a disadvantage when competing against the country’s largest financial institutions. It has to convince the company that its money is safe. Smaller banks have a $500 …",
-            "source": "pymnts.com",
-            "published_at": "2026-12-23T16:27:39Z",
-            "url": "https://www.pymnts.com/news/banking/2026/smaller-banks-find-a-500-billion-way-to-compete-for-business-deposits/",
-            "sentiment_score": 0.082,
-            "sentiment_label": "บวกเล็กน้อย"
           }
         ]
       },
       "quote_sentiment": {
-        "average_score": 0.1008,
+        "average_score": 0.0936,
         "label": "บวกเล็กน้อย",
-        "article_count": 10,
+        "article_count": 14,
         "scored_articles": [
+          {
+            "currency": "JPY",
+            "title": "AI demand is driving inflation - Bank of Japan",
+            "description": "Bank of Japan Governor Kazuo Ueda said today strong artificial intelligence demand worldwide is driving up domestic inflation, stressing that the fallout from AI will be among key factors determining the pace and timing of interest rate hikes.",
+            "source": "RTE",
+            "published_at": "2026-12-24T07:53:54Z",
+            "url": "https://www.rte.ie/news/business/2026/1224/1603986-ai-boj-inflation/",
+            "sentiment_score": 0.1356,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "JPY",
+            "title": "Japan bond yields steady as government plans unchanged debt issuance",
+            "description": "Japanese government bond yields remained stable after the government announced plans to maintain bond issuance at 168.5 trillion yen next fiscal year. The decision eased supply concerns, while BOJ Governor Kazuo Ueda's comments on AI-driven inflation had limi…",
+            "source": "Economictimes.com",
+            "published_at": "2026-12-24T05:37:38Z",
+            "url": "https://m.economictimes.com/markets/us-stocks/news/japan-bond-yields-steady-as-government-plans-unchanged-debt-issuance/articleshow/137004106.cms",
+            "sentiment_score": -0.0948,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "JPY",
+            "title": "BOJ chief highlights AI as key factor affecting rate-hike pace, timing",
+            "description": "TOKYO, Dec 24 : Bank of Japan Governor Kazuo Ueda said on Thursday strong  artificial intelligence demand worldwide is driving up domestic inflation, stressing that the fallout from AI will be among key factors determining the pace and timing of interest rate…",
+            "source": "CNA",
+            "published_at": "2026-12-24T04:06:08Z",
+            "url": "https://www.channelnewsasia.com/business/boj-chief-highlights-ai-key-factor-affecting-rate-hike-pace-timing-6735471",
+            "sentiment_score": 0.2252,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "JPY",
+            "title": "Japan moving to new phase in digital finance, BOJ executive says",
+            "description": "TOKYO, Dec 24 : The Bank of Japan is stepping up efforts to enable transactions using central bank money on blockchain-based platforms, joining other major central banks in modernising payments without undermining financial stability, a senior BOJ official sa…",
+            "source": "CNA",
+            "published_at": "2026-12-24T02:53:32Z",
+            "url": "https://www.channelnewsasia.com/business/japan-moving-new-phase-in-digital-finance-boj-executive-says-6735341",
+            "sentiment_score": 0.0827,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
           {
             "currency": "JPY",
             "title": "Dollar gains as inflation, growth data back Fed hike bets",
@@ -1195,7 +1255,7 @@
           }
         ]
       },
-      "net_score": -0.0528,
+      "net_score": 0.036,
       "bias": "ไม่มีความเอียงชัดเจนจากข่าว (สัญญาณอ่อน/เป็นกลาง)",
       "signal_risk_evaluation": {
         "confidence_level": "ต่ำ",
@@ -1205,14 +1265,14 @@
     },
     "technical": {
       "pair": "USDJPY",
-      "price_now": 161.89,
+      "price_now": 161.8,
       "ma_signal": "ขาขึ้น (เส้นเร็วอยู่เหนือเส้นช้า)",
       "ma_crossed_this_bar": false,
-      "rsi_value": 50.8,
-      "rsi_signal": "โซนกลาง (RSI=50.8)",
+      "rsi_value": 44.9,
+      "rsi_signal": "โซนกลาง (RSI=44.9)",
       "macd_signal": "โมเมนตัมขาลง (MACD ใต้ signal)",
-      "atr_value": 0.09265,
-      "suggested_sl_distance": 0.13898,
+      "atr_value": 0.10536,
+      "suggested_sl_distance": 0.15804,
       "bb_signal": "ราคาอยู่ในกรอบปกติ",
       "technical_vote": 0,
       "technical_bias": "ไม่ชัดเจน (NEUTRAL)",
@@ -1226,7 +1286,7 @@
       "confidence": "-",
       "reason": "ไม่มีเทรนด์ชัด (MA กับ MACD ขัดกัน) — ไม่เทรดตอนไม่มีเทรนด์"
     },
-    "generated_at": "2026-12-25T02:21:05.714497+00:00"
+    "generated_at": "2026-12-25T10:09:20.193976+00:00"
   },
   {
     "pair": "AUDUSD",
@@ -1241,10 +1301,190 @@
         "scored_articles": []
       },
       "quote_sentiment": {
-        "average_score": 0.048,
-        "label": "เป็นกลาง (Neutral)",
+        "average_score": 0.1296,
+        "label": "บวกเล็กน้อย",
         "article_count": 30,
         "scored_articles": [
+          {
+            "currency": "USD",
+            "title": "U.S. inflation sticky, Washington-Beijing truce extended",
+            "description": "Investing.com - U.S. inflation remained stubbornly elevated in November, reinforcing expectations that the Federal Reserve will need to keep monetary policy restrictive even as consumer spending picked up ahead of the holiday shopping season.\nMeanwhile, OpenA…",
+            "source": "Biztoc.com",
+            "published_at": "2026-12-24T10:05:51Z",
+            "url": "https://biztoc.com/x/5ffc52128bfad37b",
+            "sentiment_score": 0.0232,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "A wave of homeowners are about to see their mortgage payments jump. Here’s why | CNN Business",
+            "description": "When Joshua Peng bought his home in 2020, he secured a mortgage rate below 3% — the kind of rate today’s homebuyers can only dream of.",
+            "source": "CNN",
+            "published_at": "2026-12-24T10:00:21Z",
+            "url": "https://www.cnn.com/2026/12/24/business/mortgage-rates-adjustable-risk",
+            "sentiment_score": 0.1716,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Fed may have less room for further rate hikes in 2027 as tighter financial conditions cool inflation: Morgan Stanley",
+            "description": "Morgan Stanley argues tighter financial conditions could limit Fed rate hikes in 2027, with balanced markets and potential double-digit stock returns.",
+            "source": "BusinessLine",
+            "published_at": "2026-12-24T09:54:10Z",
+            "url": "https://www.thehindubusinessline.com/money-and-banking/fed-may-have-less-room-for-further-rate-hikes-in-2027-as-tighter-financial-conditions-cool-inflation-morgan-stanley/article71852077.ece",
+            "sentiment_score": 0.1082,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Infosys shares fall over 2%, down for second consecutive session. What are analysts saying ahead of Q3?",
+            "description": "Infosys shares fell 2% on Thursday, extending losses to a second session amid concerns over weak IT spending and rising US rate hike expectations. Ahead of Q3 results, ICICI Securities and Motilal Oswal expect subdued revenue growth and margin pressure, while…",
+            "source": "Economictimes.com",
+            "published_at": "2026-12-24T09:23:29Z",
+            "url": "https://m.economictimes.com/markets/stocks/news/infosys-shares-fall-over-2-down-for-second-consecutive-session-what-are-analysts-saying-ahead-of-q3/articleshow/137009891.cms",
+            "sentiment_score": 0.1465,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+            "description": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
+            "source": "Cointelegraph",
+            "published_at": "2026-12-24T09:08:08Z",
+            "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce",
+            "sentiment_score": 0.2967,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Some retailers cut costs to avoid holiday price hikes that might turn off US shoppers",
+            "description": "U.S. retailers have had to more seriously weigh the risks of alienating shoppers with price increases this holiday shopping season",
+            "source": "Abcnews.com",
+            "published_at": "2026-12-24T08:38:59Z",
+            "url": "https://abcnews.com/Business/wireStory/retailers-cut-costs-avoid-holiday-price-hikes-turn-139162424",
+            "sentiment_score": -0.1047,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Ionic Wealth sees profits powering markets in 2027",
+            "description": "The firm’s bear and bull cases place the index at about 25,600 and 35,400, respectively and estimates the probability of a flat-to-negative year at about 22%",
+            "source": "BusinessLine",
+            "published_at": "2026-12-24T07:46:01Z",
+            "url": "https://www.thehindubusinessline.com/markets/ionic-wealth-sees-profits-powering-markets-in-2027/article71852004.ece",
+            "sentiment_score": 0.6108,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Stocks up on Christmas Eve on US-China trade deal",
+            "description": "Stocks climbed on Christmas Eve jumped on the extension of a US-China trade truce, while sticky US inflation and bets on interest rate hikes held the dollar on track for its sharpest annual rise in four years.",
+            "source": "RTE",
+            "published_at": "2026-12-24T07:17:01Z",
+            "url": "https://www.rte.ie/news/business/2026/1224/1603982-shares-christmas-eve/",
+            "sentiment_score": 0.1376,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Sensex crashes 745 pts intraday: What's withholding Santa rally on D-St?",
+            "description": "Sensex Crash: Hemang Gor, senior research analyst at Axis Direct, said the market bias is neutral-to-range-bound and \"sticky US inflation\" has capped conviction.",
+            "source": "Business Standard",
+            "published_at": "2026-12-24T07:13:46Z",
+            "url": "https://www.business-standard.com/markets/news/sensex-crashes-745-pts-intraday-nifty-below-25-300-what-s-withholding-santa-rally-on-d-st-126122400397_1.html",
+            "sentiment_score": -0.143,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Gold rate prediction on Christmas Eve: Yellow metal recovers; will prices rise further as year-end holidays approach?",
+            "description": "Gold recovered on Christmas Eve, with buyers near $3,600 as a weaker US dollar supported prices. Indian gold rates also rose, though bullion remained cheaper than the previous week.",
+            "source": "Livemint",
+            "published_at": "2026-12-24T05:40:18Z",
+            "url": "https://www.livemint.com/money/gold-rate-prediction-on-christmas-eve-yellow-metal-recovers-will-prices-rise-further-as-year-end-holidays-approach-11798090043750.html",
+            "sentiment_score": 0.2213,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Sensex slides over 650 pts, Nifty below 25,350. 5 factors weighing on D-St ahead of Christmas",
+            "description": "Indian stock indices dropped more than 0.8% on Thursday, as Sensex and Nifty fell below 82,300 and 25,350. Midcap and smallcap shares declined more modestly, though Airtel, Hindustan Unilever and technology stocks weakened. Auto, FMCG and IT shares slid, whil…",
+            "source": "Economictimes.com",
+            "published_at": "2026-12-24T05:25:11Z",
+            "url": "https://m.economictimes.com/markets/stocks/news/why-is-market-falling-today-sensex-slides-over-650-pts-nifty-below-25350-5-factors-weighing-on-d-st-ahead-of-christmas/articleshow/137003720.cms",
+            "sentiment_score": 0.4571,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "atlas-risk-guard added to PyPI",
+            "description": "Strategy-agnostic Fail-Closed local Pre-Trade Risk Gate, Freqtrade Mixin, and @atlas_guard decorator (zero dependencies)",
+            "source": "Pypi.org",
+            "published_at": "2026-12-24T05:14:10Z",
+            "url": "https://pypi.org/project/atlas-risk-guard/",
+            "sentiment_score": -0.082,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "State Stablecoin Regulation Gets a 12-Month Bridge in Treasury’s GENIUS Act Rule",
+            "description": "The U.S. Department of the Treasury published a final rule on stablecoin regulation on December 23, 2026, settling how states can keep supervising their own payment stablecoin issuers under the GENIUS Act. The rule sets out the principles for deciding whether…",
+            "source": "Dcforecasts.com",
+            "published_at": "2026-12-24T04:44:57Z",
+            "url": "https://www.dcforecasts.com/regulation/state-stablecoin-regulation-genius-act-12-month-safe-harbor/",
+            "sentiment_score": 0.0607,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "omni-search-mcp added to PyPI",
+            "description": "FastMCP-based server that provides comprehensive web search functionality for LLM clients through the Model Context Protocol",
+            "source": "Pypi.org",
+            "published_at": "2026-12-24T04:18:03Z",
+            "url": "https://pypi.org/project/omni-search-mcp/",
+            "sentiment_score": 0.075,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Sensex falls 248 points, Nifty slips below 25,450 ahead of Christmas",
+            "description": "Sensex was at 82,717.77, down 247.56 points, or 0.30%; Nifty was at 25,421.20, down 104.80 points, or 0.41%",
+            "source": "BusinessLine",
+            "published_at": "2026-12-24T04:14:22Z",
+            "url": "https://www.thehindubusinessline.com/markets/sensex-falls-248-points-nifty-slips-below-25450-ahead-of-christmas/article71851460.ece",
+            "sentiment_score": 0.4019,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Sensex falls over 200 pts; Nifty slips below 25,500 as Christmas cheer fails to lift D-St. What lies ahead?",
+            "description": "Indian markets fell Thursday as subdued holiday trading pushed the Sensex down over 400 points and the Nifty lower by 137. Small-cap shares advanced, while mid-caps declined. IndiGo and UltraTech Cement gained, but Tech Mahindra Bank and HDFC Bank slipped. Fo…",
+            "source": "Economictimes.com",
+            "published_at": "2026-12-24T04:06:47Z",
+            "url": "https://m.economictimes.com/markets/stocks/news/sensex-falls-over-200-pts-nifty-slips-below-25500-as-christmas-cheer-fails-to-lift-d-st-what-lies-ahead/articleshow/137002288.cms",
+            "sentiment_score": 0.2556,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Gold, silver prices today, 24 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
+            "description": "Gold and silver prices today, 24 December: Check the latest 24K, 22K gold and 999 silver retail rates across Delhi, Mumbai, Kolkata and other major Indian cities, along with MCX market updates.",
+            "source": "Livemint",
+            "published_at": "2026-12-24T03:52:31Z",
+            "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-24-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11797944524817.html",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "Inflation Remains Well Above Fed Target",
+            "description": "“The U.S. economy is entering 2027 with the same problem that haunted it in 2026,” Politico reports. “Consumers are still getting squeezed by rising prices, and the Federal Reserve will convene for its January meeting under pressure to raise interest rates ag…",
+            "source": "Politicalwire.com",
+            "published_at": "2026-12-24T03:33:41Z",
+            "url": "https://politicalwire.com/2026/12/23/inflation-remains-well-above-fed-target/",
+            "sentiment_score": 0.0075,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
           {
             "currency": "USD",
             "title": "Gold subdued as US inflation data fuels Fed rate hike bets",
@@ -1364,190 +1604,10 @@
             "url": "https://biztoc.com/x/7e8f015ca2209db3",
             "sentiment_score": 0.1946,
             "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Price increases kept pressure on US consumers in November - The Boston Globe",
-            "description": "U.S. inflation stayed stubbornly high in November even with a drop in energy prices that had put pressure on costs all year, keeping pressure on consumers and on the Federal Reserve to consider further interest rate increases next year.",
-            "source": "The Boston Globe",
-            "published_at": "2026-12-23T22:31:54Z",
-            "url": "https://www.bostonglobe.com/2026/12/23/business/price-increases-kept-pressure-us-consumers-november/",
-            "sentiment_score": -0.3336,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Wall Street rises as Nvidia gains and inflation bites",
-            "description": "Wall Street ends higher as Nvidia gains and inflation data keeps rate-hike bets in focus. Read more at straitstimes.com.",
-            "source": "The Straits Times",
-            "published_at": "2026-12-23T21:29:15Z",
-            "url": "https://www.straitstimes.com/business/companies-markets/wall-st-ends-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution",
-            "sentiment_score": 0.34,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "US stocks end higher on Nvidia but trade choppy as inflation data spurs caution",
-            "description": "Wall Street's main indexes ended higher on Wednesday, led by Nvidia and chipmakers, as technology stocks recovered from the previous session's selloff. However, persistent underlying inflation and resilient economic growth strengthened expectations of further…",
-            "source": "Economictimes.com",
-            "published_at": "2026-12-23T21:06:28Z",
-            "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/us-stocks-end-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution/articleshow/136996086.cms",
-            "sentiment_score": 0.1979,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "A Wave of Evidence Now Suggests That AI Is Indeed Hollowing Out the Job Market",
-            "description": "\"It's starting to be, if not conclusive, then certainly a lot closer to conclusive.\"\nThe post A Wave of Evidence Now Suggests That AI Is Indeed Hollowing Out the Job Market appeared first on Futurism.",
-            "source": "Futurism",
-            "published_at": "2026-12-23T20:50:47Z",
-            "url": "https://futurism.com/future-society/evidence-shows-ai-hollowing-job-market",
-            "sentiment_score": -0.0775,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "FEDS Note: Cushion, Not Spree? Stock Market Wealth and Household Spending",
-            "description": "Sinem Hacıoğlu HokeThe recent resilience of US consumers' spending has received a lot of attention, and some discussions have focused on whether the strong stock market is supporting it. In this note, I ask whether families with more stock wealth spend more t…",
-            "source": "Federalreserve.gov",
-            "published_at": "2026-12-23T20:35:00Z",
-            "url": "https://www.federalreserve.gov/econres/notes/feds-notes/cushion-not-spree-stock-market-wealth-and-household-spending-20261223.html",
-            "sentiment_score": 0.6175,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "House Ways and Means Chair: Trump Economy Firing on All Cylinders",
-            "description": "House Ways and Means Committee chairman Rep. Jason Smith (R-MO) said the Trump economy is firing on all cylinders.\nThe post House Ways and Means Chair: Trump Economy Firing on All Cylinders appeared first on Breitbart.",
-            "source": "Breitbart News",
-            "published_at": "2026-12-23T20:03:51Z",
-            "url": "https://www.breitbart.com/politics/2026/12/23/house-ways-and-means-chair-trump-economy-firing-on-all-cylinders/",
-            "sentiment_score": -0.4138,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
-            "description": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors.",
-            "source": "Decrypt",
-            "published_at": "2026-12-23T20:01:02Z",
-            "url": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
-            "sentiment_score": -0.8419,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Caring for Loved Ones in a Thankless World",
-            "description": "Recently, Saturday Night Live aired a sketch about family caregivers. In a rare instance of true social conscience on a show that jumped the shark decades ago, the “Sisters” sketch proceeded to go viral. Yes, by portraying it as an issue that impacts primaril…",
-            "source": "Activistpost.com",
-            "published_at": "2026-12-23T20:00:00Z",
-            "url": "https://activistpost.com/caring-for-loved-ones-in-a-thankless-world/",
-            "sentiment_score": 0.7586,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Can’t make a dent in what you owe? How National Debt Relief service works",
-            "description": "It's time to get debt under control.",
-            "source": "New York Post",
-            "published_at": "2026-12-23T18:39:47Z",
-            "url": "https://nypost.com/business/how-national-debt-relief-works/",
-            "sentiment_score": -0.0012,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-            "description": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
-            "source": "CNBC",
-            "published_at": "2026-12-23T17:48:13Z",
-            "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-            "sentiment_score": -0.0361,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-            "description": "Bitcoin trades near $47,000 as US inflation exceeds expectations, December ETF outflows reach $2 billion and traders brace for a Christmas Day options expiry.",
-            "source": "Cointelegraph",
-            "published_at": "2026-12-23T17:40:18Z",
-            "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises",
-            "sentiment_score": 0.0077,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "Seven months in, economists grade Kevin Warsh's start as Fed chairman",
-            "description": "Seven months into his tenure as Federal Reserve chairman, Kevin Warsh has lived up to expectations for reforms to the central bank: He has established task forces to scrutinize long-standing practices and sought a broad range of input.\nBeyond that, his record…",
-            "source": "Biztoc.com",
-            "published_at": "2026-12-23T17:38:20Z",
-            "url": "https://biztoc.com/x/b6bca8ff1b0853c4",
-            "sentiment_score": 0.0,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "Kevin Warsh's Fed report card is in and there's one grade he can't fix alone",
-            "description": "Seven months into his tenure as Federal Reserve chairman, Kevin Warsh has lived up to expectations for reforms to the central bank: He has established task forces to scrutinize long-standing practices and sought a broad range of input. Beyond that, his record…",
-            "source": "Yahoo Entertainment",
-            "published_at": "2026-12-23T17:21:35Z",
-            "url": "https://finance.yahoo.com/economy/policy/article/seven-months-in-economists-grade-kevin-warshs-start-as-fed-chairman-172135925.html",
-            "sentiment_score": 0.1314,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
-            "description": "The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act’s January implementation.",
-            "source": "Cointelegraph",
-            "published_at": "2026-12-23T17:14:51Z",
-            "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout",
-            "sentiment_score": 0.175,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "New home sales plunge 11% to 4-year low as high mortgage rates keep market in slump",
-            "description": "With the Fed poised to raise interest rates again in early 2027, economists only expect a recovery in 2028.",
-            "source": "New York Post",
-            "published_at": "2026-12-23T16:58:57Z",
-            "url": "https://nypost.com/2026/12/23/business/new-home-sales-plunge-11-to-4-year-low-as-high-mortgage-rates-keep-market-in-slump/",
-            "sentiment_score": -0.0075,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "When to switch savings accounts for a higher rate",
-            "description": "You could be earning more interest in a higher-yielding savings account, but sometimes switching banks or opening a new account may not be worth the hassle.",
-            "source": "CNBC",
-            "published_at": "2026-12-23T16:41:12Z",
-            "url": "https://www.cnbc.com/make-it/2026/12/23/when-to-switch-savings-accounts.html",
-            "sentiment_score": 0.0114,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "XRP Price Is Just One Bad Day Away From Losing $0.75",
-            "description": "XRP has traded above 80 cents on three of the past four completed days. It finished below that level every time, including twice below 78 cents.",
-            "source": "newsBTC",
-            "published_at": "2026-12-23T16:37:20Z",
-            "url": "https://www.newsbtc.com/analysis/xrp/xrp-price-80-cent-rejections/",
-            "sentiment_score": -0.5088,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Smaller Banks Find a $500 Billion Way to Compete for Business Deposits",
-            "description": "A community bank that wants to handle a company’s $10 million payroll has traditionally faced a disadvantage when competing against the country’s largest financial institutions. It has to convince the company that its money is safe. Smaller banks have a $500 …",
-            "source": "pymnts.com",
-            "published_at": "2026-12-23T16:27:39Z",
-            "url": "https://www.pymnts.com/news/banking/2026/smaller-banks-find-a-500-billion-way-to-compete-for-business-deposits/",
-            "sentiment_score": 0.082,
-            "sentiment_label": "บวกเล็กน้อย"
           }
         ]
       },
-      "net_score": -0.048,
+      "net_score": -0.1296,
       "bias": "ไม่มีความเอียงชัดเจนจากข่าว (สัญญาณอ่อน/เป็นกลาง)",
       "signal_risk_evaluation": {
         "confidence_level": "ต่ำ",
@@ -1557,28 +1617,28 @@
     },
     "technical": {
       "pair": "AUDUSD",
-      "price_now": 0.65185,
+      "price_now": 0.65257,
       "ma_signal": "ขาขึ้น (เส้นเร็วอยู่เหนือเส้นช้า)",
       "ma_crossed_this_bar": false,
-      "rsi_value": 52.5,
-      "rsi_signal": "โซนกลาง (RSI=52.5)",
-      "macd_signal": "โมเมนตัมขาลง (MACD ใต้ signal)",
-      "atr_value": 0.0005,
-      "suggested_sl_distance": 0.00074,
+      "rsi_value": 61.5,
+      "rsi_signal": "โซนกลาง (RSI=61.5)",
+      "macd_signal": "โมเมนตัมขาขึ้น (MACD เหนือ signal)",
+      "atr_value": 0.00035,
+      "suggested_sl_distance": 0.00053,
       "bb_signal": "ราคาอยู่ในกรอบปกติ",
-      "technical_vote": 0,
-      "technical_bias": "ไม่ชัดเจน (NEUTRAL)",
-      "trend_direction": "none",
-      "trend_label": "ไม่มีเทรนด์ชัด (MA กับ MACD ขัดกัน)",
+      "technical_vote": 2,
+      "technical_bias": "แนวโน้มขาขึ้น (BULLISH)",
+      "trend_direction": "up",
+      "trend_label": "ขาขึ้น (MA และ MACD เห็นตรงกัน)",
       "entry_signal": 0
     },
     "combined_signal": {
       "pair": "AUDUSD",
       "action": "WAIT",
       "confidence": "-",
-      "reason": "ไม่มีเทรนด์ชัด (MA กับ MACD ขัดกัน) — ไม่เทรดตอนไม่มีเทรนด์"
+      "reason": "เทรนด์ขาขึ้น (MA และ MACD เห็นตรงกัน) แต่ราคายังไม่ย่อ (RSI=61.5) — รอจังหวะเข้าที่ดีกว่า"
     },
-    "generated_at": "2026-12-25T02:21:05.714497+00:00"
+    "generated_at": "2026-12-25T10:09:20.193976+00:00"
   },
   {
     "pair": "XAUUSD",
@@ -1587,10 +1647,40 @@
       "base_currency": "XAU",
       "quote_currency": "USD",
       "base_sentiment": {
-        "average_score": 0.0673,
+        "average_score": 0.1007,
         "label": "บวกเล็กน้อย",
-        "article_count": 12,
+        "article_count": 15,
         "scored_articles": [
+          {
+            "currency": "XAU",
+            "title": "Gold rate prediction on Christmas Eve: Yellow metal recovers; will prices rise further as year-end holidays approach?",
+            "description": "Gold recovered on Christmas Eve, with buyers near $3,600 as a weaker US dollar supported prices. Indian gold rates also rose, though bullion remained cheaper than the previous week.",
+            "source": "Livemint",
+            "published_at": "2026-12-24T05:40:18Z",
+            "url": "https://www.livemint.com/money/gold-rate-prediction-on-christmas-eve-yellow-metal-recovers-will-prices-rise-further-as-year-end-holidays-approach-11798090043750.html",
+            "sentiment_score": 0.2213,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "XAU",
+            "title": "Gold price jumps Rs 2,500 per tola in domestic market",
+            "description": "KATHMANDU: The price of gold in the domestic market has surged by Rs 2,500 per tola today, following a modest increase of Rs 500 in the previous trading session. According to the Federation of Nepal Gold and Silver Dealers’ Association, gold is now being trad…",
+            "source": "Khabarhub.com",
+            "published_at": "2026-12-24T05:26:44Z",
+            "url": "https://english.khabarhub.com/2026/24/580815/",
+            "sentiment_score": 0.0955,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "XAU",
+            "title": "Gold rate on December 24: Check how much 22k gold prices cost at Malabar Gold, Kalyan Jewellers, Tanishq across cities",
+            "description": "Gold prices edged higher on December 24, with 22-carat rates rising at major jewellery retailers such as Tanishq, Kalyan Jewellers, and Malabar Gold &amp; Diamonds. International spot gold also traded in positive territory amid ongoing concerns over the US Fe…",
+            "source": "Livemint",
+            "published_at": "2026-12-24T04:37:50Z",
+            "url": "https://www.livemint.com/money/personal-finance/gold-rate-on-december-24-check-how-much-22k-gold-prices-cost-at-malabar-gold-kalyan-jewellers-tanishq-across-cities-11798083737706.html",
+            "sentiment_score": 0.1672,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
           {
             "currency": "XAU",
             "title": "Economic Digest: A Snapshot of Nepal’s Business News",
@@ -1714,10 +1804,190 @@
         ]
       },
       "quote_sentiment": {
-        "average_score": 0.048,
-        "label": "เป็นกลาง (Neutral)",
+        "average_score": 0.1296,
+        "label": "บวกเล็กน้อย",
         "article_count": 30,
         "scored_articles": [
+          {
+            "currency": "USD",
+            "title": "U.S. inflation sticky, Washington-Beijing truce extended",
+            "description": "Investing.com - U.S. inflation remained stubbornly elevated in November, reinforcing expectations that the Federal Reserve will need to keep monetary policy restrictive even as consumer spending picked up ahead of the holiday shopping season.\nMeanwhile, OpenA…",
+            "source": "Biztoc.com",
+            "published_at": "2026-12-24T10:05:51Z",
+            "url": "https://biztoc.com/x/5ffc52128bfad37b",
+            "sentiment_score": 0.0232,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "A wave of homeowners are about to see their mortgage payments jump. Here’s why | CNN Business",
+            "description": "When Joshua Peng bought his home in 2020, he secured a mortgage rate below 3% — the kind of rate today’s homebuyers can only dream of.",
+            "source": "CNN",
+            "published_at": "2026-12-24T10:00:21Z",
+            "url": "https://www.cnn.com/2026/12/24/business/mortgage-rates-adjustable-risk",
+            "sentiment_score": 0.1716,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Fed may have less room for further rate hikes in 2027 as tighter financial conditions cool inflation: Morgan Stanley",
+            "description": "Morgan Stanley argues tighter financial conditions could limit Fed rate hikes in 2027, with balanced markets and potential double-digit stock returns.",
+            "source": "BusinessLine",
+            "published_at": "2026-12-24T09:54:10Z",
+            "url": "https://www.thehindubusinessline.com/money-and-banking/fed-may-have-less-room-for-further-rate-hikes-in-2027-as-tighter-financial-conditions-cool-inflation-morgan-stanley/article71852077.ece",
+            "sentiment_score": 0.1082,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Infosys shares fall over 2%, down for second consecutive session. What are analysts saying ahead of Q3?",
+            "description": "Infosys shares fell 2% on Thursday, extending losses to a second session amid concerns over weak IT spending and rising US rate hike expectations. Ahead of Q3 results, ICICI Securities and Motilal Oswal expect subdued revenue growth and margin pressure, while…",
+            "source": "Economictimes.com",
+            "published_at": "2026-12-24T09:23:29Z",
+            "url": "https://m.economictimes.com/markets/stocks/news/infosys-shares-fall-over-2-down-for-second-consecutive-session-what-are-analysts-saying-ahead-of-q3/articleshow/137009891.cms",
+            "sentiment_score": 0.1465,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+            "description": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
+            "source": "Cointelegraph",
+            "published_at": "2026-12-24T09:08:08Z",
+            "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce",
+            "sentiment_score": 0.2967,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Some retailers cut costs to avoid holiday price hikes that might turn off US shoppers",
+            "description": "U.S. retailers have had to more seriously weigh the risks of alienating shoppers with price increases this holiday shopping season",
+            "source": "Abcnews.com",
+            "published_at": "2026-12-24T08:38:59Z",
+            "url": "https://abcnews.com/Business/wireStory/retailers-cut-costs-avoid-holiday-price-hikes-turn-139162424",
+            "sentiment_score": -0.1047,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Ionic Wealth sees profits powering markets in 2027",
+            "description": "The firm’s bear and bull cases place the index at about 25,600 and 35,400, respectively and estimates the probability of a flat-to-negative year at about 22%",
+            "source": "BusinessLine",
+            "published_at": "2026-12-24T07:46:01Z",
+            "url": "https://www.thehindubusinessline.com/markets/ionic-wealth-sees-profits-powering-markets-in-2027/article71852004.ece",
+            "sentiment_score": 0.6108,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Stocks up on Christmas Eve on US-China trade deal",
+            "description": "Stocks climbed on Christmas Eve jumped on the extension of a US-China trade truce, while sticky US inflation and bets on interest rate hikes held the dollar on track for its sharpest annual rise in four years.",
+            "source": "RTE",
+            "published_at": "2026-12-24T07:17:01Z",
+            "url": "https://www.rte.ie/news/business/2026/1224/1603982-shares-christmas-eve/",
+            "sentiment_score": 0.1376,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Sensex crashes 745 pts intraday: What's withholding Santa rally on D-St?",
+            "description": "Sensex Crash: Hemang Gor, senior research analyst at Axis Direct, said the market bias is neutral-to-range-bound and \"sticky US inflation\" has capped conviction.",
+            "source": "Business Standard",
+            "published_at": "2026-12-24T07:13:46Z",
+            "url": "https://www.business-standard.com/markets/news/sensex-crashes-745-pts-intraday-nifty-below-25-300-what-s-withholding-santa-rally-on-d-st-126122400397_1.html",
+            "sentiment_score": -0.143,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Gold rate prediction on Christmas Eve: Yellow metal recovers; will prices rise further as year-end holidays approach?",
+            "description": "Gold recovered on Christmas Eve, with buyers near $3,600 as a weaker US dollar supported prices. Indian gold rates also rose, though bullion remained cheaper than the previous week.",
+            "source": "Livemint",
+            "published_at": "2026-12-24T05:40:18Z",
+            "url": "https://www.livemint.com/money/gold-rate-prediction-on-christmas-eve-yellow-metal-recovers-will-prices-rise-further-as-year-end-holidays-approach-11798090043750.html",
+            "sentiment_score": 0.2213,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Sensex slides over 650 pts, Nifty below 25,350. 5 factors weighing on D-St ahead of Christmas",
+            "description": "Indian stock indices dropped more than 0.8% on Thursday, as Sensex and Nifty fell below 82,300 and 25,350. Midcap and smallcap shares declined more modestly, though Airtel, Hindustan Unilever and technology stocks weakened. Auto, FMCG and IT shares slid, whil…",
+            "source": "Economictimes.com",
+            "published_at": "2026-12-24T05:25:11Z",
+            "url": "https://m.economictimes.com/markets/stocks/news/why-is-market-falling-today-sensex-slides-over-650-pts-nifty-below-25350-5-factors-weighing-on-d-st-ahead-of-christmas/articleshow/137003720.cms",
+            "sentiment_score": 0.4571,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "atlas-risk-guard added to PyPI",
+            "description": "Strategy-agnostic Fail-Closed local Pre-Trade Risk Gate, Freqtrade Mixin, and @atlas_guard decorator (zero dependencies)",
+            "source": "Pypi.org",
+            "published_at": "2026-12-24T05:14:10Z",
+            "url": "https://pypi.org/project/atlas-risk-guard/",
+            "sentiment_score": -0.082,
+            "sentiment_label": "ลบเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "State Stablecoin Regulation Gets a 12-Month Bridge in Treasury’s GENIUS Act Rule",
+            "description": "The U.S. Department of the Treasury published a final rule on stablecoin regulation on December 23, 2026, settling how states can keep supervising their own payment stablecoin issuers under the GENIUS Act. The rule sets out the principles for deciding whether…",
+            "source": "Dcforecasts.com",
+            "published_at": "2026-12-24T04:44:57Z",
+            "url": "https://www.dcforecasts.com/regulation/state-stablecoin-regulation-genius-act-12-month-safe-harbor/",
+            "sentiment_score": 0.0607,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "omni-search-mcp added to PyPI",
+            "description": "FastMCP-based server that provides comprehensive web search functionality for LLM clients through the Model Context Protocol",
+            "source": "Pypi.org",
+            "published_at": "2026-12-24T04:18:03Z",
+            "url": "https://pypi.org/project/omni-search-mcp/",
+            "sentiment_score": 0.075,
+            "sentiment_label": "บวกเล็กน้อย"
+          },
+          {
+            "currency": "USD",
+            "title": "Sensex falls 248 points, Nifty slips below 25,450 ahead of Christmas",
+            "description": "Sensex was at 82,717.77, down 247.56 points, or 0.30%; Nifty was at 25,421.20, down 104.80 points, or 0.41%",
+            "source": "BusinessLine",
+            "published_at": "2026-12-24T04:14:22Z",
+            "url": "https://www.thehindubusinessline.com/markets/sensex-falls-248-points-nifty-slips-below-25450-ahead-of-christmas/article71851460.ece",
+            "sentiment_score": 0.4019,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Sensex falls over 200 pts; Nifty slips below 25,500 as Christmas cheer fails to lift D-St. What lies ahead?",
+            "description": "Indian markets fell Thursday as subdued holiday trading pushed the Sensex down over 400 points and the Nifty lower by 137. Small-cap shares advanced, while mid-caps declined. IndiGo and UltraTech Cement gained, but Tech Mahindra Bank and HDFC Bank slipped. Fo…",
+            "source": "Economictimes.com",
+            "published_at": "2026-12-24T04:06:47Z",
+            "url": "https://m.economictimes.com/markets/stocks/news/sensex-falls-over-200-pts-nifty-slips-below-25500-as-christmas-cheer-fails-to-lift-d-st-what-lies-ahead/articleshow/137002288.cms",
+            "sentiment_score": 0.2556,
+            "sentiment_label": "บวกชัดเจน (Bullish)"
+          },
+          {
+            "currency": "USD",
+            "title": "Gold, silver prices today, 24 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
+            "description": "Gold and silver prices today, 24 December: Check the latest 24K, 22K gold and 999 silver retail rates across Delhi, Mumbai, Kolkata and other major Indian cities, along with MCX market updates.",
+            "source": "Livemint",
+            "published_at": "2026-12-24T03:52:31Z",
+            "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-24-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11797944524817.html",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "Inflation Remains Well Above Fed Target",
+            "description": "“The U.S. economy is entering 2027 with the same problem that haunted it in 2026,” Politico reports. “Consumers are still getting squeezed by rising prices, and the Federal Reserve will convene for its January meeting under pressure to raise interest rates ag…",
+            "source": "Politicalwire.com",
+            "published_at": "2026-12-24T03:33:41Z",
+            "url": "https://politicalwire.com/2026/12/23/inflation-remains-well-above-fed-target/",
+            "sentiment_score": 0.0075,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
           {
             "currency": "USD",
             "title": "Gold subdued as US inflation data fuels Fed rate hike bets",
@@ -1837,190 +2107,10 @@
             "url": "https://biztoc.com/x/7e8f015ca2209db3",
             "sentiment_score": 0.1946,
             "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Price increases kept pressure on US consumers in November - The Boston Globe",
-            "description": "U.S. inflation stayed stubbornly high in November even with a drop in energy prices that had put pressure on costs all year, keeping pressure on consumers and on the Federal Reserve to consider further interest rate increases next year.",
-            "source": "The Boston Globe",
-            "published_at": "2026-12-23T22:31:54Z",
-            "url": "https://www.bostonglobe.com/2026/12/23/business/price-increases-kept-pressure-us-consumers-november/",
-            "sentiment_score": -0.3336,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Wall Street rises as Nvidia gains and inflation bites",
-            "description": "Wall Street ends higher as Nvidia gains and inflation data keeps rate-hike bets in focus. Read more at straitstimes.com.",
-            "source": "The Straits Times",
-            "published_at": "2026-12-23T21:29:15Z",
-            "url": "https://www.straitstimes.com/business/companies-markets/wall-st-ends-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution",
-            "sentiment_score": 0.34,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "US stocks end higher on Nvidia but trade choppy as inflation data spurs caution",
-            "description": "Wall Street's main indexes ended higher on Wednesday, led by Nvidia and chipmakers, as technology stocks recovered from the previous session's selloff. However, persistent underlying inflation and resilient economic growth strengthened expectations of further…",
-            "source": "Economictimes.com",
-            "published_at": "2026-12-23T21:06:28Z",
-            "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/us-stocks-end-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution/articleshow/136996086.cms",
-            "sentiment_score": 0.1979,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "A Wave of Evidence Now Suggests That AI Is Indeed Hollowing Out the Job Market",
-            "description": "\"It's starting to be, if not conclusive, then certainly a lot closer to conclusive.\"\nThe post A Wave of Evidence Now Suggests That AI Is Indeed Hollowing Out the Job Market appeared first on Futurism.",
-            "source": "Futurism",
-            "published_at": "2026-12-23T20:50:47Z",
-            "url": "https://futurism.com/future-society/evidence-shows-ai-hollowing-job-market",
-            "sentiment_score": -0.0775,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "FEDS Note: Cushion, Not Spree? Stock Market Wealth and Household Spending",
-            "description": "Sinem Hacıoğlu HokeThe recent resilience of US consumers' spending has received a lot of attention, and some discussions have focused on whether the strong stock market is supporting it. In this note, I ask whether families with more stock wealth spend more t…",
-            "source": "Federalreserve.gov",
-            "published_at": "2026-12-23T20:35:00Z",
-            "url": "https://www.federalreserve.gov/econres/notes/feds-notes/cushion-not-spree-stock-market-wealth-and-household-spending-20261223.html",
-            "sentiment_score": 0.6175,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "House Ways and Means Chair: Trump Economy Firing on All Cylinders",
-            "description": "House Ways and Means Committee chairman Rep. Jason Smith (R-MO) said the Trump economy is firing on all cylinders.\nThe post House Ways and Means Chair: Trump Economy Firing on All Cylinders appeared first on Breitbart.",
-            "source": "Breitbart News",
-            "published_at": "2026-12-23T20:03:51Z",
-            "url": "https://www.breitbart.com/politics/2026/12/23/house-ways-and-means-chair-trump-economy-firing-on-all-cylinders/",
-            "sentiment_score": -0.4138,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
-            "description": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors.",
-            "source": "Decrypt",
-            "published_at": "2026-12-23T20:01:02Z",
-            "url": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
-            "sentiment_score": -0.8419,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Caring for Loved Ones in a Thankless World",
-            "description": "Recently, Saturday Night Live aired a sketch about family caregivers. In a rare instance of true social conscience on a show that jumped the shark decades ago, the “Sisters” sketch proceeded to go viral. Yes, by portraying it as an issue that impacts primaril…",
-            "source": "Activistpost.com",
-            "published_at": "2026-12-23T20:00:00Z",
-            "url": "https://activistpost.com/caring-for-loved-ones-in-a-thankless-world/",
-            "sentiment_score": 0.7586,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Can’t make a dent in what you owe? How National Debt Relief service works",
-            "description": "It's time to get debt under control.",
-            "source": "New York Post",
-            "published_at": "2026-12-23T18:39:47Z",
-            "url": "https://nypost.com/business/how-national-debt-relief-works/",
-            "sentiment_score": -0.0012,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-            "description": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
-            "source": "CNBC",
-            "published_at": "2026-12-23T17:48:13Z",
-            "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-            "sentiment_score": -0.0361,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-            "description": "Bitcoin trades near $47,000 as US inflation exceeds expectations, December ETF outflows reach $2 billion and traders brace for a Christmas Day options expiry.",
-            "source": "Cointelegraph",
-            "published_at": "2026-12-23T17:40:18Z",
-            "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises",
-            "sentiment_score": 0.0077,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "Seven months in, economists grade Kevin Warsh's start as Fed chairman",
-            "description": "Seven months into his tenure as Federal Reserve chairman, Kevin Warsh has lived up to expectations for reforms to the central bank: He has established task forces to scrutinize long-standing practices and sought a broad range of input.\nBeyond that, his record…",
-            "source": "Biztoc.com",
-            "published_at": "2026-12-23T17:38:20Z",
-            "url": "https://biztoc.com/x/b6bca8ff1b0853c4",
-            "sentiment_score": 0.0,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "Kevin Warsh's Fed report card is in and there's one grade he can't fix alone",
-            "description": "Seven months into his tenure as Federal Reserve chairman, Kevin Warsh has lived up to expectations for reforms to the central bank: He has established task forces to scrutinize long-standing practices and sought a broad range of input. Beyond that, his record…",
-            "source": "Yahoo Entertainment",
-            "published_at": "2026-12-23T17:21:35Z",
-            "url": "https://finance.yahoo.com/economy/policy/article/seven-months-in-economists-grade-kevin-warshs-start-as-fed-chairman-172135925.html",
-            "sentiment_score": 0.1314,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
-            "description": "The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act’s January implementation.",
-            "source": "Cointelegraph",
-            "published_at": "2026-12-23T17:14:51Z",
-            "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout",
-            "sentiment_score": 0.175,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "New home sales plunge 11% to 4-year low as high mortgage rates keep market in slump",
-            "description": "With the Fed poised to raise interest rates again in early 2027, economists only expect a recovery in 2028.",
-            "source": "New York Post",
-            "published_at": "2026-12-23T16:58:57Z",
-            "url": "https://nypost.com/2026/12/23/business/new-home-sales-plunge-11-to-4-year-low-as-high-mortgage-rates-keep-market-in-slump/",
-            "sentiment_score": -0.0075,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "When to switch savings accounts for a higher rate",
-            "description": "You could be earning more interest in a higher-yielding savings account, but sometimes switching banks or opening a new account may not be worth the hassle.",
-            "source": "CNBC",
-            "published_at": "2026-12-23T16:41:12Z",
-            "url": "https://www.cnbc.com/make-it/2026/12/23/when-to-switch-savings-accounts.html",
-            "sentiment_score": 0.0114,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "XRP Price Is Just One Bad Day Away From Losing $0.75",
-            "description": "XRP has traded above 80 cents on three of the past four completed days. It finished below that level every time, including twice below 78 cents.",
-            "source": "newsBTC",
-            "published_at": "2026-12-23T16:37:20Z",
-            "url": "https://www.newsbtc.com/analysis/xrp/xrp-price-80-cent-rejections/",
-            "sentiment_score": -0.5088,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Smaller Banks Find a $500 Billion Way to Compete for Business Deposits",
-            "description": "A community bank that wants to handle a company’s $10 million payroll has traditionally faced a disadvantage when competing against the country’s largest financial institutions. It has to convince the company that its money is safe. Smaller banks have a $500 …",
-            "source": "pymnts.com",
-            "published_at": "2026-12-23T16:27:39Z",
-            "url": "https://www.pymnts.com/news/banking/2026/smaller-banks-find-a-500-billion-way-to-compete-for-business-deposits/",
-            "sentiment_score": 0.082,
-            "sentiment_label": "บวกเล็กน้อย"
           }
         ]
       },
-      "net_score": 0.0193,
+      "net_score": -0.0289,
       "bias": "ไม่มีความเอียงชัดเจนจากข่าว (สัญญาณอ่อน/เป็นกลาง)",
       "signal_risk_evaluation": {
         "confidence_level": "ต่ำ",
@@ -2036,8 +2126,8 @@
       "rsi_value": 57.1,
       "rsi_signal": "โซนกลาง (RSI=57.1)",
       "macd_signal": "โมเมนตัมขาขึ้น (MACD เหนือ signal)",
-      "atr_value": 13.19887,
-      "suggested_sl_distance": 19.7983,
+      "atr_value": 13.19896,
+      "suggested_sl_distance": 19.79843,
       "bb_signal": "ราคาอยู่ในกรอบปกติ",
       "technical_vote": 2,
       "technical_bias": "แนวโน้มขาขึ้น (BULLISH)",
@@ -2051,6 +2141,6 @@
       "confidence": "-",
       "reason": "เทรนด์ขาขึ้น (MA และ MACD เห็นตรงกัน) แต่ราคายังไม่ย่อ (RSI=57.1) — รอจังหวะเข้าที่ดีกว่า"
     },
-    "generated_at": "2026-12-25T02:21:05.714497+00:00"
+    "generated_at": "2026-12-25T10:09:20.193976+00:00"
   }
 ]
