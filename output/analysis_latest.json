@@ -6,9 +6,9 @@
       "base_currency": "EUR",
       "quote_currency": "USD",
       "base_sentiment": {
-        "average_score": -0.1577,
-        "label": "ลบเล็กน้อย",
-        "article_count": 5,
+        "average_score": 0.0,
+        "label": "เป็นกลาง (Neutral)",
+        "article_count": 1,
         "scored_articles": [
           {
             "currency": "EUR",
@@ -19,54 +19,34 @@
             "url": "https://www.rte.ie/news/business/2026/1225/1603803-10-trends-to-watch-in-2027/",
             "sentiment_score": 0.0,
             "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "EUR",
-            "title": "Europeans hit by Christmas chaos as costs soar and disruption spreads",
-            "description": "European households are cutting Christmas spending as energy bills soar, retailers struggle, and travel and cyber disruptions mount Read Full Article at RT.com",
-            "source": "Rt-english.com",
-            "published_at": "2026-12-24T21:05:29Z",
-            "url": "https://rt-english.com/business/650537-europe-christmas-chaos-gloom/",
-            "sentiment_score": -0.6576,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "EUR",
-            "title": "ECB likely to pause rate hikes at next meeting",
-            "description": "The European Central Bank is very likely to take a break from raising interest rates at its next meeting, ECB policymaker Yannis Stournaras told Reuters today.",
-            "source": "RTE",
-            "published_at": "2026-12-24T12:27:51Z",
-            "url": "https://www.rte.ie/news/business/2026/1224/1604009-ecb-hikes/",
-            "sentiment_score": 0.1376,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "EUR",
-            "title": "EU announces digital euro deal, lays groundwork for future offline payments",
-            "description": "Paying for groceries or a morning coffee across Europe using a free, official digital wallet that requires no transaction fees and no internet connection is moving closer to reality. On Thursday, European Union lawmakers announced a landmark political agreeme…",
-            "source": "Activistpost.com",
-            "published_at": "2026-12-24T10:53:00Z",
-            "url": "https://activistpost.com/eu-announces-digital-euro-deal-lays-groundwork-for-future-offline-payments/",
-            "sentiment_score": -0.0741,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "EUR",
-            "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
-            "description": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
-            "source": "Europa.eu",
-            "published_at": "2026-12-24T07:00:00Z",
-            "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
-            "sentiment_score": 0.0,
-            "sentiment_label": "เป็นกลาง (Neutral)"
           }
         ]
       },
       "quote_sentiment": {
-        "average_score": 0.0581,
-        "label": "บวกเล็กน้อย",
-        "article_count": 30,
+        "average_score": 0.035,
+        "label": "เป็นกลาง (Neutral)",
+        "article_count": 23,
         "scored_articles": [
+          {
+            "currency": "USD",
+            "title": "factorset 0.2.0",
+            "description": "A lightweight Python framework for building global & US macroeconomic factors using Yahoo Finance, Federal Reserve (FRED), and BLS data.",
+            "source": "Pypi.org",
+            "published_at": "2026-12-25T23:42:45Z",
+            "url": "https://pypi.org/project/factorset/0.2.0/",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "factorset 0.1.0",
+            "description": "A lightweight Python framework for building global & US macroeconomic factors using Yahoo Finance, Federal Reserve (FRED), and BLS data.",
+            "source": "Pypi.org",
+            "published_at": "2026-12-25T22:51:09Z",
+            "url": "https://pypi.org/project/factorset/0.1.0/",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
           {
             "currency": "USD",
             "title": "Six Days Left: Can Bitcoin Still Hit Bernstein’s $125,000 Target?",
@@ -276,104 +256,14 @@
             "url": "https://biztoc.com/x/6693ee84a01c5d96",
             "sentiment_score": -0.1764,
             "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Fed gets another warning as inflation reaches a 3-year high",
-            "description": "Cheaper gasoline was supposed to bring some holiday relief on prices. Instead, the inflation measure the Federal Reserve watches most closely showed underlying price pressures getting worse in November.\nThe personal consumption expenditures price index rose 3…",
-            "source": "Biztoc.com",
-            "published_at": "2026-12-24T21:44:06Z",
-            "url": "https://biztoc.com/x/924431130062ed5f",
-            "sentiment_score": -0.1764,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
-            "description": "Wall Street closes higher for the week as megacap gains and a six-month US-China trade truce lift sentiment in the shortened Christmas Eve session.",
-            "source": "CNA",
-            "published_at": "2026-12-24T21:43:49Z",
-            "url": "https://www.channelnewsasia.com/business/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains-6736541",
-            "sentiment_score": 0.5987,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Gold rises above $3,635/oz as oil prices ease inflation dears, markets brace for Fed rate hike",
-            "description": "Gold rises above $3,635/oz as oil prices ease inflation dears, markets brace for Fed rate hikemoneycontrol.com",
-            "source": "Moneycontrol",
-            "published_at": "2026-12-24T20:06:59Z",
-            "url": "https://www.moneycontrol.com/news/business/gold-rises-above-3-635-oz-as-oil-prices-ease-inflation-dears-markets-brace-for-fed-rate-hike-14111182.html",
-            "sentiment_score": 0.6597,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Congress: Spend, Spend, Borrow, Borrow, Inflate, Inflate - Until We Crash",
-            "description": "Congress: Spend, Spend, Borrow, Borrow, Inflate, Inflate - Until We Crash\n\n Authored by Rep. John J. Duncan Jr.\r\nThe year I was first elected to Congress—1988—our national debt was a little over $2.6 trillion. That was how much debt our national government ha…",
-            "source": "Zerohedge.com",
-            "published_at": "2026-12-24T20:05:00Z",
-            "url": "https://www.zerohedge.com/political/congress-spend-spend-borrow-borrow-inflate-inflate-until-we-crash",
-            "sentiment_score": -0.5128,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Stocks get Christmas boost from US-China trade truce, dollar firm",
-            "description": "Global stocks rose on Christmas Eve after the US and China extended their trade truce, while sticky US inflation and expectations of higher interest rates supported the dollar.",
-            "source": "Business Standard",
-            "published_at": "2026-12-24T18:23:13Z",
-            "url": "https://www.business-standard.com/markets/news/stocks-get-christmas-boost-from-us-china-trade-truce-dollar-firm-126122401277_1.html",
-            "sentiment_score": 0.4759,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Markets fall nearly 2% this week as global cues sour investor sentiment",
-            "description": "Sensex and Nifty fell nearly 1% on Thursday, taking weekly losses to around 1.8%, as concerns over tighter US monetary policy and oil-price volatility weighed on investor sentiment.",
-            "source": "Business Standard",
-            "published_at": "2026-12-24T18:17:38Z",
-            "url": "https://www.business-standard.com/markets/news/markets-fall-nearly-2-this-week-as-global-cues-sour-investor-sentiment-126122401462_1.html",
-            "sentiment_score": 0.0,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "US stocks end higher on Christmas Eve on trade optimism, megacap gains",
-            "description": "US stocks ended higher on Christmas Eve, with the Dow Jones, S&P 500 and Nasdaq posting gains in a shortened trading session. An extension of the US-China trade truce lifted investor sentiment, while gains in megacap stocks supported Wall Street. Investors al…",
-            "source": "Economictimes.com",
-            "published_at": "2026-12-24T18:10:53Z",
-            "url": "https://m.economictimes.com/markets/us-stocks/news/us-stocks-end-higher-on-christmas-eve-on-trade-optimism-megacap-gains/articleshow/137025192.cms",
-            "sentiment_score": 0.7148,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Average US 30-year mortgage rate inches up to 7.21% this week",
-            "description": "The average long-term U.S. mortgage rate inched up this week, adding to the overall costs for home shoppers",
-            "source": "Abcnews.com",
-            "published_at": "2026-12-24T17:16:14Z",
-            "url": "https://abcnews.com/Business/wireStory/average-us-30-year-mortgage-rate-inches-721-139170029",
-            "sentiment_score": 0.0,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-            "description": "Bitcoin climbed ahead of a $9.5 billion Christmas Day options expiry, while US spot Bitcoin ETFs headed toward their first year of net outflows.",
-            "source": "Cointelegraph",
-            "published_at": "2026-12-24T16:26:00Z",
-            "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks",
-            "sentiment_score": -0.2883,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
           }
         ]
       },
-      "net_score": -0.2158,
-      "bias": "เอียงลบต่อ EUR (มีแนวโน้มกดราคาลง)",
+      "net_score": -0.035,
+      "bias": "ไม่มีความเอียงชัดเจนจากข่าว (สัญญาณอ่อน/เป็นกลาง)",
       "signal_risk_evaluation": {
-        "confidence_level": "ปานกลาง",
-        "reason": "มีความเอียงพอสมควร แต่ควรยืนยันด้วย technical analysis ร่วมด้วย",
+        "confidence_level": "ต่ำ",
+        "reason": "คะแนน sentiment อ่อน ไม่ชัดเจนพอ",
         "warning": "คำเตือน: สัญญาณจากข่าวเพียงอย่างเดียวไม่ควรใช้ตัดสินใจเข้าเทรด ควรใช้ร่วมกับ technical analysis, risk management ที่เข้มงวด และไม่ควรถือเป็นคำแนะนำการลงทุน"
       }
     },
@@ -400,7 +290,7 @@
       "confidence": "-",
       "reason": "ไม่มีเทรนด์ชัด (MA กับ MACD ขัดกัน) — ไม่เทรดตอนไม่มีเทรนด์"
     },
-    "generated_at": "2026-12-26T20:44:13.580240+00:00"
+    "generated_at": "2026-12-27T00:31:13.558626+00:00"
   },
   {
     "pair": "GBPUSD",
@@ -409,9 +299,9 @@
       "base_currency": "GBP",
       "quote_currency": "USD",
       "base_sentiment": {
-        "average_score": -0.2437,
-        "label": "ลบเล็กน้อย",
-        "article_count": 4,
+        "average_score": -0.3009,
+        "label": "ลบชัดเจน (Bearish)",
+        "article_count": 2,
         "scored_articles": [
           {
             "currency": "GBP",
@@ -432,34 +322,34 @@
             "url": "https://www.dailymail.com/news/article-16332677/iconic-British-brands-HP-Sauce-Rolls-Royce-foreign-owned.html",
             "sentiment_score": -0.4114,
             "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "GBP",
-            "title": "Did 'Christmas Carol' character Bob Cratchit make more than US minimum wage? We ran the numbers",
-            "description": "Converting 1840s British currency to modern American dollars yields little to no concrete information without adequate context.",
-            "source": "Snopes.com",
-            "published_at": "2026-12-24T13:17:00Z",
-            "url": "https://www.snopes.com/news/2026/12/24/bob-cratchit-christmas-carol-salary/",
-            "sentiment_score": -0.1138,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "GBP",
-            "title": "Where is AI heading in 2027? The trends that may shape the year ahead",
-            "description": "AI could further change how scientific research is conducted, producing results that would take human researchers much longer to reach.",
-            "source": "Business Standard",
-            "published_at": "2026-12-24T06:54:50Z",
-            "url": "https://www.business-standard.com/technology/tech-news/where-is-ai-heading-in-2027-the-trends-that-may-shape-the-year-ahead-126122400361_1.html",
-            "sentiment_score": 0.0077,
-            "sentiment_label": "เป็นกลาง (Neutral)"
           }
         ]
       },
       "quote_sentiment": {
-        "average_score": 0.0581,
-        "label": "บวกเล็กน้อย",
-        "article_count": 30,
+        "average_score": 0.035,
+        "label": "เป็นกลาง (Neutral)",
+        "article_count": 23,
         "scored_articles": [
+          {
+            "currency": "USD",
+            "title": "factorset 0.2.0",
+            "description": "A lightweight Python framework for building global & US macroeconomic factors using Yahoo Finance, Federal Reserve (FRED), and BLS data.",
+            "source": "Pypi.org",
+            "published_at": "2026-12-25T23:42:45Z",
+            "url": "https://pypi.org/project/factorset/0.2.0/",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "factorset 0.1.0",
+            "description": "A lightweight Python framework for building global & US macroeconomic factors using Yahoo Finance, Federal Reserve (FRED), and BLS data.",
+            "source": "Pypi.org",
+            "published_at": "2026-12-25T22:51:09Z",
+            "url": "https://pypi.org/project/factorset/0.1.0/",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
           {
             "currency": "USD",
             "title": "Six Days Left: Can Bitcoin Still Hit Bernstein’s $125,000 Target?",
@@ -669,100 +559,10 @@
             "url": "https://biztoc.com/x/6693ee84a01c5d96",
             "sentiment_score": -0.1764,
             "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Fed gets another warning as inflation reaches a 3-year high",
-            "description": "Cheaper gasoline was supposed to bring some holiday relief on prices. Instead, the inflation measure the Federal Reserve watches most closely showed underlying price pressures getting worse in November.\nThe personal consumption expenditures price index rose 3…",
-            "source": "Biztoc.com",
-            "published_at": "2026-12-24T21:44:06Z",
-            "url": "https://biztoc.com/x/924431130062ed5f",
-            "sentiment_score": -0.1764,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
-            "description": "Wall Street closes higher for the week as megacap gains and a six-month US-China trade truce lift sentiment in the shortened Christmas Eve session.",
-            "source": "CNA",
-            "published_at": "2026-12-24T21:43:49Z",
-            "url": "https://www.channelnewsasia.com/business/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains-6736541",
-            "sentiment_score": 0.5987,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Gold rises above $3,635/oz as oil prices ease inflation dears, markets brace for Fed rate hike",
-            "description": "Gold rises above $3,635/oz as oil prices ease inflation dears, markets brace for Fed rate hikemoneycontrol.com",
-            "source": "Moneycontrol",
-            "published_at": "2026-12-24T20:06:59Z",
-            "url": "https://www.moneycontrol.com/news/business/gold-rises-above-3-635-oz-as-oil-prices-ease-inflation-dears-markets-brace-for-fed-rate-hike-14111182.html",
-            "sentiment_score": 0.6597,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Congress: Spend, Spend, Borrow, Borrow, Inflate, Inflate - Until We Crash",
-            "description": "Congress: Spend, Spend, Borrow, Borrow, Inflate, Inflate - Until We Crash\n\n Authored by Rep. John J. Duncan Jr.\r\nThe year I was first elected to Congress—1988—our national debt was a little over $2.6 trillion. That was how much debt our national government ha…",
-            "source": "Zerohedge.com",
-            "published_at": "2026-12-24T20:05:00Z",
-            "url": "https://www.zerohedge.com/political/congress-spend-spend-borrow-borrow-inflate-inflate-until-we-crash",
-            "sentiment_score": -0.5128,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Stocks get Christmas boost from US-China trade truce, dollar firm",
-            "description": "Global stocks rose on Christmas Eve after the US and China extended their trade truce, while sticky US inflation and expectations of higher interest rates supported the dollar.",
-            "source": "Business Standard",
-            "published_at": "2026-12-24T18:23:13Z",
-            "url": "https://www.business-standard.com/markets/news/stocks-get-christmas-boost-from-us-china-trade-truce-dollar-firm-126122401277_1.html",
-            "sentiment_score": 0.4759,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Markets fall nearly 2% this week as global cues sour investor sentiment",
-            "description": "Sensex and Nifty fell nearly 1% on Thursday, taking weekly losses to around 1.8%, as concerns over tighter US monetary policy and oil-price volatility weighed on investor sentiment.",
-            "source": "Business Standard",
-            "published_at": "2026-12-24T18:17:38Z",
-            "url": "https://www.business-standard.com/markets/news/markets-fall-nearly-2-this-week-as-global-cues-sour-investor-sentiment-126122401462_1.html",
-            "sentiment_score": 0.0,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "US stocks end higher on Christmas Eve on trade optimism, megacap gains",
-            "description": "US stocks ended higher on Christmas Eve, with the Dow Jones, S&P 500 and Nasdaq posting gains in a shortened trading session. An extension of the US-China trade truce lifted investor sentiment, while gains in megacap stocks supported Wall Street. Investors al…",
-            "source": "Economictimes.com",
-            "published_at": "2026-12-24T18:10:53Z",
-            "url": "https://m.economictimes.com/markets/us-stocks/news/us-stocks-end-higher-on-christmas-eve-on-trade-optimism-megacap-gains/articleshow/137025192.cms",
-            "sentiment_score": 0.7148,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Average US 30-year mortgage rate inches up to 7.21% this week",
-            "description": "The average long-term U.S. mortgage rate inched up this week, adding to the overall costs for home shoppers",
-            "source": "Abcnews.com",
-            "published_at": "2026-12-24T17:16:14Z",
-            "url": "https://abcnews.com/Business/wireStory/average-us-30-year-mortgage-rate-inches-721-139170029",
-            "sentiment_score": 0.0,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-            "description": "Bitcoin climbed ahead of a $9.5 billion Christmas Day options expiry, while US spot Bitcoin ETFs headed toward their first year of net outflows.",
-            "source": "Cointelegraph",
-            "published_at": "2026-12-24T16:26:00Z",
-            "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks",
-            "sentiment_score": -0.2883,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
           }
         ]
       },
-      "net_score": -0.3018,
+      "net_score": -0.3359,
       "bias": "เอียงลบต่อ GBP (มีแนวโน้มกดราคาลง)",
       "signal_risk_evaluation": {
         "confidence_level": "ปานกลาง",
@@ -793,7 +593,7 @@
       "confidence": "-",
       "reason": "ไม่มีเทรนด์ชัด (MA กับ MACD ขัดกัน) — ไม่เทรดตอนไม่มีเทรนด์"
     },
-    "generated_at": "2026-12-26T20:44:13.580240+00:00"
+    "generated_at": "2026-12-27T00:31:13.558626+00:00"
   },
   {
     "pair": "USDJPY",
@@ -802,10 +602,30 @@
       "base_currency": "USD",
       "quote_currency": "JPY",
       "base_sentiment": {
-        "average_score": 0.0581,
-        "label": "บวกเล็กน้อย",
-        "article_count": 30,
+        "average_score": 0.035,
+        "label": "เป็นกลาง (Neutral)",
+        "article_count": 23,
         "scored_articles": [
+          {
+            "currency": "USD",
+            "title": "factorset 0.2.0",
+            "description": "A lightweight Python framework for building global & US macroeconomic factors using Yahoo Finance, Federal Reserve (FRED), and BLS data.",
+            "source": "Pypi.org",
+            "published_at": "2026-12-25T23:42:45Z",
+            "url": "https://pypi.org/project/factorset/0.2.0/",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "factorset 0.1.0",
+            "description": "A lightweight Python framework for building global & US macroeconomic factors using Yahoo Finance, Federal Reserve (FRED), and BLS data.",
+            "source": "Pypi.org",
+            "published_at": "2026-12-25T22:51:09Z",
+            "url": "https://pypi.org/project/factorset/0.1.0/",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
           {
             "currency": "USD",
             "title": "Six Days Left: Can Bitcoin Still Hit Bernstein’s $125,000 Target?",
@@ -1015,103 +835,13 @@
             "url": "https://biztoc.com/x/6693ee84a01c5d96",
             "sentiment_score": -0.1764,
             "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Fed gets another warning as inflation reaches a 3-year high",
-            "description": "Cheaper gasoline was supposed to bring some holiday relief on prices. Instead, the inflation measure the Federal Reserve watches most closely showed underlying price pressures getting worse in November.\nThe personal consumption expenditures price index rose 3…",
-            "source": "Biztoc.com",
-            "published_at": "2026-12-24T21:44:06Z",
-            "url": "https://biztoc.com/x/924431130062ed5f",
-            "sentiment_score": -0.1764,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
-            "description": "Wall Street closes higher for the week as megacap gains and a six-month US-China trade truce lift sentiment in the shortened Christmas Eve session.",
-            "source": "CNA",
-            "published_at": "2026-12-24T21:43:49Z",
-            "url": "https://www.channelnewsasia.com/business/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains-6736541",
-            "sentiment_score": 0.5987,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Gold rises above $3,635/oz as oil prices ease inflation dears, markets brace for Fed rate hike",
-            "description": "Gold rises above $3,635/oz as oil prices ease inflation dears, markets brace for Fed rate hikemoneycontrol.com",
-            "source": "Moneycontrol",
-            "published_at": "2026-12-24T20:06:59Z",
-            "url": "https://www.moneycontrol.com/news/business/gold-rises-above-3-635-oz-as-oil-prices-ease-inflation-dears-markets-brace-for-fed-rate-hike-14111182.html",
-            "sentiment_score": 0.6597,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Congress: Spend, Spend, Borrow, Borrow, Inflate, Inflate - Until We Crash",
-            "description": "Congress: Spend, Spend, Borrow, Borrow, Inflate, Inflate - Until We Crash\n\n Authored by Rep. John J. Duncan Jr.\r\nThe year I was first elected to Congress—1988—our national debt was a little over $2.6 trillion. That was how much debt our national government ha…",
-            "source": "Zerohedge.com",
-            "published_at": "2026-12-24T20:05:00Z",
-            "url": "https://www.zerohedge.com/political/congress-spend-spend-borrow-borrow-inflate-inflate-until-we-crash",
-            "sentiment_score": -0.5128,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Stocks get Christmas boost from US-China trade truce, dollar firm",
-            "description": "Global stocks rose on Christmas Eve after the US and China extended their trade truce, while sticky US inflation and expectations of higher interest rates supported the dollar.",
-            "source": "Business Standard",
-            "published_at": "2026-12-24T18:23:13Z",
-            "url": "https://www.business-standard.com/markets/news/stocks-get-christmas-boost-from-us-china-trade-truce-dollar-firm-126122401277_1.html",
-            "sentiment_score": 0.4759,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Markets fall nearly 2% this week as global cues sour investor sentiment",
-            "description": "Sensex and Nifty fell nearly 1% on Thursday, taking weekly losses to around 1.8%, as concerns over tighter US monetary policy and oil-price volatility weighed on investor sentiment.",
-            "source": "Business Standard",
-            "published_at": "2026-12-24T18:17:38Z",
-            "url": "https://www.business-standard.com/markets/news/markets-fall-nearly-2-this-week-as-global-cues-sour-investor-sentiment-126122401462_1.html",
-            "sentiment_score": 0.0,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "US stocks end higher on Christmas Eve on trade optimism, megacap gains",
-            "description": "US stocks ended higher on Christmas Eve, with the Dow Jones, S&P 500 and Nasdaq posting gains in a shortened trading session. An extension of the US-China trade truce lifted investor sentiment, while gains in megacap stocks supported Wall Street. Investors al…",
-            "source": "Economictimes.com",
-            "published_at": "2026-12-24T18:10:53Z",
-            "url": "https://m.economictimes.com/markets/us-stocks/news/us-stocks-end-higher-on-christmas-eve-on-trade-optimism-megacap-gains/articleshow/137025192.cms",
-            "sentiment_score": 0.7148,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Average US 30-year mortgage rate inches up to 7.21% this week",
-            "description": "The average long-term U.S. mortgage rate inched up this week, adding to the overall costs for home shoppers",
-            "source": "Abcnews.com",
-            "published_at": "2026-12-24T17:16:14Z",
-            "url": "https://abcnews.com/Business/wireStory/average-us-30-year-mortgage-rate-inches-721-139170029",
-            "sentiment_score": 0.0,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-            "description": "Bitcoin climbed ahead of a $9.5 billion Christmas Day options expiry, while US spot Bitcoin ETFs headed toward their first year of net outflows.",
-            "source": "Cointelegraph",
-            "published_at": "2026-12-24T16:26:00Z",
-            "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks",
-            "sentiment_score": -0.2883,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
           }
         ]
       },
       "quote_sentiment": {
-        "average_score": 0.1053,
-        "label": "บวกเล็กน้อย",
-        "article_count": 10,
+        "average_score": -0.1217,
+        "label": "ลบเล็กน้อย",
+        "article_count": 2,
         "scored_articles": [
           {
             "currency": "JPY",
@@ -1132,94 +862,14 @@
             "url": "https://www.dcforecasts.com/blockchain-news/bank-of-japan-tokenized-reserves-megabank-ledgers/",
             "sentiment_score": 0.1264,
             "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "JPY",
-            "title": "Core inflation in Japan's capital accelerates, cements case for more BOJ hikes",
-            "description": "TOKYO, Dec 25 : Annual core inflation in Japan's capital accelerated in December and exceeded the central bank's 2 per cent target for four straight months, data showed on Friday, cementing the case for another near-term interest rate hike.The data, widely re…",
-            "source": "CNA",
-            "published_at": "2026-12-24T23:41:17Z",
-            "url": "https://www.channelnewsasia.com/business/core-inflation-in-japans-capital-accelerates-cements-case-more-boj-hikes-6736606",
-            "sentiment_score": 0.1798,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "JPY",
-            "title": "Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes",
-            "description": "TOKYO, Dec 25 : Annual core inflation in Japan's capital accelerated in December at the fastest pace in 1-1/2 years and exceeded the central bank's 2 per cent target four straight months, data showed on Friday, cementing the case for another near-term interes…",
-            "source": "CNA",
-            "published_at": "2026-12-24T23:41:17Z",
-            "url": "https://www.channelnewsasia.com/business/core-inflation-in-japans-capital-hits-1-12-year-high-cements-case-more-boj-hikes-6736606",
-            "sentiment_score": 0.0679,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "JPY",
-            "title": "Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes",
-            "description": "TOKYO: Annual core inflation in Japan's capital accelerated in December at the fastest pace in 1-1/2 years and exceeded the central bank's 2 per cent target four straight months, data showed on Friday (Dec 25), cementing the case for another near-term interes…",
-            "source": "CNA",
-            "published_at": "2026-12-24T23:41:00Z",
-            "url": "https://www.channelnewsasia.com/east-asia/core-inflation-in-japans-capital-hits-1-12-year-high-cements-case-more-boj-hikes-6736606",
-            "sentiment_score": 0.0679,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "JPY",
-            "title": "Metal company stocks outperform Nifty on better prospects",
-            "description": "The metal index is up 1.38% year-to-date, while Nifty is down 3%. After a 10-year win streak, Nifty fell 867 points to 25,280 on Tuesday, from 26,147 on Jan 1, 2026",
-            "source": "BusinessLine",
-            "published_at": "2026-12-24T15:34:14Z",
-            "url": "https://www.thehindubusinessline.com/markets/metal-company-stocks-outperform-nifty-on-better-prospects/article71852433.ece",
-            "sentiment_score": 0.7992,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "JPY",
-            "title": "AI demand is driving inflation - Bank of Japan",
-            "description": "Bank of Japan Governor Kazuo Ueda said today strong artificial intelligence demand worldwide is driving up domestic inflation, stressing that the fallout from AI will be among key factors determining the pace and timing of interest rate hikes.",
-            "source": "RTE",
-            "published_at": "2026-12-24T07:53:54Z",
-            "url": "https://www.rte.ie/news/business/2026/1224/1603986-ai-boj-inflation/",
-            "sentiment_score": 0.1356,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "JPY",
-            "title": "Japan bond yields steady as government plans unchanged debt issuance",
-            "description": "Japanese government bond yields remained stable after the government announced plans to maintain bond issuance at 168.5 trillion yen next fiscal year. The decision eased supply concerns, while BOJ Governor Kazuo Ueda's comments on AI-driven inflation had limi…",
-            "source": "Economictimes.com",
-            "published_at": "2026-12-24T05:37:38Z",
-            "url": "https://m.economictimes.com/markets/us-stocks/news/japan-bond-yields-steady-as-government-plans-unchanged-debt-issuance/articleshow/137004106.cms",
-            "sentiment_score": -0.0948,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "JPY",
-            "title": "BOJ chief highlights AI as key factor affecting rate-hike pace, timing",
-            "description": "TOKYO, Dec 24 : Bank of Japan Governor Kazuo Ueda said on Thursday strong  artificial intelligence demand worldwide is driving up domestic inflation, stressing that the fallout from AI will be among key factors determining the pace and timing of interest rate…",
-            "source": "CNA",
-            "published_at": "2026-12-24T04:06:08Z",
-            "url": "https://www.channelnewsasia.com/business/boj-chief-highlights-ai-key-factor-affecting-rate-hike-pace-timing-6735471",
-            "sentiment_score": 0.2252,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "JPY",
-            "title": "Japan moving to new phase in digital finance, BOJ executive says",
-            "description": "TOKYO, Dec 24 : The Bank of Japan is stepping up efforts to enable transactions using central bank money on blockchain-based platforms, joining other major central banks in modernising payments without undermining financial stability, a senior BOJ official sa…",
-            "source": "CNA",
-            "published_at": "2026-12-24T02:53:32Z",
-            "url": "https://www.channelnewsasia.com/business/japan-moving-new-phase-in-digital-finance-boj-executive-says-6735341",
-            "sentiment_score": 0.0827,
-            "sentiment_label": "บวกเล็กน้อย"
           }
         ]
       },
-      "net_score": -0.0472,
-      "bias": "ไม่มีความเอียงชัดเจนจากข่าว (สัญญาณอ่อน/เป็นกลาง)",
+      "net_score": 0.1567,
+      "bias": "เอียงบวกต่อ USD (มีแนวโน้มหนุนราคาขึ้น)",
       "signal_risk_evaluation": {
-        "confidence_level": "ต่ำ",
-        "reason": "คะแนน sentiment อ่อน ไม่ชัดเจนพอ",
+        "confidence_level": "ปานกลาง",
+        "reason": "มีความเอียงพอสมควร แต่ควรยืนยันด้วย technical analysis ร่วมด้วย",
         "warning": "คำเตือน: สัญญาณจากข่าวเพียงอย่างเดียวไม่ควรใช้ตัดสินใจเข้าเทรด ควรใช้ร่วมกับ technical analysis, risk management ที่เข้มงวด และไม่ควรถือเป็นคำแนะนำการลงทุน"
       }
     },
@@ -1246,7 +896,7 @@
       "confidence": "-",
       "reason": "ไม่มีเทรนด์ชัด (MA กับ MACD ขัดกัน) — ไม่เทรดตอนไม่มีเทรนด์"
     },
-    "generated_at": "2026-12-26T20:44:13.580240+00:00"
+    "generated_at": "2026-12-27T00:31:13.558626+00:00"
   },
   {
     "pair": "AUDUSD",
@@ -1261,10 +911,30 @@
         "scored_articles": []
       },
       "quote_sentiment": {
-        "average_score": 0.0581,
-        "label": "บวกเล็กน้อย",
-        "article_count": 30,
+        "average_score": 0.035,
+        "label": "เป็นกลาง (Neutral)",
+        "article_count": 23,
         "scored_articles": [
+          {
+            "currency": "USD",
+            "title": "factorset 0.2.0",
+            "description": "A lightweight Python framework for building global & US macroeconomic factors using Yahoo Finance, Federal Reserve (FRED), and BLS data.",
+            "source": "Pypi.org",
+            "published_at": "2026-12-25T23:42:45Z",
+            "url": "https://pypi.org/project/factorset/0.2.0/",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "factorset 0.1.0",
+            "description": "A lightweight Python framework for building global & US macroeconomic factors using Yahoo Finance, Federal Reserve (FRED), and BLS data.",
+            "source": "Pypi.org",
+            "published_at": "2026-12-25T22:51:09Z",
+            "url": "https://pypi.org/project/factorset/0.1.0/",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
           {
             "currency": "USD",
             "title": "Six Days Left: Can Bitcoin Still Hit Bernstein’s $125,000 Target?",
@@ -1474,100 +1144,10 @@
             "url": "https://biztoc.com/x/6693ee84a01c5d96",
             "sentiment_score": -0.1764,
             "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Fed gets another warning as inflation reaches a 3-year high",
-            "description": "Cheaper gasoline was supposed to bring some holiday relief on prices. Instead, the inflation measure the Federal Reserve watches most closely showed underlying price pressures getting worse in November.\nThe personal consumption expenditures price index rose 3…",
-            "source": "Biztoc.com",
-            "published_at": "2026-12-24T21:44:06Z",
-            "url": "https://biztoc.com/x/924431130062ed5f",
-            "sentiment_score": -0.1764,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
-            "description": "Wall Street closes higher for the week as megacap gains and a six-month US-China trade truce lift sentiment in the shortened Christmas Eve session.",
-            "source": "CNA",
-            "published_at": "2026-12-24T21:43:49Z",
-            "url": "https://www.channelnewsasia.com/business/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains-6736541",
-            "sentiment_score": 0.5987,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Gold rises above $3,635/oz as oil prices ease inflation dears, markets brace for Fed rate hike",
-            "description": "Gold rises above $3,635/oz as oil prices ease inflation dears, markets brace for Fed rate hikemoneycontrol.com",
-            "source": "Moneycontrol",
-            "published_at": "2026-12-24T20:06:59Z",
-            "url": "https://www.moneycontrol.com/news/business/gold-rises-above-3-635-oz-as-oil-prices-ease-inflation-dears-markets-brace-for-fed-rate-hike-14111182.html",
-            "sentiment_score": 0.6597,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Congress: Spend, Spend, Borrow, Borrow, Inflate, Inflate - Until We Crash",
-            "description": "Congress: Spend, Spend, Borrow, Borrow, Inflate, Inflate - Until We Crash\n\n Authored by Rep. John J. Duncan Jr.\r\nThe year I was first elected to Congress—1988—our national debt was a little over $2.6 trillion. That was how much debt our national government ha…",
-            "source": "Zerohedge.com",
-            "published_at": "2026-12-24T20:05:00Z",
-            "url": "https://www.zerohedge.com/political/congress-spend-spend-borrow-borrow-inflate-inflate-until-we-crash",
-            "sentiment_score": -0.5128,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Stocks get Christmas boost from US-China trade truce, dollar firm",
-            "description": "Global stocks rose on Christmas Eve after the US and China extended their trade truce, while sticky US inflation and expectations of higher interest rates supported the dollar.",
-            "source": "Business Standard",
-            "published_at": "2026-12-24T18:23:13Z",
-            "url": "https://www.business-standard.com/markets/news/stocks-get-christmas-boost-from-us-china-trade-truce-dollar-firm-126122401277_1.html",
-            "sentiment_score": 0.4759,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Markets fall nearly 2% this week as global cues sour investor sentiment",
-            "description": "Sensex and Nifty fell nearly 1% on Thursday, taking weekly losses to around 1.8%, as concerns over tighter US monetary policy and oil-price volatility weighed on investor sentiment.",
-            "source": "Business Standard",
-            "published_at": "2026-12-24T18:17:38Z",
-            "url": "https://www.business-standard.com/markets/news/markets-fall-nearly-2-this-week-as-global-cues-sour-investor-sentiment-126122401462_1.html",
-            "sentiment_score": 0.0,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "US stocks end higher on Christmas Eve on trade optimism, megacap gains",
-            "description": "US stocks ended higher on Christmas Eve, with the Dow Jones, S&P 500 and Nasdaq posting gains in a shortened trading session. An extension of the US-China trade truce lifted investor sentiment, while gains in megacap stocks supported Wall Street. Investors al…",
-            "source": "Economictimes.com",
-            "published_at": "2026-12-24T18:10:53Z",
-            "url": "https://m.economictimes.com/markets/us-stocks/news/us-stocks-end-higher-on-christmas-eve-on-trade-optimism-megacap-gains/articleshow/137025192.cms",
-            "sentiment_score": 0.7148,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Average US 30-year mortgage rate inches up to 7.21% this week",
-            "description": "The average long-term U.S. mortgage rate inched up this week, adding to the overall costs for home shoppers",
-            "source": "Abcnews.com",
-            "published_at": "2026-12-24T17:16:14Z",
-            "url": "https://abcnews.com/Business/wireStory/average-us-30-year-mortgage-rate-inches-721-139170029",
-            "sentiment_score": 0.0,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-            "description": "Bitcoin climbed ahead of a $9.5 billion Christmas Day options expiry, while US spot Bitcoin ETFs headed toward their first year of net outflows.",
-            "source": "Cointelegraph",
-            "published_at": "2026-12-24T16:26:00Z",
-            "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks",
-            "sentiment_score": -0.2883,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
           }
         ]
       },
-      "net_score": -0.0581,
+      "net_score": -0.035,
       "bias": "ไม่มีความเอียงชัดเจนจากข่าว (สัญญาณอ่อน/เป็นกลาง)",
       "signal_risk_evaluation": {
         "confidence_level": "ต่ำ",
@@ -1598,7 +1178,7 @@
       "confidence": "-",
       "reason": "ไม่มีเทรนด์ชัด (MA กับ MACD ขัดกัน) — ไม่เทรดตอนไม่มีเทรนด์"
     },
-    "generated_at": "2026-12-26T20:44:13.580240+00:00"
+    "generated_at": "2026-12-27T00:31:13.558626+00:00"
   },
   {
     "pair": "XAUUSD",
@@ -1607,9 +1187,9 @@
       "base_currency": "XAU",
       "quote_currency": "USD",
       "base_sentiment": {
-        "average_score": 0.0785,
+        "average_score": 0.0926,
         "label": "บวกเล็กน้อย",
-        "article_count": 13,
+        "article_count": 6,
         "scored_articles": [
           {
             "currency": "XAU",
@@ -1670,84 +1250,34 @@
             "url": "https://biztoc.com/x/090bd312f8390411",
             "sentiment_score": -0.1145,
             "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "XAU",
-            "title": "Today’s News in a Nutshell",
-            "description": "KATHMANDU: Khabarhub brings you a glimpse of major developments of the day in Nepal, including politics, business/economy, sports, entertainment, and more. PM Shah, Indian counterpart Modi discuss implementation of state visit agreements Prime Minister (PM) B…",
-            "source": "Khabarhub.com",
-            "published_at": "2026-12-24T15:45:55Z",
-            "url": "https://english.khabarhub.com/2026/24/580847/",
-            "sentiment_score": 0.1798,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "XAU",
-            "title": "Gold price today Dec. 24, 2026: Live spot rate and historical chart",
-            "description": "Daily updated gold prices.",
-            "source": "New York Post",
-            "published_at": "2026-12-24T14:31:00Z",
-            "url": "https://nypost.com/business/gold-price-today-dec-24-2026-live-spot-rate-and-historical-chart/",
-            "sentiment_score": 0.0,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "XAU",
-            "title": "Gold rate prediction on Christmas Eve: Yellow metal recovers; will prices rise further as year-end holidays approach?",
-            "description": "Gold recovered on Christmas Eve, with buyers near $3,600 as a weaker US dollar supported prices. Indian gold rates also rose, though bullion remained cheaper than the previous week.",
-            "source": "Livemint",
-            "published_at": "2026-12-24T05:40:18Z",
-            "url": "https://www.livemint.com/money/gold-rate-prediction-on-christmas-eve-yellow-metal-recovers-will-prices-rise-further-as-year-end-holidays-approach-11798090043750.html",
-            "sentiment_score": 0.2213,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "XAU",
-            "title": "Gold price jumps Rs 2,500 per tola in domestic market",
-            "description": "KATHMANDU: The price of gold in the domestic market has surged by Rs 2,500 per tola today, following a modest increase of Rs 500 in the previous trading session. According to the Federation of Nepal Gold and Silver Dealers’ Association, gold is now being trad…",
-            "source": "Khabarhub.com",
-            "published_at": "2026-12-24T05:26:44Z",
-            "url": "https://english.khabarhub.com/2026/24/580815/",
-            "sentiment_score": 0.0955,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "XAU",
-            "title": "Gold rate on December 24: Check how much 22k gold prices cost at Malabar Gold, Kalyan Jewellers, Tanishq across cities",
-            "description": "Gold prices edged higher on December 24, with 22-carat rates rising at major jewellery retailers such as Tanishq, Kalyan Jewellers, and Malabar Gold &amp; Diamonds. International spot gold also traded in positive territory amid ongoing concerns over the US Fe…",
-            "source": "Livemint",
-            "published_at": "2026-12-24T04:37:50Z",
-            "url": "https://www.livemint.com/money/personal-finance/gold-rate-on-december-24-check-how-much-22k-gold-prices-cost-at-malabar-gold-kalyan-jewellers-tanishq-across-cities-11798083737706.html",
-            "sentiment_score": 0.1672,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "XAU",
-            "title": "Economic Digest: A Snapshot of Nepal’s Business News",
-            "description": "KATHMANDU: Economic Digest presents a brief yet comprehensive roundup of major business developments in Nepal, delivered in clear and accessible summaries. Nepal’s economic landscape reflects a combination of modest financial market gains, expanding public in…",
-            "source": "Khabarhub.com",
-            "published_at": "2026-12-24T02:15:56Z",
-            "url": "https://english.khabarhub.com/2026/24/580746/",
-            "sentiment_score": 0.2155,
-            "sentiment_label": "บวกเล็กน้อย"
-          },
-          {
-            "currency": "XAU",
-            "title": "Gold financers' outlook clouded amid weak bullion; analysts advise caution",
-            "description": "Domestic gold prices fell 15.6 per cent between September and December, reducing the borrowing capacity of the same quantity of gold from ₹1 lakh to about ₹84,450 at an unchanged LTV ratio.",
-            "source": "Business Standard",
-            "published_at": "2026-12-24T02:08:27Z",
-            "url": "https://www.business-standard.com/markets/news/gold-financers-outlook-clouded-amid-weak-bullion-analysts-advise-caution-126122400080_1.html",
-            "sentiment_score": -0.3337,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
           }
         ]
       },
       "quote_sentiment": {
-        "average_score": 0.0581,
-        "label": "บวกเล็กน้อย",
-        "article_count": 30,
+        "average_score": 0.035,
+        "label": "เป็นกลาง (Neutral)",
+        "article_count": 23,
         "scored_articles": [
+          {
+            "currency": "USD",
+            "title": "factorset 0.2.0",
+            "description": "A lightweight Python framework for building global & US macroeconomic factors using Yahoo Finance, Federal Reserve (FRED), and BLS data.",
+            "source": "Pypi.org",
+            "published_at": "2026-12-25T23:42:45Z",
+            "url": "https://pypi.org/project/factorset/0.2.0/",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
+          {
+            "currency": "USD",
+            "title": "factorset 0.1.0",
+            "description": "A lightweight Python framework for building global & US macroeconomic factors using Yahoo Finance, Federal Reserve (FRED), and BLS data.",
+            "source": "Pypi.org",
+            "published_at": "2026-12-25T22:51:09Z",
+            "url": "https://pypi.org/project/factorset/0.1.0/",
+            "sentiment_score": 0.0,
+            "sentiment_label": "เป็นกลาง (Neutral)"
+          },
           {
             "currency": "USD",
             "title": "Six Days Left: Can Bitcoin Still Hit Bernstein’s $125,000 Target?",
@@ -1957,100 +1487,10 @@
             "url": "https://biztoc.com/x/6693ee84a01c5d96",
             "sentiment_score": -0.1764,
             "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Fed gets another warning as inflation reaches a 3-year high",
-            "description": "Cheaper gasoline was supposed to bring some holiday relief on prices. Instead, the inflation measure the Federal Reserve watches most closely showed underlying price pressures getting worse in November.\nThe personal consumption expenditures price index rose 3…",
-            "source": "Biztoc.com",
-            "published_at": "2026-12-24T21:44:06Z",
-            "url": "https://biztoc.com/x/924431130062ed5f",
-            "sentiment_score": -0.1764,
-            "sentiment_label": "ลบเล็กน้อย"
-          },
-          {
-            "currency": "USD",
-            "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
-            "description": "Wall Street closes higher for the week as megacap gains and a six-month US-China trade truce lift sentiment in the shortened Christmas Eve session.",
-            "source": "CNA",
-            "published_at": "2026-12-24T21:43:49Z",
-            "url": "https://www.channelnewsasia.com/business/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains-6736541",
-            "sentiment_score": 0.5987,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Gold rises above $3,635/oz as oil prices ease inflation dears, markets brace for Fed rate hike",
-            "description": "Gold rises above $3,635/oz as oil prices ease inflation dears, markets brace for Fed rate hikemoneycontrol.com",
-            "source": "Moneycontrol",
-            "published_at": "2026-12-24T20:06:59Z",
-            "url": "https://www.moneycontrol.com/news/business/gold-rises-above-3-635-oz-as-oil-prices-ease-inflation-dears-markets-brace-for-fed-rate-hike-14111182.html",
-            "sentiment_score": 0.6597,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Congress: Spend, Spend, Borrow, Borrow, Inflate, Inflate - Until We Crash",
-            "description": "Congress: Spend, Spend, Borrow, Borrow, Inflate, Inflate - Until We Crash\n\n Authored by Rep. John J. Duncan Jr.\r\nThe year I was first elected to Congress—1988—our national debt was a little over $2.6 trillion. That was how much debt our national government ha…",
-            "source": "Zerohedge.com",
-            "published_at": "2026-12-24T20:05:00Z",
-            "url": "https://www.zerohedge.com/political/congress-spend-spend-borrow-borrow-inflate-inflate-until-we-crash",
-            "sentiment_score": -0.5128,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Stocks get Christmas boost from US-China trade truce, dollar firm",
-            "description": "Global stocks rose on Christmas Eve after the US and China extended their trade truce, while sticky US inflation and expectations of higher interest rates supported the dollar.",
-            "source": "Business Standard",
-            "published_at": "2026-12-24T18:23:13Z",
-            "url": "https://www.business-standard.com/markets/news/stocks-get-christmas-boost-from-us-china-trade-truce-dollar-firm-126122401277_1.html",
-            "sentiment_score": 0.4759,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Markets fall nearly 2% this week as global cues sour investor sentiment",
-            "description": "Sensex and Nifty fell nearly 1% on Thursday, taking weekly losses to around 1.8%, as concerns over tighter US monetary policy and oil-price volatility weighed on investor sentiment.",
-            "source": "Business Standard",
-            "published_at": "2026-12-24T18:17:38Z",
-            "url": "https://www.business-standard.com/markets/news/markets-fall-nearly-2-this-week-as-global-cues-sour-investor-sentiment-126122401462_1.html",
-            "sentiment_score": 0.0,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "US stocks end higher on Christmas Eve on trade optimism, megacap gains",
-            "description": "US stocks ended higher on Christmas Eve, with the Dow Jones, S&P 500 and Nasdaq posting gains in a shortened trading session. An extension of the US-China trade truce lifted investor sentiment, while gains in megacap stocks supported Wall Street. Investors al…",
-            "source": "Economictimes.com",
-            "published_at": "2026-12-24T18:10:53Z",
-            "url": "https://m.economictimes.com/markets/us-stocks/news/us-stocks-end-higher-on-christmas-eve-on-trade-optimism-megacap-gains/articleshow/137025192.cms",
-            "sentiment_score": 0.7148,
-            "sentiment_label": "บวกชัดเจน (Bullish)"
-          },
-          {
-            "currency": "USD",
-            "title": "Average US 30-year mortgage rate inches up to 7.21% this week",
-            "description": "The average long-term U.S. mortgage rate inched up this week, adding to the overall costs for home shoppers",
-            "source": "Abcnews.com",
-            "published_at": "2026-12-24T17:16:14Z",
-            "url": "https://abcnews.com/Business/wireStory/average-us-30-year-mortgage-rate-inches-721-139170029",
-            "sentiment_score": 0.0,
-            "sentiment_label": "เป็นกลาง (Neutral)"
-          },
-          {
-            "currency": "USD",
-            "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-            "description": "Bitcoin climbed ahead of a $9.5 billion Christmas Day options expiry, while US spot Bitcoin ETFs headed toward their first year of net outflows.",
-            "source": "Cointelegraph",
-            "published_at": "2026-12-24T16:26:00Z",
-            "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks",
-            "sentiment_score": -0.2883,
-            "sentiment_label": "ลบชัดเจน (Bearish)"
           }
         ]
       },
-      "net_score": 0.0204,
+      "net_score": 0.0576,
       "bias": "ไม่มีความเอียงชัดเจนจากข่าว (สัญญาณอ่อน/เป็นกลาง)",
       "signal_risk_evaluation": {
         "confidence_level": "ต่ำ",
@@ -2066,8 +1506,8 @@
       "rsi_value": 57.1,
       "rsi_signal": "โซนกลาง (RSI=57.1)",
       "macd_signal": "โมเมนตัมขาขึ้น (MACD เหนือ signal)",
-      "atr_value": 13.19887,
-      "suggested_sl_distance": 19.7983,
+      "atr_value": 13.19896,
+      "suggested_sl_distance": 19.79843,
       "bb_signal": "ราคาอยู่ในกรอบปกติ",
       "technical_vote": 2,
       "technical_bias": "แนวโน้มขาขึ้น (BULLISH)",
@@ -2081,6 +1521,6 @@
       "confidence": "-",
       "reason": "เทรนด์ขาขึ้น (MA และ MACD เห็นตรงกัน) แต่ราคายังไม่ย่อ (RSI=57.1) — รอจังหวะเข้าที่ดีกว่า"
     },
-    "generated_at": "2026-12-26T20:44:13.580240+00:00"
+    "generated_at": "2026-12-27T00:31:13.558626+00:00"
   }
 ]
